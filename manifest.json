@@ -35,6 +35,11 @@
    "v": 5,
    "sha": "e6de14edebf78d01b060be44ad59d76b6fcb1e0c",
    "bytes": 17860
+  },
+  "fr": {
+   "v": 1,
+   "sha": "8b777032163f3e5ea0641189c573f791978f1122",
+   "bytes": 19169
   }
  },
  "words": {
@@ -79,6 +84,12 @@
    "sha": "8e0e06d0f6c2ff278274cd53c3267cdaadd55e4e",
    "files": 114,
    "bytes": 8352470
+  },
+  "fr": {
+   "v": 1,
+   "sha": "a3d355d42fbf9474ef370a5c80bf2b330831f25d",
+   "files": 114,
+   "bytes": 7671600
   }
  },
  "privacy": {
@@ -116,6 +127,11 @@
    "v": 1,
    "sha": "c6a5793db1b1d200cc8e8c9a2d6e85c748c4886b",
    "bytes": 3395
+  },
+  "fr": {
+   "v": 1,
+   "sha": "adddc88eb3cda85dd938dde401e1d782c55c531c",
+   "bytes": 5360
   }
  },
  "terms": {
@@ -153,6 +169,11 @@
    "v": 1,
    "sha": "b5c890eee1f9a856ade1582808b4c87263a23456",
    "bytes": 3049
+  },
+  "fr": {
+   "v": 1,
+   "sha": "7008623cf9503654f7b1b3b60d7606bdbf962094",
+   "bytes": 3335
   }
  }
 }
