@@ -60,8 +60,16 @@ ne, si, ta, pa, sd, ps, prs, ku, km, lo,
 fil, ht, la, rm, ti, om, rw, my,
 mi, sn, st, tn, ny, tpi, hif, sm,
 gn, qu, wo,
+<<<<<<< HEAD
 pt-BR, sr-Latn, zh-Hant, gl, eu, mr, gu,
 te, kn, ml, pa-Guru, as, or.
+=======
+<<<<<<< HEAD
+pt-BR, sr-Latn, zh-Hant, gl, eu, mr, gu.
+=======
+pt-BR, sr-Latn, zh-Hant, gl, eu.
+>>>>>>> e5217e567485886649db252169b31a6d3139f1b3
+>>>>>>> a79495b6a4cdae54ad09e1103a194cb4b2af294b
 Список всех языков, которые приложение умеет показывать, лежит в
 `lib/i18n.dart` (`soonLangs`). Правило множественного числа задаётся в
 `ui/<язык>.json` ключом `app.pluralRule`: ru, en, fr, none, pl, cs, lt, lv, ro, sl
