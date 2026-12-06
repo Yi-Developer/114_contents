@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "mt",
+ "groups": {
+  "app": {
+   "subtitle": "114 · KELMA B'KELMA",
+   "search": "Fittex sura…",
+   "prev": "‹  Ta' qabel",
+   "next": "Li jmiss  ›",
+   "surah": "SURA",
+   "meaning": "Tifsira",
+   "ayahs": "Versi",
+   "ayah": "Vers",
+   "settings": "Settings",
+   "display": "Dehra",
+   "showTranslation": "Uri t-traduzzjoni",
+   "showTranslit": "Uri t-traskrizzjoni",
+   "arFontSize": "Daqs tat-tipa Għarbija",
+   "trFontSize": "Daqs tat-tipa tat-traduzzjoni",
+   "translitSize": "Daqs tat-traskrizzjoni",
+   "sidebarColor": "Kulur tal-paġna tas-sura",
+   "parchment": "Parċmina",
+   "white": "Abjad",
+   "dark": "Skur",
+   "wordAlign": "Allinjament tal-kliem",
+   "center": "Fiċ-ċentru",
+   "rtlAlign": "Mil-lemin għax-xellug",
+   "appLang": "Lingwa tal-app",
+   "langSoon": "Dalwaqt",
+   "arFont": "Tipa tas-sura",
+   "trFont": "Tipa tat-traduzzjoni",
+   "both": "It-tnejn",
+   "fullMeaning": "TIFSIRA SĦIĦA",
+   "noTranslation": "It-traduzzjoni għal din il-lingwa tiżdied aktar tard.",
+   "done": "Lest",
+   "notes": "Noti",
+   "noNotes": "Għad m'hemmx noti",
+   "offlineTitle": "Traduzzjonijiet offline",
+   "offlineHint": "It-traduzzjonijiet tal-kliem jitgħabbew mill-internet. Niżżilhom biex taqra offline.",
+   "offlineDownload": "Niżżel",
+   "offlineReady": "Imniżżla · disponibbli offline",
+   "offlineDelete": "Ħassar",
+   "offlineUpdate": "Aġġorna",
+   "offlineError": "It-tniżżil falla. Iċċekkja l-konnessjoni tal-internet.",
+   "langLoading": "Qed titgħabba l-lingwa…",
+   "wordsLoading": "Qed titgħabba t-traduzzjoni…",
+   "wordsOffline": "M'hemmx internet: it-traduzzjonijiet tal-kliem mhumiex disponibbli. Niżżilhom mis-Settings.",
+   "ayahOne": "vers",
+   "ayahFew": "vers",
+   "ayahMany": "vers",
+   "pluralRule": "none",
+   "contactDev": "Ikkuntattja lill-iżviluppatur",
+   "emailCopied": "L-indirizz tal-email ġie kkupjat",
+   "downloadSize": "Daqs tat-tniżżil",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Ikkopja",
+   "audio": "Awdjo",
+   "noteAdded": "In-nota żdiedet",
+   "noteRemoved": "In-nota tneħħiet",
+   "copied": "Il-vers ġie kkupjat",
+   "audioSoon": "Qed jindaqq l-awdjo",
+   "notReady": "Din is-sura qed tiġi ppreparata",
+   "savedWords": "Kliem issejvjat",
+   "ayahBg": "Sfond tal-vers",
+   "bg_white": "Abjad",
+   "bg_sepia": "Seppja",
+   "bg_grey": "Griż",
+   "bg_night": "Lejl",
+   "bg_black": "Iswed",
+   "allSurahs": "Is-suri kollha",
+   "bookmarks": "Bookmarks",
+   "wordSaved": "Il-kelma ġiet issejvjata",
+   "saveWord": "Issejvja l-kelma",
+   "empty": "Għad m'hawn xejn",
+   "theme": "Tema",
+   "light": "Ċar",
+   "darkMode": "Skur",
+   "auto": "Awtomatiku",
+   "close": "Agħlaq",
+   "bookmarkAdd": "Issejvja",
+   "unsaveWord": "Annulla",
+   "wordRemoved": "Il-kelma tneħħiet minn dawk issejvjati",
+   "readMode": "Modalità tal-qari",
+   "whole": "Kontinwu",
+   "byPages": "Paġna paġna",
+   "quranFull": "Il-Koran sħiħ",
+   "translationMode": "Traduzzjoni",
+   "mode": "Modalità",
+   "pages": "Paġni",
+   "font": "Tipa",
+   "reciter": "Reċitatur",
+   "bismillahTr": "F'isem Alla, il-Ħanin, il-Kollu Ħniena",
+   "all": "Kollha",
+   "ready": "Lesti",
+   "withNotes": "Bin-noti",
+   "juz": "Juz",
+   "continue": "Kompli aqra",
+   "startReading": "Ibda aqra",
+   "bookmarksLow": "Bookmarks",
+   "wordsInList": "Kliem",
+   "readOf": "Moqri",
+   "preparing": "Qed jitħejja",
+   "home": "Paġna ewlenija",
+   "words": "Kliem",
+   "subtitle": "It-tifsir tal-kliem tal-Koran Imqaddes",
+   "audioError": "L-awdjo ma setax jitgħabba",
+   "aaDownloadQ": "Tniżżel l-awdjo tal-versi kollha ta' dan ir-reċitatur? Jieħu ħafna spazju.",
+   "aaDeleteQ": "Tħassar l-awdjo mniżżel tal-versi ta' dan ir-reċitatur?",
+   "aaError": "L-awdjo ma setax jitniżżel. Iċċekkja l-konnessjoni.",
+   "aaOffline": "offline",
+   "copyWord": "Ikkopja",
+   "copiedShort": "Ikkupjat",
+   "showArExplain": "Spjegazzjoni bl-Għarbi",
+   "hintWord": "Agħfas fuq kelma",
+   "hintWordSub": "Traduzzjoni u spjegazzjoni",
+   "hintAyah": "Agħfas fuq in-numru tal-vers",
+   "hintAyahSub": "Bookmark, kopja, awdjo"
+  },
+  "ai_chat": {
+   "left": "Fadal {n} mistoqsijiet illum",
+   "hint": "Staqsi",
+   "choose": "X'għandi nispjega f'dan il-vers?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analizza dan il-vers skont ir-regoli tat-tajwid: liema regoli hemm, f'liema kliem, u kif jinqraw sew.",
+   "q_explain": "Spjega t-tifsira ta' dan il-vers abbażi ta' tafsiri affidabbli u semmi s-sorsi li tistrieħ fuqhom.",
+   "c_explain": "Spjega l-vers",
+   "c_words": "Kelma b'kelma",
+   "c_context": "Kuntest",
+   "c_surah": "Dwar din is-sura",
+   "c_themes": "Temi ewlenin",
+   "needPremium": "L-assistent tal-IA huwa parti minn Premium",
+   "subscribe": "Abbona",
+   "copy": "Ikkopja",
+   "copied": "Ikkupjat",
+   "error": "Ma wasalitx tweġiba. Erġa' pprova.",
+   "leftShort": "Fadal: {n}",
+   "history": "Storja",
+   "backToChat": "Chat",
+   "newChat": "Chat ġdida",
+   "noChats": "Għad m'hemmx chats issejvjati",
+   "expand": "Skrin sħiħ",
+   "collapse": "Ċekken",
+   "ayahWord": "vers"
+  },
+  "ai_history": {
+   "history": "Storja",
+   "bills": "Irċevuti",
+   "deleteAll": "Ħassar kollox",
+   "deleteAllText": "Tħassar l-istorja kollha tat-talbiet? Dan ma jistax jitreġġa' lura.",
+   "emptyHistory": "Għad m'hemmx talbiet lill-IA",
+   "emptyBills": "Għad m'hemmx ħlasijiet",
+   "paid": "Imħallas",
+   "managePlay": "Immaniġġja f'Google Play"
+  },
+  "mp3": {
+   "reciters": "Reċitaturi",
+   "all": "Kollha",
+   "listen": "Isma' s-suri",
+   "nowPlaying": "Qed tindaqq issa",
+   "tapToListen": "MP3 tas-sura",
+   "pickSurah": "Agħżel sura hawn taħt",
+   "notAvailable": "Mhix għand dan ir-reċitatur",
+   "loading": "Qed jitgħabbew ir-reċitaturi…",
+   "loadError": "Ir-reċitaturi ma setgħux jitgħabbew. Iċċekkja l-konnessjoni.",
+   "playError": "L-awdjo ma setax jindaqq",
+   "retry": "Erġa' pprova",
+   "searchReciter": "Fittex reċitatur",
+   "variants": "reċitazzjonijiet",
+   "shuffle": "Każwali",
+   "repeat": "Irrepeti s-sura",
+   "download": "Niżżel",
+   "downloadError": "Is-sura ma setgħetx titniżżel",
+   "deleteDownload": "Tneħħi s-sura mniżżla minn dan it-telefown?",
+   "delete": "Neħħi",
+   "cancel": "Ikkanċella",
+   "surahsShort": "suri",
+   "reciter": "Reċitatur",
+   "surahs": "Suri",
+   "downloadAllQ": "Tniżżel is-suri kollha ta' dan ir-reċitatur? Jieħdu ħafna spazju.",
+   "deleteAllQ": "Tħassar is-suri mniżżla ta' dan ir-reċitatur?",
+   "size": "Daqs",
+   "allSurahsN": "Is-suri kollha",
+   "left": "Fadal x'jitniżżel",
+   "sizeUnknown": "Id-daqs ma setax jinkiseb",
+   "noNet": "M'hemmx konnessjoni tal-internet",
+   "noNetHint": "Offline huma disponibbli biss is-suri mniżżla",
+   "more": "Aktar"
+  },
+  "premium": {
+   "title": "Premium b'assistent tal-IA",
+   "perDay": "Mistoqsijiet kuljum",
+   "period": "PERJODU",
+   "p_day": "Jum",
+   "p_week": "Ġimgħa",
+   "p_2weeks": "ġimagħtejn",
+   "p_month": "Xahar",
+   "p_6months": "6 xhur",
+   "p_year": "Sena",
+   "per_week": "fil-ġimgħa",
+   "per_month": "fix-xahar",
+   "per_6months": "kull 6 xhur",
+   "per_year": "fis-sena",
+   "total": "{n} mistoqsijiet b'kollox · {p} għal kull 100 mistoqsija",
+   "buy": "Iksbu għal {p}",
+   "renew": "Jiġġedded awtomatikament. Ikkanċella meta trid f'Google Play.",
+   "pending": "Il-ħlas qed jiġi pproċessat. Premium jinxtegħel awtomatikament.",
+   "notDone": "Ix-xiri ma tlestiex",
+   "forAccount": "Premium se jintrabat mal-kont:",
+   "transferTitle": "L-abbonament qiegħed fuq kont ieħor",
+   "transferText": "Dan l-abbonament imħallas iżda marbut ma' kont ieħor tal-app. Tmexxi Premium għall-kont attwali? L-assistent tal-IA jintefa fuq il-kont l-ieħor.",
+   "transferYes": "Mexxi",
+   "transferNo": "Ikkanċella",
+   "linkHere": "Orbot ma' dan il-kont",
+   "subscribed": "Abbonat",
+   "alreadyOwned": "Diġà għandek dan il-pjan"
+  },
+  "profile": {
+   "signIn": "Idħol",
+   "profile": "Profil",
+   "guestTitle": "M'intix dieħel fil-kont",
+   "guestText": "Idħol biex iżżomm il-bookmarks u l-kliem fil-cloud u tiftaħ Premium bl-IA",
+   "localOnly": "Għalissa kollox jinħażen biss fuq dan it-telefown",
+   "linked": "Kont ta' Google imqabbad",
+   "ofAyahs": "minn {n} versi tal-Koran",
+   "surahsDone": "Suri sħaħ: {n}",
+   "ayahsRead": "versi moqrija",
+   "premText": "Dalwaqt",
+   "aiTitle": "Assistent tal-IA",
+   "aiSub": "Spjegazzjonijiet u tweġibiet dwar versi u kliem",
+   "aiSoon": "Disponibbli dalwaqt",
+   "cancelSub": "Ikkanċella l-abbonament",
+   "deleteProfile": "Ħassar il-profil",
+   "deleteQ": "Tħassar il-profil?",
+   "deleteText": "Il-kont tiegħek u d-data kollha tiegħu (bookmarks, kliem issejvjat, progress tal-qari u storja tal-IA) se jitħassru mis-server u minn dan it-telefown. Dan ma jistax jitreġġa' lura.\n\nL-abbonament tiegħek ta' Google Play ma jiġix ikkanċellat b'dan.",
+   "cancelSubQ": "Tikkanċella l-abbonament?",
+   "cancelSubText": "Jinfetaħ Google Play, fejn tista' tikkanċella l-abbonament. Premium u l-assistent tal-IA jibqgħu jaħdmu sal-aħħar tal-perjodu mħallas.",
+   "keepSub": "Żomm",
+   "toCancel": "Iva, ikkanċella",
+   "cancel": "Lura",
+   "delete": "Ħassar",
+   "signOut": "Oħroġ",
+   "subBlockTitle": "L-ewwel ikkanċella l-abbonament",
+   "subBlockText": "Għandek abbonament Premium li jiġġedded awtomatikament. It-tħassir tal-kont ma jikkanċellahx: Google Play jibqa' jiċċarġjak. Ikkanċella l-abbonament f'Google Play, imbagħad tista' tħassar il-kont.",
+   "delWillTitle": "Se jitħassru għal dejjem:",
+   "delBookmarks": "Bookmarks",
+   "delWords": "Kliem issejvjat",
+   "delProgress": "Progress tal-qari",
+   "delAiHistory": "Storja tal-IA",
+   "delSubNote": "L-abbonament tiegħek ta' Google Play ma jiġix ikkanċellat b'dan.",
+   "subNextTitle": "X'jiġri wara:",
+   "subOpensPlay": "Jinfetaħ Google Play",
+   "subWorksUntil": "Premium jaħdem sa tmiem il-perjodu",
+   "subNoCharges": "L-ebda ħlas ġdid"
+  },
+  "onboarding": {
+   "lang": "LINGWA",
+   "syncTitle": "Idħol u żomm kollox",
+   "syncText": "Bookmarks u kliem fil-cloud, il-post tal-qari fuq kull apparat",
+   "premTitle": "Premium bl-IA",
+   "premText": "Disponibbli wara li tidħol",
+   "google": "Idħol b'Google",
+   "skip": "Aqbeż",
+   "terms": "Jekk tkompli, tkun qed taċċetta t-Termini u l-Politika tal-Privatezza",
+   "soon": "Id-dħul b'Google ġej dalwaqt",
+   "netError": "M'hemmx internet. Il-lingwa ma tniżżlitx. Qabbad u erġa' pprova",
+   "retry": "Erġa' pprova",
+   "loading": "Qed titgħabba l-lingwa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Il-fajl tal-lingwa ma nstabx fuq GitHub (404). Iċċekkja l-isem tal-kont, li r-repożitorju huwa pubbliku u li l-fajls qegħdin fl-għerq tiegħu",
+   "failed": "Id-dħul falla. Erġa' pprova"
+  },
+  "legal": {
+   "terms": "Termini",
+   "privacy": "Privatezza",
+   "offline": "Ma setax jitgħabba. Iċċekkja l-konnessjoni tal-internet u erġa' pprova."
+  },
+  "recite": {
+   "mode_voice": "Irreċita",
+   "voiceTap": "Agħfas u rreċita",
+   "voiceListening": "Qed nisma'",
+   "voiceLoading": "Qed jitgħabba l-mudell…",
+   "voiceNoStt": "L-għarfien tal-vuċi mhux disponibbli. Niżżel il-mudell hawn taħt.",
+   "voiceNoArabic": "L-input bil-vuċi bl-Għarbi mhux installat. Niżżel il-mudell hawn taħt.",
+   "voiceMic": "M'hemmx aċċess għall-mikrofonu. Ippermettih mis-settings tat-telefown.",
+   "voiceLoad": "L-għarfien ma setax jibda. Erġa' pprova.",
+   "voiceUseSystem": "Uża l-għarfien tas-sistema",
+   "voiceErr": "Żball",
+   "voiceDone": "Lest",
+   "tileErr": "żbalji",
+   "tileTime": "ħin",
+   "tileHints": "ħjiel",
+   "repeat": "Reviżjoni",
+   "asrLog": "Log tal-għarfien",
+   "asrCopy": "Ikkopja",
+   "modelTitle": "Għarfien preċiż tar-reċitazzjoni",
+   "modelSub": "Mudell tal-Koran, 60 MB. Jaħdem offline",
+   "modelDownload": "Niżżel",
+   "modelCancel": "Ikkanċella",
+   "modelDelete": "Ħassar",
+   "modelReady": "Il-mudell installat",
+   "modelError": "It-tniżżil falla. Iċċekkja l-konnessjoni",
+   "surahOf": "Sura {n} minn {t}",
+   "pageOf": "Paġna {p} minn {n}",
+   "voiceNoNet": "M'hemmx internet. Niżżel il-mudell tal-Koran mis-Settings: jaħdem offline.",
+   "reciteClose": "Agħlaq",
+   "hint_read": "Irreċita b'leħen għoli",
+   "hint_readSub": "It-test moħbi. Il-kliem jidher hekk kif tirreċitah.",
+   "hint_hint": "Agħfas fuq numru ta' vers",
+   "hint_hintSub": "Ħjiel: il-kelma li jmiss tidher għal mument.",
+   "hint_err": "Żball: il-vers mill-ġdid",
+   "hint_errSub": "Il-vers jerġa' jinħeba. Irreċitah mill-bidu.",
+   "hint_start": "Ibda"
+  },
+  "rate": {
+   "title": "Agħti rating lill-app 114",
+   "cancel": "Ikkanċella"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

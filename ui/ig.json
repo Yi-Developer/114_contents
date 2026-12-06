@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ig",
+ "groups": {
+  "app": {
+   "subtitle": "114 · OKWU N'OKWU",
+   "search": "Chọọ sura…",
+   "prev": "‹  Nke gara aga",
+   "next": "Nke na-esote  ›",
+   "surah": "SURA",
+   "meaning": "Pụtara",
+   "ayahs": "Aya",
+   "ayah": "Aya",
+   "settings": "Ntọala",
+   "display": "Ngosipụta",
+   "showTranslation": "Gosi ntụgharị",
+   "showTranslit": "Gosi otu e si akpọ ya",
+   "arFontSize": "Nha mkpụrụedemede Arabik",
+   "trFontSize": "Nha mkpụrụedemede ntụgharị",
+   "translitSize": "Nha nke otu e si akpọ ya",
+   "sidebarColor": "Agba ibe sura",
+   "parchment": "Akpụkpọ akwụkwọ",
+   "white": "Ọcha",
+   "dark": "Ọchịchịrị",
+   "wordAlign": "Nhazi okwu",
+   "center": "Etiti",
+   "rtlAlign": "Aka nri gaa aka ekpe",
+   "appLang": "Asụsụ ngwa",
+   "langSoon": "N'oge na-adịghị anya",
+   "arFont": "Ụdị mkpụrụedemede sura",
+   "trFont": "Ụdị mkpụrụedemede ntụgharị",
+   "both": "Ha abụọ",
+   "fullMeaning": "NKỌWA ZURU EZU",
+   "noTranslation": "A ga-agbakwunye ntụgharị maka asụsụ a ma emechaa.",
+   "done": "Emechaala",
+   "notes": "Ndetu",
+   "noNotes": "Enwebeghị ndetu",
+   "offlineTitle": "Ntụgharị na-enweghị ịntanetị",
+   "offlineHint": "A na-ebudata ntụgharị okwu site na ịntanetị. Budata ha ka ị gụọ na-enweghị ịntanetị.",
+   "offlineDownload": "Budata",
+   "offlineReady": "Ebudatala · dị na-enweghị ịntanetị",
+   "offlineDelete": "Hichapụ",
+   "offlineUpdate": "Melite",
+   "offlineError": "Mbudata adaala. Lelee njikọ ịntanetị gị.",
+   "langLoading": "A na-ebu asụsụ…",
+   "wordsLoading": "A na-ebu ntụgharị…",
+   "wordsOffline": "Enweghị ịntanetị: ntụgharị okwu adịghị. Budata ha na Ntọala.",
+   "ayahOne": "aya",
+   "ayahFew": "aya",
+   "ayahMany": "aya",
+   "pluralRule": "none",
+   "contactDev": "Kpọtụrụ onye mepụtara ngwa",
+   "emailCopied": "E depụtaghachila adreesị email",
+   "downloadSize": "Nha mbudata",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Ndetu",
+   "copy": "Depụtaghachi",
+   "audio": "Ụda",
+   "noteAdded": "Agbakwunyela ndetu",
+   "noteRemoved": "Ewepụla ndetu",
+   "copied": "E depụtaghachila aya",
+   "audioSoon": "A na-akpọ ụda",
+   "notReady": "A na-akwado sura a",
+   "savedWords": "Okwu echekwara",
+   "ayahBg": "Ndabere aya",
+   "bg_white": "Ọcha",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Ntụ ntụ",
+   "bg_night": "Abalị",
+   "bg_black": "Oji",
+   "allSurahs": "Sura niile",
+   "bookmarks": "Akara ibe",
+   "wordSaved": "Echekwala okwu",
+   "saveWord": "Chekwaa okwu",
+   "empty": "Ọ dịbeghị ihe dị ebe a",
+   "theme": "Isiokwu ọdịdị",
+   "light": "Ìhè",
+   "darkMode": "Ọchịchịrị",
+   "auto": "Akpaaka",
+   "close": "Mechie",
+   "bookmarkAdd": "Chekwaa",
+   "unsaveWord": "Megharịa",
+   "wordRemoved": "Ewepụla okwu n'ime ndị echekwara",
+   "readMode": "Ọnọdụ ọgụgụ",
+   "whole": "Na-aga n'ihu",
+   "byPages": "Site n'ibe",
+   "quranFull": "Kuran dum",
+   "translationMode": "Ntụgharị",
+   "mode": "Ọnọdụ",
+   "pages": "Ibe",
+   "font": "Ụdị mkpụrụedemede",
+   "reciter": "Onye na-agụ",
+   "bismillahTr": "N'aha Allah, Onye Obi Ebere, Onye Amara",
+   "all": "Ha niile",
+   "ready": "Dị njikere",
+   "withNotes": "Nwere ndetu",
+   "juz": "Juz",
+   "continue": "Gaa n'ihu ịgụ",
+   "startReading": "Malite ịgụ",
+   "bookmarksLow": "Akara ibe",
+   "wordsInList": "Okwu",
+   "readOf": "Agụọla",
+   "preparing": "A na-akwado ya",
+   "home": "Ụlọ",
+   "words": "Okwu",
+   "subtitle": "Nkọwa okwu nke Kuran Nsọ",
+   "audioError": "Enweghị ike ibu ụda",
+   "aaDownloadQ": "Budata ụda aya niile nke onye na-agụ a? Ọ na-ewe nnukwu ohere.",
+   "aaDeleteQ": "Hichapụ ụda aya ebudatara nke onye na-agụ a?",
+   "aaError": "Enweghị ike ibudata ụda. Lelee njikọ gị.",
+   "aaOffline": "na-enweghị ịntanetị",
+   "copyWord": "Depụtaghachi",
+   "copiedShort": "E depụtaghachila",
+   "showArExplain": "Nkọwa n'Arabik",
+   "hintWord": "Pịa otu okwu",
+   "hintWordSub": "Ntụgharị na nkọwa",
+   "hintAyah": "Pịa nọmba aya",
+   "hintAyahSub": "Akara ibe, depụtaghachi, ụda"
+  },
+  "ai_chat": {
+   "left": "Ajụjụ {n} fọdụrụ taa",
+   "hint": "Jụọ",
+   "choose": "Gịnị ka m ga-akọwa n'aya a?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Nyochaa aya a dịka iwu tajwid si dị: iwu ndị dị na ya, n'okwu ndị ole, na otu e si agụ ha nke ọma.",
+   "q_explain": "Kọwaa ihe aya a pụtara dabere na tafsir ndị a pụrụ ịtụkwasị obi, ma kpọọ aha isi mmalite ndị ị dabere na ha.",
+   "c_explain": "Kọwaa aya",
+   "c_words": "Okwu n'okwu",
+   "c_context": "Gburugburu okwu",
+   "c_surah": "Gbasara sura a",
+   "c_themes": "Isi okwu ndị bụ isi",
+   "needPremium": "Onye inyeaka AI bụ akụkụ nke Premium",
+   "subscribe": "Debanye aha",
+   "copy": "Depụtaghachi",
+   "copied": "E depụtaghachila",
+   "error": "Enwetaghị azịza. Biko nwaa ọzọ.",
+   "leftShort": "Fọdụrụ: {n}",
+   "history": "Akụkọ ihe mere",
+   "backToChat": "Mkparịta ụka",
+   "newChat": "Mkparịta ụka ọhụrụ",
+   "noChats": "Enwebeghị mkparịta ụka echekwara",
+   "expand": "Ihuenyo zuru ezu",
+   "collapse": "Belata",
+   "ayahWord": "aya"
+  },
+  "ai_history": {
+   "history": "Akụkọ ihe mere",
+   "bills": "Akwụkwọ nnata",
+   "deleteAll": "Hichapụ ha niile",
+   "deleteAllText": "Hichapụ akụkọ arịrịọ niile? Enweghị ike ịmegharị nke a.",
+   "emptyHistory": "Enwebeghị arịrịọ AI",
+   "emptyBills": "Enwebeghị ịkwụ ụgwọ",
+   "paid": "Akwụọla",
+   "managePlay": "Jikwaa na Google Play"
+  },
+  "mp3": {
+   "reciters": "Ndị na-agụ",
+   "all": "Ha niile",
+   "listen": "Gee sura ntị",
+   "nowPlaying": "Na-akpọ ugbu a",
+   "tapToListen": "MP3 sura",
+   "pickSurah": "Họrọ sura n'okpuru",
+   "notAvailable": "Onye na-agụ a enweghị ya",
+   "loading": "A na-ebu ndị na-agụ…",
+   "loadError": "Enweghị ike ibu ndị na-agụ. Lelee njikọ gị.",
+   "playError": "Enweghị ike ịkpọ ụda",
+   "retry": "Nwaa ọzọ",
+   "searchReciter": "Chọọ onye na-agụ",
+   "variants": "ọgụgụ",
+   "shuffle": "Gwakọta",
+   "repeat": "Kpọghachi sura",
+   "download": "Budata",
+   "downloadError": "Enweghị ike ibudata sura",
+   "deleteDownload": "Wepụ sura ebudatara na ekwentị a?",
+   "delete": "Wepụ",
+   "cancel": "Kagbuo",
+   "surahsShort": "sura",
+   "reciter": "Onye na-agụ",
+   "surahs": "Sura",
+   "downloadAllQ": "Budata sura niile nke onye na-agụ a? Ọ na-ewe nnukwu ohere.",
+   "deleteAllQ": "Hichapụ sura ebudatara nke onye na-agụ a?",
+   "size": "Nha",
+   "allSurahsN": "Sura niile",
+   "left": "Fọdụrụ ibudata",
+   "sizeUnknown": "Enweghị ike inweta nha",
+   "noNet": "Enweghị njikọ ịntanetị",
+   "noNetHint": "Na-enweghị ịntanetị, naanị sura ebudatara dị",
+   "more": "Ọzọ"
+  },
+  "premium": {
+   "title": "Premium nwere onye inyeaka AI",
+   "perDay": "Ajụjụ kwa ụbọchị",
+   "period": "OGE",
+   "p_day": "Ụbọchị",
+   "p_week": "Izu",
+   "p_2weeks": "Izu 2",
+   "p_month": "Ọnwa",
+   "p_6months": "Ọnwa 6",
+   "p_year": "Afọ",
+   "per_week": "kwa izu",
+   "per_month": "kwa ọnwa",
+   "per_6months": "kwa ọnwa 6",
+   "per_year": "kwa afọ",
+   "total": "Ajụjụ {n} n'ozuzu · {p} maka ajụjụ 100",
+   "buy": "Nweta ya na {p}",
+   "renew": "Ọ na-emegharị onwe ya. Kagbuo n'oge ọ bụla na Google Play.",
+   "pending": "A na-arụ ọrụ na ịkwụ ụgwọ. Premium ga-agbanye n'onwe ya.",
+   "notDone": "Emechaghị ịzụta",
+   "forAccount": "A ga-ejikọ Premium na akaụntụ:",
+   "transferTitle": "Ndebanye aha dị na akaụntụ ọzọ",
+   "transferText": "A kwụọla ụgwọ ndebanye aha a, mana e jikọrọ ya na akaụntụ ọzọ nke ngwa a. Bufee Premium na akaụntụ ugbu a? A ga-agbanyụ onye inyeaka AI na akaụntụ nke ọzọ.",
+   "transferYes": "Bufee",
+   "transferNo": "Kagbuo",
+   "linkHere": "Jikọọ na akaụntụ a",
+   "subscribed": "I debanyela aha",
+   "alreadyOwned": "I nweelarị atụmatụ a"
+  },
+  "profile": {
+   "signIn": "Banye",
+   "profile": "Profaịlụ",
+   "guestTitle": "Ị banyeghị",
+   "guestText": "Banye ka i chekwaa akara ibe na okwu n'igwe ojii ma meghee Premium nwere AI",
+   "localOnly": "Ugbu a, a na-echekwa ihe niile naanị na ekwentị a",
+   "linked": "E jikọọla akaụntụ Google",
+   "ofAyahs": "n'ime aya {n} nke Kuran",
+   "surahsDone": "Sura zuru ezu: {n}",
+   "ayahsRead": "aya agụrụ",
+   "premText": "Na-abịa n'oge na-adịghị anya",
+   "aiTitle": "Onye inyeaka AI",
+   "aiSub": "Nkọwa na azịza gbasara aya na okwu",
+   "aiSoon": "Ga-adị n'oge na-adịghị anya",
+   "cancelSub": "Kagbuo ndebanye aha",
+   "deleteProfile": "Hichapụ profaịlụ",
+   "deleteQ": "Hichapụ profaịlụ?",
+   "deleteText": "A ga-ehichapụ akaụntụ gị na data ya niile (akara ibe, okwu echekwara, ọganihu ọgụgụ na akụkọ AI) na sava nakwa na ekwentị a. Enweghị ike ịmegharị nke a.\n\nNke a anaghị akagbu ndebanye aha Google Play gị.",
+   "cancelSubQ": "Kagbuo ndebanye aha?",
+   "cancelSubText": "Google Play ga-emepe, ebe ị nwere ike ịkagbu ndebanye aha. Premium na onye inyeaka AI ga-arụ ọrụ ruo na njedebe nke oge a kwụrụ ụgwọ ya.",
+   "keepSub": "Debe",
+   "toCancel": "Ee, kagbuo",
+   "cancel": "Laghachi",
+   "delete": "Hichapụ",
+   "signOut": "Pụọ",
+   "subBlockTitle": "Buru ụzọ kagbuo ndebanye aha gị",
+   "subBlockText": "I nwere ndebanye aha Premium nke na-emegharị onwe ya. Ihichapụ akaụntụ gị anaghị akagbu ya: Google Play ga-anọgide na-ana gị ego. Kagbuo ndebanye aha na Google Play, mgbe ahụ ị nwere ike ihichapụ akaụntụ gị.",
+   "delWillTitle": "A ga-ehichapụ ruo mgbe ebighị ebi:",
+   "delBookmarks": "Akara ibe",
+   "delWords": "Okwu echekwara",
+   "delProgress": "Ọganihu ọgụgụ",
+   "delAiHistory": "Akụkọ AI",
+   "delSubNote": "Nke a anaghị akagbu ndebanye aha Google Play gị.",
+   "subNextTitle": "Ihe ga-esote:",
+   "subOpensPlay": "Google Play ga-emepe",
+   "subWorksUntil": "Premium na-arụ ọrụ ruo mgbe oge ahụ gwụrụ",
+   "subNoCharges": "Enweghị ụgwọ ọhụrụ"
+  },
+  "onboarding": {
+   "lang": "ASỤSỤ",
+   "syncTitle": "Banye ma debe ihe niile",
+   "syncText": "Akara ibe na okwu n'igwe ojii, ebe ọgụgụ na ngwaọrụ ọ bụla",
+   "premTitle": "Premium nwere AI",
+   "premText": "Dị mgbe ị banyechara",
+   "google": "Jiri Google banye",
+   "skip": "Mafere",
+   "terms": "Site n'ịga n'ihu, ị nabatara Usoro na Iwu Nzuzo",
+   "soon": "Iji Google banye na-abịa n'oge na-adịghị anya",
+   "netError": "Enweghị ịntanetị. Ebudataghị asụsụ. Jikọọ ma nwaa ọzọ",
+   "retry": "Nwaa ọzọ",
+   "loading": "A na-ebu asụsụ…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Ahụghị faịlụ asụsụ na GitHub (404). Lelee aha akaụntụ, na ebe nchekwa ahụ bụ nke ọha, nakwa na faịlụ dị na mgbọrọgwụ ya",
+   "failed": "Mbanye adaala. Biko nwaa ọzọ"
+  },
+  "legal": {
+   "terms": "Usoro",
+   "privacy": "Nzuzo",
+   "offline": "Enweghị ike ibu. Lelee njikọ ịntanetị gị ma nwaa ọzọ."
+  },
+  "recite": {
+   "mode_voice": "Gụọ n'isi",
+   "voiceTap": "Pịa ma gụọ",
+   "voiceListening": "Ana m ege ntị",
+   "voiceLoading": "A na-ebu ihe nlereanya…",
+   "voiceNoStt": "Nghọta okwu adịghị. Budata ihe nlereanya n'okpuru.",
+   "voiceNoArabic": "E tinyeghị ntinye olu Arabik. Budata ihe nlereanya n'okpuru.",
+   "voiceMic": "Enweghị ohere igwe okwu. Kwe ka o nwee na ntọala ekwentị.",
+   "voiceLoad": "Enweghị ike ịmalite nghọta. Biko nwaa ọzọ.",
+   "voiceUseSystem": "Jiri nghọta nke sistemụ",
+   "voiceErr": "Mmejọ",
+   "voiceDone": "Emechaala",
+   "tileErr": "mmejọ",
+   "tileTime": "oge",
+   "tileHints": "ntụaka",
+   "repeat": "Nyochaghachi",
+   "asrLog": "Ndekọ nghọta",
+   "asrCopy": "Depụtaghachi",
+   "modelTitle": "Nghọta ọgụgụ ziri ezi",
+   "modelSub": "Ihe nlereanya Kuran, 60 MB. Ọ na-arụ ọrụ na-enweghị ịntanetị",
+   "modelDownload": "Budata",
+   "modelCancel": "Kagbuo",
+   "modelDelete": "Hichapụ",
+   "modelReady": "E tinyela ihe nlereanya",
+   "modelError": "Mbudata adaala. Lelee njikọ gị",
+   "surahOf": "Sura {n} n'ime {t}",
+   "pageOf": "Ibe {p} n'ime {n}",
+   "voiceNoNet": "Enweghị ịntanetị. Budata ihe nlereanya Kuran na Ntọala: ọ na-arụ ọrụ na-enweghị ịntanetị.",
+   "reciteClose": "Mechie",
+   "hint_read": "Gụọ n'olu dara ụda",
+   "hint_readSub": "E zoro ederede. Okwu na-apụta ka ị na-agụ ha.",
+   "hint_hint": "Pịa nọmba aya",
+   "hint_hintSub": "Ntụaka: okwu na-esote na-apụta nwa oge.",
+   "hint_err": "Mmejọ: aya ọzọ",
+   "hint_errSub": "Aya ga-ezo ọzọ. Gụọ ya site na mmalite.",
+   "hint_start": "Malite"
+  },
+  "rate": {
+   "title": "Nye ngwa 114 akara",
+   "cancel": "Kagbuo"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "id",
+ "groups": {
+  "app": {
+   "subtitle": "114 · KATA DEMI KATA",
+   "search": "Cari surah…",
+   "prev": "‹  Sebelumnya",
+   "next": "Berikutnya  ›",
+   "surah": "SURAH",
+   "meaning": "Makna",
+   "ayahs": "Ayat",
+   "ayah": "Ayat",
+   "settings": "Pengaturan",
+   "display": "Tampilan",
+   "showTranslation": "Tampilkan terjemahan",
+   "showTranslit": "Tampilkan transkripsi",
+   "arFontSize": "Ukuran huruf Arab",
+   "trFontSize": "Ukuran huruf terjemahan",
+   "translitSize": "Ukuran transkripsi",
+   "sidebarColor": "Warna halaman surah",
+   "parchment": "Perkamen",
+   "white": "Putih",
+   "dark": "Gelap",
+   "wordAlign": "Perataan kata",
+   "center": "Tengah",
+   "rtlAlign": "Kanan ke kiri",
+   "appLang": "Bahasa aplikasi",
+   "langSoon": "Segera",
+   "arFont": "Font surah",
+   "trFont": "Font terjemahan",
+   "both": "Keduanya",
+   "fullMeaning": "MAKNA LENGKAP",
+   "noTranslation": "Terjemahan untuk bahasa ini akan ditambahkan nanti.",
+   "done": "Selesai",
+   "notes": "Catatan",
+   "noNotes": "Belum ada catatan",
+   "offlineTitle": "Terjemahan offline",
+   "offlineHint": "Terjemahan kata dimuat dari internet. Unduh agar bisa membaca tanpa internet.",
+   "offlineDownload": "Unduh",
+   "offlineReady": "Terunduh · tersedia offline",
+   "offlineDelete": "Hapus",
+   "offlineUpdate": "Perbarui",
+   "offlineError": "Unduhan gagal. Periksa koneksi internet Anda.",
+   "langLoading": "Memuat bahasa…",
+   "wordsLoading": "Memuat terjemahan…",
+   "wordsOffline": "Tidak ada internet: terjemahan kata tidak tersedia. Unduh di Pengaturan.",
+   "ayahOne": "ayat",
+   "ayahFew": "ayat",
+   "ayahMany": "ayat",
+   "pluralRule": "none",
+   "contactDev": "Hubungi pengembang",
+   "emailCopied": "Email disalin",
+   "downloadSize": "Ukuran unduhan",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makkah",
+   "Мединская": "Madinah"
+  },
+  "reader": {
+   "note": "Catatan",
+   "copy": "Salin",
+   "audio": "Audio",
+   "noteAdded": "Catatan ditambahkan",
+   "noteRemoved": "Catatan dihapus",
+   "copied": "Ayat disalin",
+   "audioSoon": "Memutar audio",
+   "notReady": "Surah ini sedang disiapkan",
+   "savedWords": "Kata tersimpan",
+   "ayahBg": "Latar ayat",
+   "bg_white": "Putih",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Abu-abu",
+   "bg_night": "Malam",
+   "bg_black": "Hitam",
+   "allSurahs": "Semua surah",
+   "bookmarks": "Penanda",
+   "wordSaved": "Kata disimpan",
+   "saveWord": "Simpan kata",
+   "empty": "Belum ada apa-apa di sini",
+   "theme": "Tema",
+   "light": "Terang",
+   "darkMode": "Gelap",
+   "auto": "Otomatis",
+   "close": "Tutup",
+   "bookmarkAdd": "Simpan",
+   "unsaveWord": "Urungkan",
+   "wordRemoved": "Kata dihapus dari yang tersimpan",
+   "readMode": "Mode baca",
+   "whole": "Bersambung",
+   "byPages": "Per halaman",
+   "quranFull": "Al-Qur'an lengkap",
+   "translationMode": "Terjemahan",
+   "mode": "Mode",
+   "pages": "Halaman",
+   "font": "Font",
+   "reciter": "Qari",
+   "bismillahTr": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang",
+   "all": "Semua",
+   "ready": "Siap",
+   "withNotes": "Dengan catatan",
+   "juz": "Juz",
+   "continue": "Lanjutkan membaca",
+   "startReading": "Mulai membaca",
+   "bookmarksLow": "Penanda",
+   "wordsInList": "Kata",
+   "readOf": "Dibaca",
+   "preparing": "Sedang disiapkan",
+   "home": "Beranda",
+   "words": "Kata",
+   "subtitle": "Makna kata-kata Al-Qur'an yang Mulia",
+   "audioError": "Audio tidak dapat dimuat",
+   "aaDownloadQ": "Unduh audio semua ayat dari qari ini? Ini memakan banyak ruang.",
+   "aaDeleteQ": "Hapus audio ayat yang sudah diunduh dari qari ini?",
+   "aaError": "Audio tidak dapat diunduh. Periksa koneksi Anda.",
+   "aaOffline": "offline",
+   "copyWord": "Salin",
+   "copiedShort": "Disalin",
+   "showArExplain": "Penjelasan bahasa Arab",
+   "hintWord": "Ketuk sebuah kata",
+   "hintWordSub": "Terjemahan dan penjelasan",
+   "hintAyah": "Ketuk nomor ayat",
+   "hintAyahSub": "Penanda, salin, audio"
+  },
+  "ai_chat": {
+   "left": "Sisa {n} pertanyaan hari ini",
+   "hint": "Tanya",
+   "choose": "Apa yang perlu saya jelaskan dari ayat ini?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analisislah ayat ini menurut kaidah tajwid: kaidah apa saja yang ada, pada kata yang mana, dan bagaimana cara membacanya dengan benar.",
+   "q_explain": "Jelaskan makna ayat ini berdasarkan tafsir-tafsir yang tepercaya dan sebutkan sumber yang kamu jadikan sandaran.",
+   "c_explain": "Jelaskan ayat",
+   "c_words": "Kata demi kata",
+   "c_context": "Konteks",
+   "c_surah": "Tentang surah ini",
+   "c_themes": "Tema utama",
+   "needPremium": "Asisten AI adalah bagian dari Premium",
+   "subscribe": "Berlangganan",
+   "copy": "Salin",
+   "copied": "Disalin",
+   "error": "Tidak dapat memperoleh jawaban. Silakan coba lagi.",
+   "leftShort": "Sisa: {n}",
+   "history": "Riwayat",
+   "backToChat": "Obrolan",
+   "newChat": "Obrolan baru",
+   "noChats": "Belum ada obrolan tersimpan",
+   "expand": "Layar penuh",
+   "collapse": "Ciutkan",
+   "ayahWord": "ayat"
+  },
+  "ai_history": {
+   "history": "Riwayat",
+   "bills": "Tanda terima",
+   "deleteAll": "Hapus semua",
+   "deleteAllText": "Hapus seluruh riwayat permintaan? Tindakan ini tidak dapat dibatalkan.",
+   "emptyHistory": "Belum ada permintaan AI",
+   "emptyBills": "Belum ada pembayaran",
+   "paid": "Dibayar",
+   "managePlay": "Kelola di Google Play"
+  },
+  "mp3": {
+   "reciters": "Para qari",
+   "all": "Semua",
+   "listen": "Dengarkan surah",
+   "nowPlaying": "Sedang diputar",
+   "tapToListen": "MP3 surah",
+   "pickSurah": "Pilih surah di bawah",
+   "notAvailable": "Tidak ada pada qari ini",
+   "loading": "Memuat para qari…",
+   "loadError": "Para qari tidak dapat dimuat. Periksa koneksi Anda.",
+   "playError": "Audio tidak dapat diputar",
+   "retry": "Coba lagi",
+   "searchReciter": "Cari qari",
+   "variants": "bacaan",
+   "shuffle": "Acak",
+   "repeat": "Ulangi surah",
+   "download": "Unduh",
+   "downloadError": "Surah tidak dapat diunduh",
+   "deleteDownload": "Hapus surah yang sudah diunduh dari ponsel ini?",
+   "delete": "Hapus",
+   "cancel": "Batal",
+   "surahsShort": "surah",
+   "reciter": "Qari",
+   "surahs": "Surah",
+   "downloadAllQ": "Unduh semua surah dari qari ini? Ini memakan banyak ruang.",
+   "deleteAllQ": "Hapus surah yang sudah diunduh dari qari ini?",
+   "size": "Ukuran",
+   "allSurahsN": "Semua surah",
+   "left": "Sisa unduhan",
+   "sizeUnknown": "Ukuran tidak dapat diketahui",
+   "noNet": "Tidak ada koneksi internet",
+   "noNetHint": "Saat offline hanya surah yang sudah diunduh yang tersedia",
+   "more": "Lainnya"
+  },
+  "premium": {
+   "title": "Premium dengan asisten AI",
+   "perDay": "Pertanyaan per hari",
+   "period": "PERIODE",
+   "p_day": "Hari",
+   "p_week": "Minggu",
+   "p_2weeks": "2 minggu",
+   "p_month": "Bulan",
+   "p_6months": "6 bulan",
+   "p_year": "Tahun",
+   "per_week": "per minggu",
+   "per_month": "per bulan",
+   "per_6months": "per 6 bulan",
+   "per_year": "per tahun",
+   "total": "Total {n} pertanyaan · {p} per 100 pertanyaan",
+   "buy": "Dapatkan seharga {p}",
+   "renew": "Diperpanjang otomatis. Batalkan kapan saja di Google Play.",
+   "pending": "Pembayaran sedang diproses. Premium akan aktif secara otomatis.",
+   "notDone": "Pembelian tidak selesai",
+   "forAccount": "Premium akan ditautkan ke akun:",
+   "transferTitle": "Langganan ada di akun lain",
+   "transferText": "Langganan ini sudah dibayar, tetapi ditautkan ke akun aplikasi yang lain. Pindahkan Premium ke akun saat ini? Asisten AI akan dimatikan di akun lainnya.",
+   "transferYes": "Pindahkan",
+   "transferNo": "Batal",
+   "linkHere": "Tautkan ke akun ini",
+   "subscribed": "Berlangganan",
+   "alreadyOwned": "Anda sudah memiliki paket ini"
+  },
+  "profile": {
+   "signIn": "Masuk",
+   "profile": "Profil",
+   "guestTitle": "Anda belum masuk",
+   "guestText": "Masuk untuk menyimpan penanda dan kata di cloud serta membuka Premium dengan AI",
+   "localOnly": "Untuk saat ini semuanya hanya disimpan di ponsel ini",
+   "linked": "Akun Google terhubung",
+   "ofAyahs": "dari {n} ayat Al-Qur'an",
+   "surahsDone": "Surah lengkap: {n}",
+   "ayahsRead": "ayat dibaca",
+   "premText": "Segera hadir",
+   "aiTitle": "Asisten AI",
+   "aiSub": "Penjelasan dan jawaban tentang ayat dan kata",
+   "aiSoon": "Segera tersedia",
+   "cancelSub": "Batalkan langganan",
+   "deleteProfile": "Hapus profil",
+   "deleteQ": "Hapus profil?",
+   "deleteText": "Akun Anda dan semua datanya (penanda, kata tersimpan, kemajuan membaca, dan riwayat AI) akan dihapus dari server dan dari ponsel ini. Tindakan ini tidak dapat dibatalkan.\n\nLangganan Google Play Anda tidak dibatalkan oleh tindakan ini.",
+   "cancelSubQ": "Batalkan langganan?",
+   "cancelSubText": "Google Play akan terbuka, dan di sana Anda dapat membatalkan langganan. Premium dan asisten AI tetap berfungsi sampai akhir periode yang sudah dibayar.",
+   "keepSub": "Pertahankan",
+   "toCancel": "Ya, batalkan",
+   "cancel": "Kembali",
+   "delete": "Hapus",
+   "signOut": "Keluar",
+   "subBlockTitle": "Batalkan langganan Anda terlebih dahulu",
+   "subBlockText": "Anda memiliki langganan Premium yang diperpanjang otomatis. Menghapus akun tidak membatalkannya: Google Play akan terus menagih Anda. Batalkan langganan di Google Play, setelah itu Anda dapat menghapus akun.",
+   "delWillTitle": "Akan dihapus selamanya:",
+   "delBookmarks": "Penanda",
+   "delWords": "Kata tersimpan",
+   "delProgress": "Kemajuan membaca",
+   "delAiHistory": "Riwayat AI",
+   "delSubNote": "Langganan Google Play Anda tidak dibatalkan oleh tindakan ini.",
+   "subNextTitle": "Yang terjadi selanjutnya:",
+   "subOpensPlay": "Google Play akan terbuka",
+   "subWorksUntil": "Premium berfungsi sampai periode berakhir",
+   "subNoCharges": "Tidak ada tagihan baru"
+  },
+  "onboarding": {
+   "lang": "BAHASA",
+   "syncTitle": "Masuk agar tidak ada yang hilang",
+   "syncText": "Penanda dan kata di cloud, posisi baca di semua perangkat",
+   "premTitle": "Premium dengan AI",
+   "premText": "Tersedia setelah masuk",
+   "google": "Masuk dengan Google",
+   "skip": "Lewati",
+   "terms": "Dengan melanjutkan, Anda menyetujui Ketentuan dan Kebijakan Privasi",
+   "soon": "Masuk dengan Google segera hadir",
+   "netError": "Tidak ada internet. Bahasa tidak terunduh. Sambungkan lalu coba lagi",
+   "retry": "Coba lagi",
+   "loading": "Memuat bahasa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "File bahasa tidak ditemukan di GitHub (404). Periksa nama akun, apakah repositori bersifat publik, dan apakah file berada di akarnya",
+   "failed": "Gagal masuk. Silakan coba lagi"
+  },
+  "legal": {
+   "terms": "Ketentuan",
+   "privacy": "Privasi",
+   "offline": "Tidak dapat memuat. Periksa koneksi internet Anda lalu coba lagi."
+  },
+  "recite": {
+   "mode_voice": "Hafalan",
+   "voiceTap": "Ketuk lalu bacalah",
+   "voiceListening": "Mendengarkan",
+   "voiceLoading": "Memuat model…",
+   "voiceNoStt": "Pengenalan suara tidak tersedia. Unduh model di bawah.",
+   "voiceNoArabic": "Input suara bahasa Arab belum terpasang. Unduh model di bawah.",
+   "voiceMic": "Tidak ada akses mikrofon. Izinkan di pengaturan ponsel.",
+   "voiceLoad": "Pengenalan tidak dapat dimulai. Silakan coba lagi.",
+   "voiceUseSystem": "Gunakan pengenalan sistem",
+   "voiceErr": "Salah",
+   "voiceDone": "Selesai",
+   "tileErr": "kesalahan",
+   "tileTime": "waktu",
+   "tileHints": "petunjuk",
+   "repeat": "Ulangi",
+   "asrLog": "Log pengenalan",
+   "asrCopy": "Salin",
+   "modelTitle": "Pengenalan bacaan yang akurat",
+   "modelSub": "Model Al-Qur'an, 60 MB. Berfungsi offline",
+   "modelDownload": "Unduh",
+   "modelCancel": "Batal",
+   "modelDelete": "Hapus",
+   "modelReady": "Model terpasang",
+   "modelError": "Unduhan gagal. Periksa koneksi Anda",
+   "surahOf": "Surah {n} dari {t}",
+   "pageOf": "Halaman {p} dari {n}",
+   "voiceNoNet": "Tidak ada internet. Unduh model Al-Qur'an di Pengaturan: model ini berfungsi offline.",
+   "reciteClose": "Tutup",
+   "hint_read": "Bacalah dengan suara",
+   "hint_readSub": "Teks disembunyikan. Kata-kata muncul saat Anda membacanya.",
+   "hint_hint": "Ketuk nomor ayat",
+   "hint_hintSub": "Petunjuk: kata berikutnya ditampilkan sesaat.",
+   "hint_err": "Salah: ulangi ayat",
+   "hint_errSub": "Ayat disembunyikan lagi. Bacalah dari awal.",
+   "hint_start": "Mulai"
+  },
+  "rate": {
+   "title": "Beri nilai aplikasi 114",
+   "cancel": "Batal"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

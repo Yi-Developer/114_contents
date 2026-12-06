@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "az",
+ "groups": {
+  "app": {
+   "subtitle": "114 · SÖZBƏSÖZ",
+   "search": "Surə axtar…",
+   "prev": "‹  Əvvəlki",
+   "next": "Növbəti  ›",
+   "surah": "SURƏ",
+   "meaning": "Mənası",
+   "ayahs": "Ayələr",
+   "ayah": "Ayə",
+   "settings": "Ayarlar",
+   "display": "Görünüş",
+   "showTranslation": "Tərcüməni göstər",
+   "showTranslit": "Transkripsiyanı göstər",
+   "arFontSize": "Ərəb şriftinin ölçüsü",
+   "trFontSize": "Tərcümə şriftinin ölçüsü",
+   "translitSize": "Transkripsiyanın ölçüsü",
+   "sidebarColor": "Surə səhifəsinin rəngi",
+   "parchment": "Perqament",
+   "white": "Ağ",
+   "dark": "Tünd",
+   "wordAlign": "Sözlərin düzləndirilməsi",
+   "center": "Mərkəz",
+   "rtlAlign": "Sağdan sola",
+   "appLang": "Tətbiqin dili",
+   "langSoon": "Tezliklə",
+   "arFont": "Surə şrifti",
+   "trFont": "Tərcümə şrifti",
+   "both": "Hər ikisi",
+   "fullMeaning": "TAM MƏNASI",
+   "noTranslation": "Bu dil üçün tərcümə sonra əlavə olunacaq.",
+   "done": "Hazırdır",
+   "notes": "Qeydlər",
+   "noNotes": "Hələ qeyd yoxdur",
+   "offlineTitle": "Oflayn tərcümələr",
+   "offlineHint": "Söz tərcümələri internetdən yüklənir. İnternetsiz oxumaq üçün onları endirin.",
+   "offlineDownload": "Endir",
+   "offlineReady": "Endirilib · internetsiz əlçatandır",
+   "offlineDelete": "Sil",
+   "offlineUpdate": "Yenilə",
+   "offlineError": "Endirmək alınmadı. İnternet bağlantınızı yoxlayın.",
+   "langLoading": "Dil yüklənir…",
+   "wordsLoading": "Tərcümə yüklənir…",
+   "wordsOffline": "İnternet yoxdur: söz tərcümələri əlçatan deyil. Onları Ayarlarda endirin.",
+   "ayahOne": "ayə",
+   "ayahFew": "ayə",
+   "ayahMany": "ayə",
+   "pluralRule": "none",
+   "contactDev": "Tərtibatçı ilə əlaqə",
+   "emailCopied": "E-poçt ünvanı kopyalandı",
+   "downloadSize": "Endirmə ölçüsü",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Məkkə",
+   "Мединская": "Mədinə"
+  },
+  "reader": {
+   "note": "Qeyd",
+   "copy": "Kopyala",
+   "audio": "Audio",
+   "noteAdded": "Qeyd əlavə olundu",
+   "noteRemoved": "Qeyd silindi",
+   "copied": "Ayə kopyalandı",
+   "audioSoon": "Audio səsləndirilir",
+   "notReady": "Bu surə hazırlanır",
+   "savedWords": "Saxlanmış sözlər",
+   "ayahBg": "Ayənin fonu",
+   "bg_white": "Ağ",
+   "bg_sepia": "Sepiya",
+   "bg_grey": "Boz",
+   "bg_night": "Gecə",
+   "bg_black": "Qara",
+   "allSurahs": "Bütün surələr",
+   "bookmarks": "Əlfəcinlər",
+   "wordSaved": "Söz saxlanıldı",
+   "saveWord": "Sözü saxla",
+   "empty": "Burada hələ heç nə yoxdur",
+   "theme": "Mövzu",
+   "light": "Açıq",
+   "darkMode": "Tünd",
+   "auto": "Avto",
+   "close": "Bağla",
+   "bookmarkAdd": "Saxla",
+   "unsaveWord": "Geri qaytar",
+   "wordRemoved": "Söz saxlanmışlardan silindi",
+   "readMode": "Oxu rejimi",
+   "whole": "Bütöv",
+   "byPages": "Səhifələrlə",
+   "quranFull": "Quran tam",
+   "translationMode": "Tərcümə",
+   "mode": "Rejim",
+   "pages": "Səhifələr",
+   "font": "Şrift",
+   "reciter": "Qari",
+   "bismillahTr": "Mərhəmətli, Rəhmli Allahın adı ilə",
+   "all": "Hamısı",
+   "ready": "Hazır",
+   "withNotes": "Qeydlərlə",
+   "juz": "Cüz",
+   "continue": "Oxumağa davam et",
+   "startReading": "Oxumağa başla",
+   "bookmarksLow": "Əlfəcinlər",
+   "wordsInList": "Sözlər",
+   "readOf": "Oxunub",
+   "preparing": "Hazırlanır",
+   "home": "Əsas",
+   "words": "Sözlər",
+   "subtitle": "Müqəddəs Quran sözlərinin mənaları",
+   "audioError": "Audio yüklənmədi",
+   "aaDownloadQ": "Bu qarinin bütün ayələrinin audiosu endirilsin? Bu, çox yer tutur.",
+   "aaDeleteQ": "Bu qarinin endirilmiş ayə audiosu silinsin?",
+   "aaError": "Audionu endirmək alınmadı. Bağlantınızı yoxlayın.",
+   "aaOffline": "oflayn",
+   "copyWord": "Kopyala",
+   "copiedShort": "Kopyalandı",
+   "showArExplain": "Ərəbcə izah",
+   "hintWord": "Sözə toxunun",
+   "hintWordSub": "Tərcümə və izah",
+   "hintAyah": "Ayənin nömrəsinə toxunun",
+   "hintAyahSub": "Əlfəcin, kopyalama, audio"
+  },
+  "ai_chat": {
+   "left": "Bu gün {n} sual qalıb",
+   "hint": "Soruş",
+   "choose": "Bu ayədə nəyi izah edim?",
+   "c_tafsir": "Təfsir",
+   "c_tajwid": "Təcvid",
+   "q_tajwid": "Bu ayəni təcvid qaydalarına görə təhlil et: hansı qaydalar var, hansı sözlərdə və onları necə düzgün oxumaq lazımdır.",
+   "q_explain": "Bu ayənin mənasını etibarlı təfsirlər əsasında izah et və istinad etdiyin mənbələri göstər.",
+   "c_explain": "Ayəni izah et",
+   "c_words": "Sözbəsöz",
+   "c_context": "Kontekst",
+   "c_surah": "Bu surə haqqında",
+   "c_themes": "Əsas mövzular",
+   "needPremium": "Sİ köməkçisi Premiuma daxildir",
+   "subscribe": "Abunə ol",
+   "copy": "Kopyala",
+   "copied": "Kopyalandı",
+   "error": "Cavab almaq mümkün olmadı. Yenidən cəhd edin.",
+   "leftShort": "Qalıb: {n}",
+   "history": "Tarixçə",
+   "backToChat": "Çat",
+   "newChat": "Yeni çat",
+   "noChats": "Hələ saxlanmış çat yoxdur",
+   "expand": "Tam ekran",
+   "collapse": "Yığ",
+   "ayahWord": "ayə"
+  },
+  "ai_history": {
+   "history": "Tarixçə",
+   "bills": "Qəbzlər",
+   "deleteAll": "Hamısını sil",
+   "deleteAllText": "Bütün sorğu tarixçəsi silinsin? Bunu geri qaytarmaq olmaz.",
+   "emptyHistory": "Hələ Sİ sorğusu yoxdur",
+   "emptyBills": "Hələ ödəniş yoxdur",
+   "paid": "Ödənilib",
+   "managePlay": "Google Play-də idarə et"
+  },
+  "mp3": {
+   "reciters": "Qarilər",
+   "all": "Hamısı",
+   "listen": "Surələri dinlə",
+   "nowPlaying": "İndi səslənir",
+   "tapToListen": "Surənin MP3-ü",
+   "pickSurah": "Aşağıdan surə seçin",
+   "notAvailable": "Bu qaridə yoxdur",
+   "loading": "Qarilər yüklənir…",
+   "loadError": "Qarilər yüklənmədi. Bağlantınızı yoxlayın.",
+   "playError": "Audionu səsləndirmək alınmadı",
+   "retry": "Təkrar et",
+   "searchReciter": "Qari axtar",
+   "variants": "qiraət",
+   "shuffle": "Qarışıq",
+   "repeat": "Surəni təkrarla",
+   "download": "Endir",
+   "downloadError": "Surəni endirmək alınmadı",
+   "deleteDownload": "Endirilmiş surə bu telefondan silinsin?",
+   "delete": "Sil",
+   "cancel": "Ləğv et",
+   "surahsShort": "surə",
+   "reciter": "Qari",
+   "surahs": "Surələr",
+   "downloadAllQ": "Bu qarinin bütün surələri endirilsin? Bu, çox yer tutur.",
+   "deleteAllQ": "Bu qarinin endirilmiş surələri silinsin?",
+   "size": "Ölçü",
+   "allSurahsN": "Bütün surələr",
+   "left": "Endirmək qalıb",
+   "sizeUnknown": "Ölçünü öyrənmək mümkün olmadı",
+   "noNet": "İnternet bağlantısı yoxdur",
+   "noNetHint": "İnternetsiz yalnız endirilmiş surələr əlçatandır",
+   "more": "Daha çox"
+  },
+  "premium": {
+   "title": "Sİ köməkçisi ilə Premium",
+   "perDay": "Gündə sual sayı",
+   "period": "MÜDDƏT",
+   "p_day": "Gün",
+   "p_week": "Həftə",
+   "p_2weeks": "2 həftə",
+   "p_month": "Ay",
+   "p_6months": "6 ay",
+   "p_year": "İl",
+   "per_week": "həftədə",
+   "per_month": "ayda",
+   "per_6months": "6 aya",
+   "per_year": "ildə",
+   "total": "Cəmi {n} sual · 100 sual üçün {p}",
+   "buy": "{p} qiymətinə al",
+   "renew": "Avtomatik yenilənir. İstənilən vaxt Google Play-də ləğv edə bilərsiniz.",
+   "pending": "Ödəniş emal olunur. Premium avtomatik aktivləşəcək.",
+   "notDone": "Alış tamamlanmadı",
+   "forAccount": "Premium bu hesaba bağlanacaq:",
+   "transferTitle": "Abunəlik başqa hesabdadır",
+   "transferText": "Bu abunəlik ödənilib, lakin tətbiqin başqa hesabına bağlıdır. Premium cari hesaba köçürülsün? Digər hesabda Sİ köməkçisi söndürüləcək.",
+   "transferYes": "Köçür",
+   "transferNo": "Ləğv et",
+   "linkHere": "Bu hesaba bağla",
+   "subscribed": "Abunə olunub",
+   "alreadyOwned": "Bu tarif sizdə artıq var"
+  },
+  "profile": {
+   "signIn": "Daxil ol",
+   "profile": "Profil",
+   "guestTitle": "Siz daxil olmamısınız",
+   "guestText": "Əlfəcinləri və sözləri buludda saxlamaq və Sİ ilə Premiumu açmaq üçün daxil olun",
+   "localOnly": "Hələlik hər şey yalnız bu telefonda saxlanılır",
+   "linked": "Google hesabı qoşulub",
+   "ofAyahs": "Quranın {n} ayəsindən",
+   "surahsDone": "Tam surələr: {n}",
+   "ayahsRead": "ayə oxunub",
+   "premText": "Tezliklə",
+   "aiTitle": "Sİ köməkçisi",
+   "aiSub": "Ayələr və sözlər haqqında izahlar və cavablar",
+   "aiSoon": "Tezliklə əlçatan olacaq",
+   "cancelSub": "Abunəliyi ləğv et",
+   "deleteProfile": "Profili sil",
+   "deleteQ": "Profil silinsin?",
+   "deleteText": "Hesabınız və onun bütün məlumatları (əlfəcinlər, saxlanmış sözlər, oxu irəliləyişi və Sİ tarixçəsi) serverdən və bu telefondan silinəcək. Bunu geri qaytarmaq olmaz.\n\nGoogle Play abunəliyiniz bununla ləğv olunmur.",
+   "cancelSubQ": "Abunəlik ləğv edilsin?",
+   "cancelSubText": "Google Play açılacaq, orada abunəliyi ləğv edə bilərsiniz. Premium və Sİ köməkçisi ödənilmiş müddətin sonuna qədər işləyəcək.",
+   "keepSub": "Saxla",
+   "toCancel": "Bəli, ləğv et",
+   "cancel": "İmtina",
+   "delete": "Sil",
+   "signOut": "Çıxış",
+   "subBlockTitle": "Əvvəlcə abunəliyi ləğv edin",
+   "subBlockText": "Sizin avtomatik yenilənən Premium abunəliyiniz var. Hesabın silinməsi onu ləğv etmir: Google Play pul tutmağa davam edəcək. Abunəliyi Google Play-də ləğv edin, sonra hesabınızı silə bilərsiniz.",
+   "delWillTitle": "Həmişəlik silinəcək:",
+   "delBookmarks": "Əlfəcinlər",
+   "delWords": "Saxlanmış sözlər",
+   "delProgress": "Oxu irəliləyişi",
+   "delAiHistory": "Sİ tarixçəsi",
+   "delSubNote": "Google Play abunəliyiniz bununla ləğv olunmur.",
+   "subNextTitle": "Sonra nə olacaq:",
+   "subOpensPlay": "Google Play açılacaq",
+   "subWorksUntil": "Premium müddətin sonuna qədər işləyir",
+   "subNoCharges": "Yeni ödəniş tutulmayacaq"
+  },
+  "onboarding": {
+   "lang": "DİL",
+   "syncTitle": "Daxil olun, heç nə itməsin",
+   "syncText": "Əlfəcinlər və sözlər buludda, oxu yeri bütün cihazlarda",
+   "premTitle": "Sİ ilə Premium",
+   "premText": "Daxil olduqdan sonra əlçatandır",
+   "google": "Google ilə daxil ol",
+   "skip": "Ötür",
+   "terms": "Davam etməklə Şərtləri və Məxfilik siyasətini qəbul edirsiniz",
+   "soon": "Google ilə giriş tezliklə əlçatan olacaq",
+   "netError": "İnternet yoxdur. Dil yüklənmədi. Qoşulun və yenidən cəhd edin",
+   "retry": "Təkrar et",
+   "loading": "Dil yüklənir…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Dil faylı GitHub-da tapılmadı (404). Hesabın adını, repozitoriyanın açıq olduğunu və faylların onun kökündə olduğunu yoxlayın",
+   "failed": "Daxil olmaq alınmadı. Yenidən cəhd edin"
+  },
+  "legal": {
+   "terms": "Şərtlər",
+   "privacy": "Məxfilik",
+   "offline": "Yükləmək alınmadı. İnternet bağlantınızı yoxlayın və yenidən cəhd edin."
+  },
+  "recite": {
+   "mode_voice": "Əzbərdən",
+   "voiceTap": "Toxunun və oxuyun",
+   "voiceListening": "Dinləyirəm",
+   "voiceLoading": "Model yüklənir…",
+   "voiceNoStt": "Nitqin tanınması əlçatan deyil. Aşağıdakı modeli endirin.",
+   "voiceNoArabic": "Ərəbcə səsli daxiletmə quraşdırılmayıb. Aşağıdakı modeli endirin.",
+   "voiceMic": "Mikrofona icazə yoxdur. Telefonun ayarlarında icazə verin.",
+   "voiceLoad": "Tanımanı başlatmaq alınmadı. Yenidən cəhd edin.",
+   "voiceUseSystem": "Sistem tanımasından istifadə et",
+   "voiceErr": "Səhv",
+   "voiceDone": "Oxundu",
+   "tileErr": "səhv",
+   "tileTime": "vaxt",
+   "tileHints": "ipucu",
+   "repeat": "Təkrarla",
+   "asrLog": "Tanıma jurnalı",
+   "asrCopy": "Kopyala",
+   "modelTitle": "Qiraətin dəqiq tanınması",
+   "modelSub": "Quran modeli, 60 MB. İnternetsiz işləyir",
+   "modelDownload": "Endir",
+   "modelCancel": "Ləğv et",
+   "modelDelete": "Sil",
+   "modelReady": "Model quraşdırılıb",
+   "modelError": "Endirmək alınmadı. Bağlantınızı yoxlayın",
+   "surahOf": "Surə {n} / {t}",
+   "pageOf": "Səhifə {p} / {n}",
+   "voiceNoNet": "İnternet yoxdur. Quran modelini Ayarlarda endirin: o, internetsiz işləyir.",
+   "reciteClose": "Bağla",
+   "hint_read": "Ucadan oxuyun",
+   "hint_readSub": "Mətn gizlədilib. Sözlər siz oxuduqca görünür.",
+   "hint_hint": "Ayənin nömrəsinə toxunun",
+   "hint_hintSub": "İpucu: növbəti söz bir anlıq göstərilir.",
+   "hint_err": "Səhv: ayə əvvəldən",
+   "hint_errSub": "Ayə yenidən gizlənir. Onu əvvəldən oxuyun.",
+   "hint_start": "Başla"
+  },
+  "rate": {
+   "title": "114 tətbiqini qiymətləndirin",
+   "cancel": "Ləğv et"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

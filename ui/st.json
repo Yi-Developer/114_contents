@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "st",
+ "groups": {
+  "app": {
+   "subtitle": "114 · LENTSWE KA LENTSWE",
+   "search": "Batla sura…",
+   "prev": "‹  E fetileng",
+   "next": "E latelang  ›",
+   "surah": "SURA",
+   "meaning": "Moelelo",
+   "ayahs": "Ditemana",
+   "ayah": "Temana",
+   "settings": "Disetting",
+   "display": "Pontsho",
+   "showTranslation": "Bontsha phetolelo",
+   "showTranslit": "Bontsha mongolo wa mokgwa wa ho bitsa",
+   "arFontSize": "Boholo ba ditlhaku tsa Searabia",
+   "trFontSize": "Boholo ba ditlhaku tsa phetolelo",
+   "translitSize": "Boholo ba mongolo wa ho bitsa",
+   "sidebarColor": "Mmala wa leqephe la sura",
+   "parchment": "Letlalo la ho ngola",
+   "white": "Tshweu",
+   "dark": "Lefifi",
+   "wordAlign": "Tatellano ya mantswe",
+   "center": "Bohareng",
+   "rtlAlign": "Ho tloha ho le letona ho ya ho le letshehadi",
+   "appLang": "Puo ya app",
+   "langSoon": "Haufinyane",
+   "arFont": "Fonte ya sura",
+   "trFont": "Fonte ya phetolelo",
+   "both": "Ka bobedi",
+   "fullMeaning": "MOELELO O FELETSENG",
+   "noTranslation": "Phetolelo ya puo ena e tla kenngwa hamorao.",
+   "done": "Ho phethilwe",
+   "notes": "Dintlha",
+   "noNotes": "Ha ho dintlha hajwale",
+   "offlineTitle": "Diphetolelo tse sa hlokeng inthanete",
+   "offlineHint": "Diphetolelo tsa mantswe di tla ka inthanete. Di jarolle hore o bale o se na inthanete.",
+   "offlineDownload": "Jarolla",
+   "offlineReady": "E jarollotswe · e fumaneha ntle le inthanete",
+   "offlineDelete": "Hlakola",
+   "offlineUpdate": "Ntjhafatsa",
+   "offlineError": "Ho jarolla ho hlolehile. Hlahloba kgokahano ya hao ya inthanete.",
+   "langLoading": "Puo e a kenngwa…",
+   "wordsLoading": "Phetolelo e a kenngwa…",
+   "wordsOffline": "Ha ho inthanete: diphetolelo tsa mantswe ha di fumanehe. Di jarolle ho Disetting.",
+   "ayahOne": "temana",
+   "ayahFew": "ditemana",
+   "ayahMany": "ditemana",
+   "pluralRule": "en",
+   "contactDev": "Ikopanye le moetsi wa app",
+   "emailCopied": "Aterese ya imeile e kopilwe",
+   "downloadSize": "Boholo ba se jarollwang",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makka",
+   "Мединская": "Madina"
+  },
+  "reader": {
+   "note": "Ntlha",
+   "copy": "Kopitsa",
+   "audio": "Modumo",
+   "noteAdded": "Ntlha e kentswe",
+   "noteRemoved": "Ntlha e tlositswe",
+   "copied": "Temana e kopilwe",
+   "audioSoon": "Modumo o a bapala",
+   "notReady": "Sura ena e ntse e lokiswa",
+   "savedWords": "Mantswe a bolokilweng",
+   "ayahBg": "Bokamorao ba temana",
+   "bg_white": "Tshweu",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Thokwa",
+   "bg_night": "Bosiu",
+   "bg_black": "Ntsho",
+   "allSurahs": "Disura tsohle",
+   "bookmarks": "Matshwao a maqephe",
+   "wordSaved": "Lentswe le bolokilwe",
+   "saveWord": "Boloka lentswe",
+   "empty": "Ha ho letho mona hajwale",
+   "theme": "Sehlooho sa mebala",
+   "light": "Kganya",
+   "darkMode": "Lefifi",
+   "auto": "Ka boiketsetso",
+   "close": "Kwala",
+   "bookmarkAdd": "Boloka",
+   "unsaveWord": "Etsolla",
+   "wordRemoved": "Lentswe le tlositswe ho a bolokilweng",
+   "readMode": "Mokgwa wa ho bala",
+   "whole": "Ka tatellano",
+   "byPages": "Ka maqephe",
+   "quranFull": "Kurane e feletseng",
+   "translationMode": "Phetolelo",
+   "mode": "Mokgwa",
+   "pages": "Maqephe",
+   "font": "Fonte",
+   "reciter": "Mmadi",
+   "bismillahTr": "Ka lebitso la Allah, Ya Mohau, Ya Lereko",
+   "all": "Tsohle",
+   "ready": "Di lokile",
+   "withNotes": "Tse nang le dintlha",
+   "juz": "Juz",
+   "continue": "Tswela pele ho bala",
+   "startReading": "Qala ho bala",
+   "bookmarksLow": "Matshwao a maqephe",
+   "wordsInList": "Mantswe",
+   "readOf": "Ho badilwe",
+   "preparing": "E ntse e lokiswa",
+   "home": "Lehae",
+   "words": "Mantswe",
+   "subtitle": "Meelelo ya mantswe a Kurane e Halalelang",
+   "audioError": "Modumo ha o a kgona ho kenngwa",
+   "aaDownloadQ": "Jarolla modumo wa ditemana tsohle tsa mmadi enwa? Ho nka sebaka se seholo.",
+   "aaDeleteQ": "Hlakola modumo wa ditemana o jarollotsweng wa mmadi enwa?",
+   "aaError": "Modumo ha o a kgona ho jarollwa. Hlahloba kgokahano ya hao.",
+   "aaOffline": "ntle le inthanete",
+   "copyWord": "Kopitsa",
+   "copiedShort": "E kopilwe",
+   "showArExplain": "Tlhaloso ya Searabia",
+   "hintWord": "Tobetsa lentswe",
+   "hintWordSub": "Phetolelo le tlhaloso",
+   "hintAyah": "Tobetsa nomoro ya temana",
+   "hintAyahSub": "Letshwao, kopitsa, modumo"
+  },
+  "ai_chat": {
+   "left": "Ho setse dipotso tse {n} kajeno",
+   "hint": "Botsa",
+   "choose": "Ke hlalose eng temaneng ena?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Hlahlobisisa temana ena ho ya ka melao ya tajwid: ke melao efe e teng, mantsweng afe, le hore e balwa jwang ka nepo.",
+   "q_explain": "Hlalosa moelelo wa temana ena o itshetlehile ka di-tafsir tse tshepahalang, mme o bolele mehlodi eo o itshetlehileng ka yona.",
+   "c_explain": "Hlalosa temana",
+   "c_words": "Lentswe ka lentswe",
+   "c_context": "Moelelo o pota-potileng",
+   "c_surah": "Ka sura ena",
+   "c_themes": "Dihlooho tse ka sehloohong",
+   "needPremium": "Mothusi wa AI ke karolo ya Premium",
+   "subscribe": "Ingodise",
+   "copy": "Kopitsa",
+   "copied": "E kopilwe",
+   "error": "Karabo ha e a fumanwa. Ka kopo leka hape.",
+   "leftShort": "Ho setse: {n}",
+   "history": "Nalane",
+   "backToChat": "Moqoqo",
+   "newChat": "Moqoqo o motjha",
+   "noChats": "Ha ho meqoqo e bolokilweng hajwale",
+   "expand": "Skrine se feletseng",
+   "collapse": "Nyenyefatsa",
+   "ayahWord": "temana"
+  },
+  "ai_history": {
+   "history": "Nalane",
+   "bills": "Dirasiti",
+   "deleteAll": "Hlakola tsohle",
+   "deleteAllText": "Hlakola nalane yohle ya dikopo? Sena se ke ke sa etsollwa.",
+   "emptyHistory": "Ha ho dikopo tsa AI hajwale",
+   "emptyBills": "Ha ho ditefo hajwale",
+   "paid": "Ho lefilwe",
+   "managePlay": "Laola ho Google Play"
+  },
+  "mp3": {
+   "reciters": "Babadi",
+   "all": "Bohle",
+   "listen": "Mamela disura",
+   "nowPlaying": "E a bapala hona jwale",
+   "tapToListen": "MP3 ya sura",
+   "pickSurah": "Kgetha sura ka tlase",
+   "notAvailable": "Mmadi enwa ha a na yona",
+   "loading": "Babadi ba a kenngwa…",
+   "loadError": "Babadi ha ba a kgona ho kenngwa. Hlahloba kgokahano ya hao.",
+   "playError": "Modumo ha o a kgona ho bapala",
+   "retry": "Leka hape",
+   "searchReciter": "Batla mmadi",
+   "variants": "dipalo",
+   "shuffle": "Kopanya",
+   "repeat": "Pheta sura",
+   "download": "Jarolla",
+   "downloadError": "Sura ha e a kgona ho jarollwa",
+   "deleteDownload": "Tlosa sura e jarollotsweng fonong ena?",
+   "delete": "Tlosa",
+   "cancel": "Hlakola kopo",
+   "surahsShort": "disura",
+   "reciter": "Mmadi",
+   "surahs": "Disura",
+   "downloadAllQ": "Jarolla disura tsohle tsa mmadi enwa? Ho nka sebaka se seholo.",
+   "deleteAllQ": "Hlakola disura tse jarollotsweng tsa mmadi enwa?",
+   "size": "Boholo",
+   "allSurahsN": "Disura tsohle",
+   "left": "Ho setse ho jarollwa",
+   "sizeUnknown": "Boholo ha bo a kgona ho fumanwa",
+   "noNet": "Ha ho kgokahano ya inthanete",
+   "noNetHint": "Ntle le inthanete ho fumaneha feela disura tse jarollotsweng",
+   "more": "Tse ding"
+  },
+  "premium": {
+   "title": "Premium e nang le mothusi wa AI",
+   "perDay": "Dipotso ka letsatsi",
+   "period": "NAKO",
+   "p_day": "Letsatsi",
+   "p_week": "Beke",
+   "p_2weeks": "Dibeke tse 2",
+   "p_month": "Kgwedi",
+   "p_6months": "Dikgwedi tse 6",
+   "p_year": "Selemo",
+   "per_week": "ka beke",
+   "per_month": "ka kgwedi",
+   "per_6months": "ka dikgwedi tse 6",
+   "per_year": "ka selemo",
+   "total": "Dipotso tse {n} ka kakaretso · {p} bakeng sa dipotso tse 100",
+   "buy": "E fumane ka {p}",
+   "renew": "E intjhafatsa ka boyona. Hlakola neng kapa neng ho Google Play.",
+   "pending": "Tefo e a sebetswa. Premium e tla buleha ka boyona.",
+   "notDone": "Theko ha e a phethelwa",
+   "forAccount": "Premium e tla hokelwa akhaonteng:",
+   "transferTitle": "Peeletso e akhaonteng e nngwe",
+   "transferText": "Peeletso ena e lefilwe empa e hoketswe akhaonteng e nngwe ya app. Fetisetsa Premium akhaonteng ya hajwale? Mothusi wa AI o tla tingwa akhaonteng e nngwe.",
+   "transferYes": "Fetisa",
+   "transferNo": "Hlakola kopo",
+   "linkHere": "Hokela akhaonteng ena",
+   "subscribed": "O ingodisitse",
+   "alreadyOwned": "O se o na le moralo ona"
+  },
+  "profile": {
+   "signIn": "Kena",
+   "profile": "Profaele",
+   "guestTitle": "Ha o a kena",
+   "guestText": "Kena ho boloka matshwao le mantswe lerung le ho bula Premium e nang le AI",
+   "localOnly": "Hajwale tsohle di bolokwa fonong ena feela",
+   "linked": "Akhaonte ya Google e hoketswe",
+   "ofAyahs": "ho ditemana tse {n} tsa Kurane",
+   "surahsDone": "Disura tse feletseng: {n}",
+   "ayahsRead": "ditemana tse badilweng",
+   "premText": "E a tla haufinyane",
+   "aiTitle": "Mothusi wa AI",
+   "aiSub": "Ditlhaloso le dikarabo ka ditemana le mantswe",
+   "aiSoon": "E tla fumaneha haufinyane",
+   "cancelSub": "Hlakola peeletso",
+   "deleteProfile": "Hlakola profaele",
+   "deleteQ": "Hlakola profaele?",
+   "deleteText": "Akhaonte ya hao le data yohle ya yona (matshwao, mantswe a bolokilweng, tswelopele ya ho bala le nalane ya AI) di tla hlakolwa seveng le fonong ena. Sena se ke ke sa etsollwa.\n\nSena ha se hlakole peeletso ya hao ya Google Play.",
+   "cancelSubQ": "Hlakola peeletso?",
+   "cancelSubText": "Google Play e tla buleha, moo o ka hlakolang peeletso teng. Premium le mothusi wa AI di tla sebetsa ho fihlela qetellong ya nako e lefetsweng.",
+   "keepSub": "Boloka",
+   "toCancel": "E, hlakola",
+   "cancel": "Kgutla",
+   "delete": "Hlakola",
+   "signOut": "Tswa",
+   "subBlockTitle": "Qala ka ho hlakola peeletso ya hao",
+   "subBlockText": "O na le peeletso ya Premium e intjhafatsang ka boyona. Ho hlakola akhaonte ya hao ha ho e hlakole: Google Play e tla tswela pele ho o lefisa. Hlakola peeletso ho Google Play, ebe o ka hlakola akhaonte ya hao.",
+   "delWillTitle": "Tse tla hlakolwa ka ho sa feleng:",
+   "delBookmarks": "Matshwao a maqephe",
+   "delWords": "Mantswe a bolokilweng",
+   "delProgress": "Tswelopele ya ho bala",
+   "delAiHistory": "Nalane ya AI",
+   "delSubNote": "Sena ha se hlakole peeletso ya hao ya Google Play.",
+   "subNextTitle": "Se tla etsahala ka mora moo:",
+   "subOpensPlay": "Google Play e tla buleha",
+   "subWorksUntil": "Premium e sebetsa ho fihlela nako e fela",
+   "subNoCharges": "Ha ho ditefiso tse ntjha"
+  },
+  "onboarding": {
+   "lang": "PUO",
+   "syncTitle": "Kena mme o boloke tsohle",
+   "syncText": "Matshwao le mantswe lerung, sebaka sa ho bala sesebedisweng se seng le se seng",
+   "premTitle": "Premium e nang le AI",
+   "premText": "E fumaneha ka mora ho kena",
+   "google": "Kena ka Google",
+   "skip": "Tlola",
+   "terms": "Ka ho tswela pele o amohela Dipehelo le Leano la Lekunutu",
+   "soon": "Ho kena ka Google ho tla haufinyane",
+   "netError": "Ha ho inthanete. Puo ha e a jarollwa. Hokela ebe o leka hape",
+   "retry": "Leka hape",
+   "loading": "Puo e a kenngwa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Faele ya puo ha e a fumanwa ho GitHub (404). Hlahloba lebitso la akhaonte, hore polokelo ke ya setjhaba le hore difaele di motsong wa yona",
+   "failed": "Ho kena ho hlolehile. Ka kopo leka hape"
+  },
+  "legal": {
+   "terms": "Dipehelo",
+   "privacy": "Lekunutu",
+   "offline": "Ha ho a kgoneha ho kenya. Hlahloba kgokahano ya hao ya inthanete ebe o leka hape."
+  },
+  "recite": {
+   "mode_voice": "Pheta ka hlooho",
+   "voiceTap": "Tobetsa mme o phete",
+   "voiceListening": "Ke mametse",
+   "voiceLoading": "Mmotlolo o a kenngwa…",
+   "voiceNoStt": "Kelello ya puo ha e fumanehe. Jarolla mmotlolo ka tlase.",
+   "voiceNoArabic": "Ho kenya lentswe la Searabia ha ho a kenngwa. Jarolla mmotlolo ka tlase.",
+   "voiceMic": "Ha ho tumello ya maekerofounu. E dumelle ho disetting tsa fono.",
+   "voiceLoad": "Kelello ha e a kgona ho qala. Ka kopo leka hape.",
+   "voiceUseSystem": "Sebedisa kelello ya sistimi",
+   "voiceErr": "Phoso",
+   "voiceDone": "Ho phethilwe",
+   "tileErr": "diphoso",
+   "tileTime": "nako",
+   "tileHints": "dikeletso",
+   "repeat": "Ipoeletse",
+   "asrLog": "Rekoto ya kelello",
+   "asrCopy": "Kopitsa",
+   "modelTitle": "Kelello e nepahetseng ya ho pheta",
+   "modelSub": "Mmotlolo wa Kurane, 60 MB. O sebetsa ntle le inthanete",
+   "modelDownload": "Jarolla",
+   "modelCancel": "Hlakola kopo",
+   "modelDelete": "Hlakola",
+   "modelReady": "Mmotlolo o kentswe",
+   "modelError": "Ho jarolla ho hlolehile. Hlahloba kgokahano ya hao",
+   "surahOf": "Sura {n} ho tse {t}",
+   "pageOf": "Leqephe {p} ho a {n}",
+   "voiceNoNet": "Ha ho inthanete. Jarolla mmotlolo wa Kurane ho Disetting: o sebetsa ntle le inthanete.",
+   "reciteClose": "Kwala",
+   "hint_read": "Pheta ka lentswe le phahameng",
+   "hint_readSub": "Mongolo o patilwe. Mantswe a hlaha ha o ntse o a pheta.",
+   "hint_hint": "Tobetsa nomoro ya temana",
+   "hint_hintSub": "Keletso: lentswe le latelang le bontshwa ka motsotswana.",
+   "hint_err": "Phoso: temana hape",
+   "hint_errSub": "Temana e patwa hape. E phete ho tloha qalong.",
+   "hint_start": "Qala"
+  },
+  "rate": {
+   "title": "Lekanya app ya 114",
+   "cancel": "Hlakola kopo"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

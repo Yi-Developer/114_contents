@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "yo",
+ "groups": {
+  "app": {
+   "subtitle": "114 · Ọ̀RỌ̀ SÍ Ọ̀RỌ̀",
+   "search": "Wá sūrah…",
+   "prev": "‹  Ti tẹ́lẹ̀",
+   "next": "Tó kàn  ›",
+   "surah": "SŪRAH",
+   "meaning": "Ìtumọ̀",
+   "ayahs": "Àwọn āyah",
+   "ayah": "Āyah",
+   "settings": "Ètò",
+   "display": "Ìfihàn",
+   "showTranslation": "Fi ìtumọ̀ hàn",
+   "showTranslit": "Fi bí a ṣe ń kà á hàn",
+   "arFontSize": "Ìwọ̀n lẹ́tà Lárúbáwá",
+   "trFontSize": "Ìwọ̀n lẹ́tà ìtumọ̀",
+   "translitSize": "Ìwọ̀n lẹ́tà ìkàwé",
+   "sidebarColor": "Àwọ̀ ojú-ìwé sūrah",
+   "parchment": "Awọ ìkọ̀wé",
+   "white": "Funfun",
+   "dark": "Dúdú",
+   "wordAlign": "Ìtò àwọn ọ̀rọ̀",
+   "center": "Àárín",
+   "rtlAlign": "Láti ọ̀tún sí òsì",
+   "appLang": "Èdè ohun èlò",
+   "langSoon": "Láìpẹ́",
+   "arFont": "Irú lẹ́tà sūrah",
+   "trFont": "Irú lẹ́tà ìtumọ̀",
+   "both": "Méjèèjì",
+   "fullMeaning": "ÌTUMỌ̀ KÍKÚN",
+   "noTranslation": "A ó fi ìtumọ̀ fún èdè yìí kún un nígbà mìíràn.",
+   "done": "Ó parí",
+   "notes": "Àwọn àkọsílẹ̀",
+   "noNotes": "Kò sí àkọsílẹ̀ síbẹ̀",
+   "offlineTitle": "Àwọn ìtumọ̀ láìsí ìntánẹ́ẹ̀tì",
+   "offlineHint": "Àwọn ìtumọ̀ ọ̀rọ̀ máa ń wá láti orí ìntánẹ́ẹ̀tì. Gbà wọ́n sílẹ̀ láti kà láìsí ìntánẹ́ẹ̀tì.",
+   "offlineDownload": "Gbà sílẹ̀",
+   "offlineReady": "A ti gbà á sílẹ̀ · ó wà láìsí ìntánẹ́ẹ̀tì",
+   "offlineDelete": "Pa rẹ́",
+   "offlineUpdate": "Ṣe ìmúdójúìwọ̀n",
+   "offlineError": "Gbígbà sílẹ̀ kùnà. Ṣàyẹ̀wò ìsopọ̀ ìntánẹ́ẹ̀tì rẹ.",
+   "langLoading": "Èdè ń gbéra…",
+   "wordsLoading": "Ìtumọ̀ ń gbéra…",
+   "wordsOffline": "Kò sí ìntánẹ́ẹ̀tì: àwọn ìtumọ̀ ọ̀rọ̀ kò sí. Gbà wọ́n sílẹ̀ nínú Ètò.",
+   "ayahOne": "āyah",
+   "ayahFew": "āyah",
+   "ayahMany": "āyah",
+   "pluralRule": "none",
+   "contactDev": "Kàn sí olùgbéejáde",
+   "emailCopied": "A ti ṣe ẹ̀dà àdírẹ́sì ímeèlì",
+   "downloadSize": "Ìwọ̀n gbígbà sílẹ̀",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mẹ́kà",
+   "Мединская": "Mẹ̀dínà"
+  },
+  "reader": {
+   "note": "Àkọsílẹ̀",
+   "copy": "Ṣe ẹ̀dà",
+   "audio": "Ohùn",
+   "noteAdded": "A ti fi àkọsílẹ̀ kún un",
+   "noteRemoved": "A ti yọ àkọsílẹ̀ kúrò",
+   "copied": "A ti ṣe ẹ̀dà āyah",
+   "audioSoon": "Ohùn ń dún",
+   "notReady": "A ń pèsè sūrah yìí lọ́wọ́",
+   "savedWords": "Àwọn ọ̀rọ̀ tí a fi pamọ́",
+   "ayahBg": "Abẹ́lẹ̀ āyah",
+   "bg_white": "Funfun",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Eérú",
+   "bg_night": "Òru",
+   "bg_black": "Dúdú",
+   "allSurahs": "Gbogbo sūrah",
+   "bookmarks": "Àwọn àmì ojú-ìwé",
+   "wordSaved": "A ti fi ọ̀rọ̀ pamọ́",
+   "saveWord": "Fi ọ̀rọ̀ pamọ́",
+   "empty": "Kò sí nǹkan kan níbí síbẹ̀",
+   "theme": "Àwòṣe",
+   "light": "Ìmọ́lẹ̀",
+   "darkMode": "Dúdú",
+   "auto": "Aládàáṣe",
+   "close": "Pa dé",
+   "bookmarkAdd": "Fi pamọ́",
+   "unsaveWord": "Dá padà",
+   "wordRemoved": "A ti yọ ọ̀rọ̀ kúrò nínú àwọn tí a fi pamọ́",
+   "readMode": "Ipò kíkà",
+   "whole": "Láìdáwọ́dúró",
+   "byPages": "Ní ojú-ìwé",
+   "quranFull": "Kùránì lódindi",
+   "translationMode": "Ìtumọ̀",
+   "mode": "Ipò",
+   "pages": "Àwọn ojú-ìwé",
+   "font": "Irú lẹ́tà",
+   "reciter": "Olùkéwú",
+   "bismillahTr": "Ní orúkọ Allāhu, Àjọkẹ́-ayé, Àṣàkẹ́-ọ̀run",
+   "all": "Gbogbo",
+   "ready": "Ó ṣetán",
+   "withNotes": "Pẹ̀lú àkọsílẹ̀",
+   "juz": "Juz",
+   "continue": "Tẹ̀síwájú nínú kíkà",
+   "startReading": "Bẹ̀rẹ̀ kíkà",
+   "bookmarksLow": "Àwọn àmì ojú-ìwé",
+   "wordsInList": "Àwọn ọ̀rọ̀",
+   "readOf": "A ti kà",
+   "preparing": "A ń pèsè rẹ̀",
+   "home": "Ilé",
+   "words": "Àwọn ọ̀rọ̀",
+   "subtitle": "Ìtumọ̀ àwọn ọ̀rọ̀ Kùránì Mímọ́",
+   "audioError": "Kò lè gbé ohùn wá",
+   "aaDownloadQ": "Ṣé kí a gba ohùn gbogbo āyah olùkéwú yìí sílẹ̀? Yóò gba ààyè púpọ̀.",
+   "aaDeleteQ": "Ṣé kí a pa ohùn āyah tí a gbà sílẹ̀ ti olùkéwú yìí rẹ́?",
+   "aaError": "Kò lè gba ohùn sílẹ̀. Ṣàyẹ̀wò ìsopọ̀ rẹ.",
+   "aaOffline": "láìsí ìntánẹ́ẹ̀tì",
+   "copyWord": "Ṣe ẹ̀dà",
+   "copiedShort": "A ti ṣe ẹ̀dà",
+   "showArExplain": "Àlàyé ní Lárúbáwá",
+   "hintWord": "Tẹ ọ̀rọ̀ kan",
+   "hintWordSub": "Ìtumọ̀ àti àlàyé",
+   "hintAyah": "Tẹ nọ́ńbà āyah",
+   "hintAyahSub": "Àmì ojú-ìwé, ẹ̀dà, ohùn"
+  },
+  "ai_chat": {
+   "left": "Ìbéèrè {n} ló kù lónìí",
+   "hint": "Béèrè",
+   "choose": "Kí ni kí n ṣàlàyé nínú āyah yìí?",
+   "c_tafsir": "Tafsīr",
+   "c_tajwid": "Tajwīd",
+   "q_tajwid": "Ṣe ìtúpalẹ̀ āyah yìí pẹ̀lú àwọn òfin tajwīd: àwọn òfin wo ló wà níbẹ̀, nínú àwọn ọ̀rọ̀ wo, àti bí a ṣe ń kà wọ́n dáadáa.",
+   "q_explain": "Ṣàlàyé ìtumọ̀ āyah yìí lórí ìpìlẹ̀ àwọn tafsīr tó ṣeé gbẹ́kẹ̀lé, kí o sì dárúkọ àwọn orísun tí o gbára lé.",
+   "c_explain": "Ṣàlàyé āyah náà",
+   "c_words": "Ọ̀rọ̀ sí ọ̀rọ̀",
+   "c_context": "Àyíká ọ̀rọ̀",
+   "c_surah": "Nípa sūrah yìí",
+   "c_themes": "Àwọn kókó pàtàkì",
+   "needPremium": "Olùrànlọ́wọ́ AI jẹ́ ara Premium",
+   "subscribe": "Forúkọ sílẹ̀",
+   "copy": "Ṣe ẹ̀dà",
+   "copied": "A ti ṣe ẹ̀dà",
+   "error": "Kò rí ìdáhùn gbà. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+   "leftShort": "Ó kù: {n}",
+   "history": "Ìtàn",
+   "backToChat": "Ìjíròrò",
+   "newChat": "Ìjíròrò tuntun",
+   "noChats": "Kò sí ìjíròrò tí a fi pamọ́ síbẹ̀",
+   "expand": "Ojú-ìbòjú kíkún",
+   "collapse": "Dín kù",
+   "ayahWord": "āyah"
+  },
+  "ai_history": {
+   "history": "Ìtàn",
+   "bills": "Àwọn rìsíìtì",
+   "deleteAll": "Pa gbogbo rẹ̀ rẹ́",
+   "deleteAllText": "Ṣé kí a pa gbogbo ìtàn ìbéèrè rẹ́? A kò lè dá èyí padà.",
+   "emptyHistory": "Kò sí ìbéèrè AI síbẹ̀",
+   "emptyBills": "Kò sí ìsanwó síbẹ̀",
+   "paid": "A ti san",
+   "managePlay": "Ṣàkóso nínú Google Play"
+  },
+  "mp3": {
+   "reciters": "Àwọn olùkéwú",
+   "all": "Gbogbo",
+   "listen": "Gbọ́ àwọn sūrah",
+   "nowPlaying": "Ó ń dún báyìí",
+   "tapToListen": "MP3 sūrah",
+   "pickSurah": "Yan sūrah kan nísàlẹ̀",
+   "notAvailable": "Kò sí lọ́dọ̀ olùkéwú yìí",
+   "loading": "Àwọn olùkéwú ń gbéra…",
+   "loadError": "Kò lè gbé àwọn olùkéwú wá. Ṣàyẹ̀wò ìsopọ̀ rẹ.",
+   "playError": "Kò lè mú ohùn dún",
+   "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+   "searchReciter": "Wá olùkéwú",
+   "variants": "ìkéwú",
+   "shuffle": "Dàpọ̀",
+   "repeat": "Tún sūrah ṣe",
+   "download": "Gbà sílẹ̀",
+   "downloadError": "Kò lè gba sūrah sílẹ̀",
+   "deleteDownload": "Ṣé kí a yọ sūrah tí a gbà sílẹ̀ kúrò lórí fóònù yìí?",
+   "delete": "Yọ kúrò",
+   "cancel": "Fagi lé",
+   "surahsShort": "sūrah",
+   "reciter": "Olùkéwú",
+   "surahs": "Àwọn sūrah",
+   "downloadAllQ": "Ṣé kí a gba gbogbo sūrah olùkéwú yìí sílẹ̀? Yóò gba ààyè púpọ̀.",
+   "deleteAllQ": "Ṣé kí a pa àwọn sūrah tí a gbà sílẹ̀ ti olùkéwú yìí rẹ́?",
+   "size": "Ìwọ̀n",
+   "allSurahsN": "Gbogbo sūrah",
+   "left": "Ó kù láti gbà sílẹ̀",
+   "sizeUnknown": "Kò lè rí ìwọ̀n náà",
+   "noNet": "Kò sí ìsopọ̀ ìntánẹ́ẹ̀tì",
+   "noNetHint": "Láìsí ìntánẹ́ẹ̀tì, àwọn sūrah tí a gbà sílẹ̀ nìkan ló wà",
+   "more": "Síwájú sí i"
+  },
+  "premium": {
+   "title": "Premium pẹ̀lú olùrànlọ́wọ́ AI",
+   "perDay": "Ìbéèrè lójúmọ́",
+   "period": "ÀKÓKÒ",
+   "p_day": "Ọjọ́",
+   "p_week": "Ọ̀sẹ̀",
+   "p_2weeks": "Ọ̀sẹ̀ 2",
+   "p_month": "Oṣù",
+   "p_6months": "Oṣù 6",
+   "p_year": "Ọdún",
+   "per_week": "lọ́sẹ̀",
+   "per_month": "lóṣù",
+   "per_6months": "ní oṣù 6",
+   "per_year": "lọ́dún",
+   "total": "Ìbéèrè {n} lápapọ̀ · {p} fún ìbéèrè 100",
+   "buy": "Gbà á fún {p}",
+   "renew": "Ó máa ń sọ ara rẹ̀ di ọ̀tun. Fagi lé e nígbàkigbà nínú Google Play.",
+   "pending": "Ìsanwó ń lọ lọ́wọ́. Premium yóò tan fúnra rẹ̀.",
+   "notDone": "Ríra kò parí",
+   "forAccount": "A ó so Premium mọ́ àkáǹtì:",
+   "transferTitle": "Ìforúkọsílẹ̀ wà lórí àkáǹtì mìíràn",
+   "transferText": "A ti san ìforúkọsílẹ̀ yìí, ṣùgbọ́n a so ó mọ́ àkáǹtì mìíràn nínú ohun èlò yìí. Ṣé kí a gbé Premium lọ sí àkáǹtì ìsinsìnyí? A ó pa olùrànlọ́wọ́ AI lórí àkáǹtì kejì.",
+   "transferYes": "Gbé lọ",
+   "transferNo": "Fagi lé",
+   "linkHere": "So mọ́ àkáǹtì yìí",
+   "subscribed": "O ti forúkọ sílẹ̀",
+   "alreadyOwned": "O ti ní ètò yìí tẹ́lẹ̀"
+  },
+  "profile": {
+   "signIn": "Wọlé",
+   "profile": "Ojú-ìwé ẹni",
+   "guestTitle": "O kò tíì wọlé",
+   "guestText": "Wọlé láti tọ́jú àwọn àmì ojú-ìwé àti ọ̀rọ̀ sínú àwọsánmà kí o sì ṣí Premium pẹ̀lú AI",
+   "localOnly": "Fún báyìí, orí fóònù yìí nìkan ni a ń tọ́jú ohun gbogbo sí",
+   "linked": "A ti so àkáǹtì Google pọ̀",
+   "ofAyahs": "nínú āyah {n} Kùránì",
+   "surahsDone": "Sūrah kíkún: {n}",
+   "ayahsRead": "āyah tí a ti kà",
+   "premText": "Ó ń bọ̀ láìpẹ́",
+   "aiTitle": "Olùrànlọ́wọ́ AI",
+   "aiSub": "Àwọn àlàyé àti ìdáhùn nípa āyah àti ọ̀rọ̀",
+   "aiSoon": "Yóò wà láìpẹ́",
+   "cancelSub": "Fagi lé ìforúkọsílẹ̀",
+   "deleteProfile": "Pa ojú-ìwé ẹni rẹ́",
+   "deleteQ": "Ṣé kí a pa ojú-ìwé ẹni rẹ́?",
+   "deleteText": "A ó pa àkáǹtì rẹ àti gbogbo dátà rẹ̀ (àwọn àmì ojú-ìwé, àwọn ọ̀rọ̀ tí a fi pamọ́, ìtẹ̀síwájú kíkà àti ìtàn AI) rẹ́ kúrò lórí sáfà àti lórí fóònù yìí. A kò lè dá èyí padà.\n\nÈyí kò fagi lé ìforúkọsílẹ̀ Google Play rẹ.",
+   "cancelSubQ": "Ṣé kí a fagi lé ìforúkọsílẹ̀?",
+   "cancelSubText": "Google Play yóò ṣí, níbi tí o ti lè fagi lé ìforúkọsílẹ̀. Premium àti olùrànlọ́wọ́ AI yóò ṣiṣẹ́ títí di òpin àkókò tí a san fún.",
+   "keepSub": "Pa á mọ́",
+   "toCancel": "Bẹ́ẹ̀ ni, fagi lé e",
+   "cancel": "Padà",
+   "delete": "Pa rẹ́",
+   "signOut": "Jáde",
+   "subBlockTitle": "Kọ́kọ́ fagi lé ìforúkọsílẹ̀ rẹ",
+   "subBlockText": "O ní ìforúkọsílẹ̀ Premium tó máa ń sọ ara rẹ̀ di ọ̀tun. Pípa àkáǹtì rẹ rẹ́ kò fagi lé e: Google Play yóò máa gba owó lọ́wọ́ rẹ. Fagi lé ìforúkọsílẹ̀ nínú Google Play, lẹ́yìn náà o lè pa àkáǹtì rẹ rẹ́.",
+   "delWillTitle": "A ó pa wọ́n rẹ́ títí láé:",
+   "delBookmarks": "Àwọn àmì ojú-ìwé",
+   "delWords": "Àwọn ọ̀rọ̀ tí a fi pamọ́",
+   "delProgress": "Ìtẹ̀síwájú kíkà",
+   "delAiHistory": "Ìtàn AI",
+   "delSubNote": "Èyí kò fagi lé ìforúkọsílẹ̀ Google Play rẹ.",
+   "subNextTitle": "Ohun tí yóò ṣẹlẹ̀ lẹ́yìn náà:",
+   "subOpensPlay": "Google Play yóò ṣí",
+   "subWorksUntil": "Premium ń ṣiṣẹ́ títí àkókò náà yóò fi parí",
+   "subNoCharges": "Kò sí owó tuntun tí a ó gbà"
+  },
+  "onboarding": {
+   "lang": "ÈDÈ",
+   "syncTitle": "Wọlé kí o sì pa ohun gbogbo mọ́",
+   "syncText": "Àwọn àmì ojú-ìwé àti ọ̀rọ̀ nínú àwọsánmà, ibi kíkà lórí gbogbo ẹ̀rọ",
+   "premTitle": "Premium pẹ̀lú AI",
+   "premText": "Ó wà lẹ́yìn wíwọlé",
+   "google": "Wọlé pẹ̀lú Google",
+   "skip": "Fò ó",
+   "terms": "Nípa títẹ̀síwájú, o gba Àwọn Òfin àti Ìlànà Ìpamọ́",
+   "soon": "Wíwọlé pẹ̀lú Google ń bọ̀ láìpẹ́",
+   "netError": "Kò sí ìntánẹ́ẹ̀tì. A kò gba èdè náà sílẹ̀. So pọ̀ kí o sì gbìyànjú lẹ́ẹ̀kan sí i",
+   "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+   "loading": "Èdè ń gbéra…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "A kò rí fáìlì èdè lórí GitHub (404). Ṣàyẹ̀wò orúkọ àkáǹtì, pé ibi ìpamọ́ náà jẹ́ ti gbogbo ènìyàn àti pé àwọn fáìlì wà ní gbòǹgbò rẹ̀",
+   "failed": "Wíwọlé kùnà. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i"
+  },
+  "legal": {
+   "terms": "Àwọn Òfin",
+   "privacy": "Ìpamọ́",
+   "offline": "Kò lè gbéra. Ṣàyẹ̀wò ìsopọ̀ ìntánẹ́ẹ̀tì rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i."
+  },
+  "recite": {
+   "mode_voice": "Ké e lórí",
+   "voiceTap": "Tẹ̀ ẹ́ kí o sì ké e",
+   "voiceListening": "Mo ń gbọ́",
+   "voiceLoading": "Àwòkọ́ṣe ń gbéra…",
+   "voiceNoStt": "Ìdámọ̀ ọ̀rọ̀ sísọ kò sí. Gba àwòkọ́ṣe sílẹ̀ nísàlẹ̀.",
+   "voiceNoArabic": "A kò fi ìtẹ̀wọlé ohùn Lárúbáwá sórí ẹ̀rọ. Gba àwòkọ́ṣe sílẹ̀ nísàlẹ̀.",
+   "voiceMic": "Kò sí àyè sí gbohùngbohùn. Gbà á láàyè nínú ètò fóònù.",
+   "voiceLoad": "Kò lè bẹ̀rẹ̀ ìdámọ̀. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+   "voiceUseSystem": "Lo ìdámọ̀ ti ẹ̀rọ",
+   "voiceErr": "Àṣìṣe",
+   "voiceDone": "Ó parí",
+   "tileErr": "àṣìṣe",
+   "tileTime": "àkókò",
+   "tileHints": "ìtọ́kasí",
+   "repeat": "Àtúnyẹ̀wò",
+   "asrLog": "Àkọsílẹ̀ ìdámọ̀",
+   "asrCopy": "Ṣe ẹ̀dà",
+   "modelTitle": "Ìdámọ̀ ìkéwú tó péye",
+   "modelSub": "Àwòkọ́ṣe Kùránì, 60 MB. Ó ń ṣiṣẹ́ láìsí ìntánẹ́ẹ̀tì",
+   "modelDownload": "Gbà sílẹ̀",
+   "modelCancel": "Fagi lé",
+   "modelDelete": "Pa rẹ́",
+   "modelReady": "A ti fi àwòkọ́ṣe sórí ẹ̀rọ",
+   "modelError": "Gbígbà sílẹ̀ kùnà. Ṣàyẹ̀wò ìsopọ̀ rẹ",
+   "surahOf": "Sūrah {n} nínú {t}",
+   "pageOf": "Ojú-ìwé {p} nínú {n}",
+   "voiceNoNet": "Kò sí ìntánẹ́ẹ̀tì. Gba àwòkọ́ṣe Kùránì sílẹ̀ nínú Ètò: ó ń ṣiṣẹ́ láìsí ìntánẹ́ẹ̀tì.",
+   "reciteClose": "Pa dé",
+   "hint_read": "Ké e sókè",
+   "hint_readSub": "A ti fi ọ̀rọ̀ pamọ́. Àwọn ọ̀rọ̀ máa ń hàn bí o ṣe ń ké wọn.",
+   "hint_hint": "Tẹ nọ́ńbà āyah kan",
+   "hint_hintSub": "Ìtọ́kasí: ọ̀rọ̀ tó kàn yóò hàn fún ìgbà díẹ̀.",
+   "hint_err": "Àṣìṣe: āyah náà lẹ́ẹ̀kan sí i",
+   "hint_errSub": "Āyah náà yóò tún pamọ́. Ké e láti ìbẹ̀rẹ̀.",
+   "hint_start": "Bẹ̀rẹ̀"
+  },
+  "rate": {
+   "title": "Fún ohun èlò 114 ní ìdíyelé",
+   "cancel": "Fagi lé"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

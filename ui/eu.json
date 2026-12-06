@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "eu",
+ "groups": {
+  "app": {
+   "subtitle": "114 · HITZEZ HITZ",
+   "search": "Bilatu sura…",
+   "prev": "‹  Aurrekoa",
+   "next": "Hurrengoa  ›",
+   "surah": "SURA",
+   "meaning": "Esanahia",
+   "ayahs": "Bertsetak",
+   "ayah": "Bertseta",
+   "settings": "Ezarpenak",
+   "display": "Bistaratzea",
+   "showTranslation": "Erakutsi itzulpena",
+   "showTranslit": "Erakutsi transkripzioa",
+   "arFontSize": "Arabiar letraren tamaina",
+   "trFontSize": "Itzulpenaren letra-tamaina",
+   "translitSize": "Transkripzioaren tamaina",
+   "sidebarColor": "Sura-orriaren kolorea",
+   "parchment": "Pergaminoa",
+   "white": "Zuria",
+   "dark": "Iluna",
+   "wordAlign": "Hitzen lerrokatzea",
+   "center": "Erdian",
+   "rtlAlign": "Eskuinetik ezkerrera",
+   "appLang": "Aplikazioaren hizkuntza",
+   "langSoon": "Laster",
+   "arFont": "Suraren letra-tipoa",
+   "trFont": "Itzulpenaren letra-tipoa",
+   "both": "Biak",
+   "fullMeaning": "ESANAHI OSOA",
+   "noTranslation": "Hizkuntza honetarako itzulpena geroago gehituko da.",
+   "done": "Eginda",
+   "notes": "Oharrak",
+   "noNotes": "Oraindik ez dago oharrik",
+   "offlineTitle": "Konexiorik gabeko itzulpenak",
+   "offlineHint": "Hitzen itzulpenak internetetik kargatzen dira. Deskargatu itzazu konexiorik gabe irakurtzeko.",
+   "offlineDownload": "Deskargatu",
+   "offlineReady": "Deskargatuta · konexiorik gabe erabilgarri",
+   "offlineDelete": "Ezabatu",
+   "offlineUpdate": "Eguneratu",
+   "offlineError": "Deskargak huts egin du. Egiaztatu zure internet konexioa.",
+   "langLoading": "Hizkuntza kargatzen…",
+   "wordsLoading": "Itzulpena kargatzen…",
+   "wordsOffline": "Ez dago internetik: hitzen itzulpenak ez daude erabilgarri. Deskargatu itzazu Ezarpenetan.",
+   "ayahOne": "bertset",
+   "ayahFew": "bertset",
+   "ayahMany": "bertset",
+   "pluralRule": "none",
+   "contactDev": "Jarri harremanetan garatzailearekin",
+   "emailCopied": "Helbide elektronikoa kopiatu da",
+   "downloadSize": "Deskargaren tamaina",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Oharra",
+   "copy": "Kopiatu",
+   "audio": "Audioa",
+   "noteAdded": "Oharra gehitu da",
+   "noteRemoved": "Oharra kendu da",
+   "copied": "Bertseta kopiatu da",
+   "audioSoon": "Audioa erreproduzitzen",
+   "notReady": "Sura hau prestatzen ari da",
+   "savedWords": "Gordetako hitzak",
+   "ayahBg": "Bertsetaren atzealdea",
+   "bg_white": "Zuria",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Grisa",
+   "bg_night": "Gaua",
+   "bg_black": "Beltza",
+   "allSurahs": "Sura guztiak",
+   "bookmarks": "Laster-markak",
+   "wordSaved": "Hitza gorde da",
+   "saveWord": "Gorde hitza",
+   "empty": "Oraindik ez dago ezer hemen",
+   "theme": "Gaia",
+   "light": "Argia",
+   "darkMode": "Iluna",
+   "auto": "Automatikoa",
+   "close": "Itxi",
+   "bookmarkAdd": "Gorde",
+   "unsaveWord": "Desegin",
+   "wordRemoved": "Hitza gordetakoetatik kendu da",
+   "readMode": "Irakurketa modua",
+   "whole": "Jarraia",
+   "byPages": "Orrialdeka",
+   "quranFull": "Koran osoa",
+   "translationMode": "Itzulpena",
+   "mode": "Modua",
+   "pages": "Orrialdeak",
+   "font": "Letra-tipoa",
+   "reciter": "Errezitatzailea",
+   "bismillahTr": "Jainko Errukior eta Errukitsuaren izenean",
+   "all": "Guztiak",
+   "ready": "Prest",
+   "withNotes": "Oharrekin",
+   "juz": "Juz",
+   "continue": "Jarraitu irakurtzen",
+   "startReading": "Hasi irakurtzen",
+   "bookmarksLow": "Laster-markak",
+   "wordsInList": "Hitzak",
+   "readOf": "Irakurrita",
+   "preparing": "Prestatzen",
+   "home": "Hasiera",
+   "words": "Hitzak",
+   "subtitle": "Koran Santuaren hitzen esanahiak",
+   "audioError": "Ezin izan da audioa kargatu",
+   "aaDownloadQ": "Errezitatzaile honen bertset guztien audioa deskargatu? Leku asko hartzen du.",
+   "aaDeleteQ": "Errezitatzaile honen deskargatutako bertseten audioa ezabatu?",
+   "aaError": "Ezin izan da audioa deskargatu. Egiaztatu zure konexioa.",
+   "aaOffline": "konexiorik gabe",
+   "copyWord": "Kopiatu",
+   "copiedShort": "Kopiatuta",
+   "showArExplain": "Azalpena arabieraz",
+   "hintWord": "Sakatu hitz bat",
+   "hintWordSub": "Itzulpena eta azalpena",
+   "hintAyah": "Sakatu bertsetaren zenbakia",
+   "hintAyahSub": "Laster-marka, kopiatu, audioa"
+  },
+  "ai_chat": {
+   "left": "{n} galdera geratzen dira gaur",
+   "hint": "Galdetu",
+   "choose": "Zer azaldu behar dut bertset honetan?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Aztertu bertset hau tajwid arauen arabera: zein arau agertzen diren, zein hitzetan, eta nola irakurtzen diren zuzen.",
+   "q_explain": "Azaldu bertset honen esanahia tafsir fidagarrietan oinarrituta, eta aipatu zein iturritan oinarritzen zaren.",
+   "c_explain": "Azaldu bertseta",
+   "c_words": "Hitzez hitz",
+   "c_context": "Testuingurua",
+   "c_surah": "Sura honi buruz",
+   "c_themes": "Gai nagusiak",
+   "needPremium": "AA laguntzailea Premiumen parte da",
+   "subscribe": "Harpidetu",
+   "copy": "Kopiatu",
+   "copied": "Kopiatuta",
+   "error": "Ezin izan da erantzunik lortu. Saiatu berriro.",
+   "leftShort": "Geratzen dira: {n}",
+   "history": "Historia",
+   "backToChat": "Txata",
+   "newChat": "Txat berria",
+   "noChats": "Oraindik ez dago gordetako txatik",
+   "expand": "Pantaila osoa",
+   "collapse": "Txikitu",
+   "ayahWord": "bertset"
+  },
+  "ai_history": {
+   "history": "Historia",
+   "bills": "Ordainagiriak",
+   "deleteAll": "Ezabatu dena",
+   "deleteAllText": "Eskaeren historia osoa ezabatu? Ekintza hau ezin da desegin.",
+   "emptyHistory": "Oraindik ez dago AA eskaerarik",
+   "emptyBills": "Oraindik ez dago ordainketarik",
+   "paid": "Ordainduta",
+   "managePlay": "Kudeatu Google Play-n"
+  },
+  "mp3": {
+   "reciters": "Errezitatzaileak",
+   "all": "Guztiak",
+   "listen": "Entzun surak",
+   "nowPlaying": "Orain erreproduzitzen",
+   "tapToListen": "Suraren MP3a",
+   "pickSurah": "Aukeratu sura bat behean",
+   "notAvailable": "Errezitatzaile honek ez du",
+   "loading": "Errezitatzaileak kargatzen…",
+   "loadError": "Ezin izan dira errezitatzaileak kargatu. Egiaztatu zure konexioa.",
+   "playError": "Ezin izan da audioa erreproduzitu",
+   "retry": "Saiatu berriro",
+   "searchReciter": "Bilatu errezitatzailea",
+   "variants": "errezitazio",
+   "shuffle": "Ausaz",
+   "repeat": "Errepikatu sura",
+   "download": "Deskargatu",
+   "downloadError": "Ezin izan da sura deskargatu",
+   "deleteDownload": "Deskargatutako sura telefono honetatik kendu?",
+   "delete": "Kendu",
+   "cancel": "Utzi",
+   "surahsShort": "sura",
+   "reciter": "Errezitatzailea",
+   "surahs": "Surak",
+   "downloadAllQ": "Errezitatzaile honen sura guztiak deskargatu? Leku asko hartzen du.",
+   "deleteAllQ": "Errezitatzaile honen deskargatutako surak ezabatu?",
+   "size": "Tamaina",
+   "allSurahsN": "Sura guztiak",
+   "left": "Deskargatzeko geratzen da",
+   "sizeUnknown": "Ezin izan da tamaina lortu",
+   "noNet": "Ez dago internet konexiorik",
+   "noNetHint": "Konexiorik gabe deskargatutako surak bakarrik daude erabilgarri",
+   "more": "Gehiago"
+  },
+  "premium": {
+   "title": "Premium AA laguntzailearekin",
+   "perDay": "Galderak eguneko",
+   "period": "ALDIA",
+   "p_day": "Eguna",
+   "p_week": "Astea",
+   "p_2weeks": "2 aste",
+   "p_month": "Hilabetea",
+   "p_6months": "6 hilabete",
+   "p_year": "Urtea",
+   "per_week": "asteko",
+   "per_month": "hileko",
+   "per_6months": "6 hilabeteko",
+   "per_year": "urteko",
+   "total": "{n} galdera guztira · {p} 100 galderako",
+   "buy": "Eskuratu {p} ordainduta",
+   "renew": "Automatikoki berritzen da. Utzi edonoiz Google Play-n.",
+   "pending": "Ordainketa prozesatzen ari da. Premium automatikoki aktibatuko da.",
+   "notDone": "Erosketa ez da osatu",
+   "forAccount": "Premium kontu honi lotuko zaio:",
+   "transferTitle": "Harpidetza beste kontu batean dago",
+   "transferText": "Harpidetza hau ordainduta dago, baina aplikazioaren beste kontu bati lotuta. Premium uneko kontura eraman? Beste kontuan AA laguntzailea desaktibatuko da.",
+   "transferYes": "Eraman",
+   "transferNo": "Utzi",
+   "linkHere": "Lotu kontu honi",
+   "subscribed": "Harpidetuta",
+   "alreadyOwned": "Plan hau baduzu dagoeneko"
+  },
+  "profile": {
+   "signIn": "Hasi saioa",
+   "profile": "Profila",
+   "guestTitle": "Ez duzu saiorik hasi",
+   "guestText": "Hasi saioa laster-markak eta hitzak hodeian gordetzeko eta Premium AArekin desblokeatzeko",
+   "localOnly": "Oraingoz dena telefono honetan bakarrik gordetzen da",
+   "linked": "Google kontua konektatuta",
+   "ofAyahs": "Koraneko {n} bertsetetatik",
+   "surahsDone": "Sura osoak: {n}",
+   "ayahsRead": "irakurritako bertsetak",
+   "premText": "Laster dator",
+   "aiTitle": "AA laguntzailea",
+   "aiSub": "Bertsetei eta hitzei buruzko azalpenak eta erantzunak",
+   "aiSoon": "Laster erabilgarri",
+   "cancelSub": "Utzi harpidetza",
+   "deleteProfile": "Ezabatu profila",
+   "deleteQ": "Profila ezabatu?",
+   "deleteText": "Zure kontua eta bere datu guztiak (laster-markak, gordetako hitzak, irakurketaren aurrerapena eta AA historia) zerbitzaritik eta telefono honetatik ezabatuko dira. Ekintza hau ezin da desegin.\n\nHonek ez du zure Google Play-ko harpidetza bertan behera uzten.",
+   "cancelSubQ": "Harpidetza utzi?",
+   "cancelSubText": "Google Play irekiko da, eta han harpidetza utzi ahal izango duzu. Premiumek eta AA laguntzaileak ordaindutako aldiaren amaierara arte funtzionatuko dute.",
+   "keepSub": "Mantendu",
+   "toCancel": "Bai, utzi",
+   "cancel": "Atzera",
+   "delete": "Ezabatu",
+   "signOut": "Amaitu saioa",
+   "subBlockTitle": "Lehenik utzi zure harpidetza",
+   "subBlockText": "Automatikoki berritzen den Premium harpidetza duzu. Kontua ezabatzeak ez du harpidetza uzten: Google Play-k kobratzen jarraituko luke. Utzi harpidetza Google Play-n, eta gero zure kontua ezabatu ahal izango duzu.",
+   "delWillTitle": "Betiko ezabatuko dira:",
+   "delBookmarks": "Laster-markak",
+   "delWords": "Gordetako hitzak",
+   "delProgress": "Irakurketaren aurrerapena",
+   "delAiHistory": "AA historia",
+   "delSubNote": "Honek ez du zure Google Play-ko harpidetza bertan behera uzten.",
+   "subNextTitle": "Zer gertatuko da ondoren:",
+   "subOpensPlay": "Google Play irekiko da",
+   "subWorksUntil": "Premiumek aldiaren amaierara arte funtzionatzen du",
+   "subNoCharges": "Kobrantza berririk ez"
+  },
+  "onboarding": {
+   "lang": "HIZKUNTZA",
+   "syncTitle": "Hasi saioa eta gorde dena",
+   "syncText": "Laster-markak eta hitzak hodeian, irakurketa-puntua gailu guztietan",
+   "premTitle": "Premium AArekin",
+   "premText": "Saioa hasi ondoren erabilgarri",
+   "google": "Hasi saioa Google-rekin",
+   "skip": "Saltatu",
+   "terms": "Jarraituz gero, Baldintzak eta Pribatutasun-politika onartzen dituzu",
+   "soon": "Google-rekin saioa hastea laster dator",
+   "netError": "Ez dago internetik. Hizkuntza ez da deskargatu. Konektatu eta saiatu berriro",
+   "retry": "Saiatu berriro",
+   "loading": "Hizkuntza kargatzen…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Hizkuntza-fitxategia ez da aurkitu GitHub-en (404). Egiaztatu kontuaren izena, biltegia publikoa dela eta fitxategiak haren erroan daudela",
+   "failed": "Saioa hasteak huts egin du. Saiatu berriro"
+  },
+  "legal": {
+   "terms": "Baldintzak",
+   "privacy": "Pribatutasuna",
+   "offline": "Ezin izan da kargatu. Egiaztatu zure internet konexioa eta saiatu berriro."
+  },
+  "recite": {
+   "mode_voice": "Buruz errezitatu",
+   "voiceTap": "Sakatu eta errezitatu",
+   "voiceListening": "Entzuten",
+   "voiceLoading": "Eredua kargatzen…",
+   "voiceNoStt": "Ahots-ezagutza ez dago erabilgarri. Deskargatu eredua behean.",
+   "voiceNoArabic": "Arabierazko ahots-sarrera ez dago instalatuta. Deskargatu eredua behean.",
+   "voiceMic": "Ez dago mikrofonorako sarbiderik. Baimendu telefonoaren ezarpenetan.",
+   "voiceLoad": "Ezin izan da ezagutza abiarazi. Saiatu berriro.",
+   "voiceUseSystem": "Erabili sistemaren ezagutza",
+   "voiceErr": "Akatsa",
+   "voiceDone": "Eginda",
+   "tileErr": "akats",
+   "tileTime": "denbora",
+   "tileHints": "pista",
+   "repeat": "Errepasatu",
+   "asrLog": "Ezagutzaren erregistroa",
+   "asrCopy": "Kopiatu",
+   "modelTitle": "Errezitazioaren ezagutza zehatza",
+   "modelSub": "Koranaren eredua, 60 MB. Konexiorik gabe dabil",
+   "modelDownload": "Deskargatu",
+   "modelCancel": "Utzi",
+   "modelDelete": "Ezabatu",
+   "modelReady": "Eredua instalatuta",
+   "modelError": "Deskargak huts egin du. Egiaztatu zure konexioa",
+   "surahOf": "{n}. sura, {t}(e)tik",
+   "pageOf": "{p}. orrialdea, {n}(e)tik",
+   "voiceNoNet": "Ez dago internetik. Deskargatu Koranaren eredua Ezarpenetan: konexiorik gabe dabil.",
+   "reciteClose": "Itxi",
+   "hint_read": "Errezitatu ozen",
+   "hint_readSub": "Testua ezkutatuta dago. Hitzak errezitatu ahala agertzen dira.",
+   "hint_hint": "Sakatu bertset baten zenbakia",
+   "hint_hintSub": "Pista bat: hurrengo hitza une batez erakusten da.",
+   "hint_err": "Akatsa: bertseta berriro",
+   "hint_errSub": "Bertseta berriro ezkutatzen da. Errezitatu hasieratik.",
+   "hint_start": "Hasi"
+  },
+  "rate": {
+   "title": "Baloratu 114 aplikazioa",
+   "cancel": "Utzi"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "mi",
+ "groups": {
+  "app": {
+   "subtitle": "114 · KUPU MĀ KUPU",
+   "search": "Rapua he hūra…",
+   "prev": "‹  Tōmua",
+   "next": "Panuku  ›",
+   "surah": "HŪRA",
+   "meaning": "Tikanga",
+   "ayahs": "Ngā irava",
+   "ayah": "Irava",
+   "settings": "Tautuhinga",
+   "display": "Whakaaturanga",
+   "showTranslation": "Whakaatu i te whakamāoritanga",
+   "showTranslit": "Whakaatu i te tuhinga whakahua",
+   "arFontSize": "Rahi o te momotuhi Ārapi",
+   "trFontSize": "Rahi o te momotuhi whakamāoritanga",
+   "translitSize": "Rahi o te tuhinga whakahua",
+   "sidebarColor": "Tae o te whārangi hūra",
+   "parchment": "Kiri tuhituhi",
+   "white": "Mā",
+   "dark": "Pōuri",
+   "wordAlign": "Tīaroaro o ngā kupu",
+   "center": "Waenga",
+   "rtlAlign": "Matau ki te mauī",
+   "appLang": "Reo o te taupānga",
+   "langSoon": "Ākuanei",
+   "arFont": "Momotuhi o te hūra",
+   "trFont": "Momotuhi o te whakamāoritanga",
+   "both": "E rua",
+   "fullMeaning": "TIKANGA KATOA",
+   "noTranslation": "Ka tāpirihia te whakamāoritanga mō tēnei reo ā muri ake.",
+   "done": "Kua oti",
+   "notes": "Ngā tuhipoka",
+   "noNotes": "Kāore anō he tuhipoka",
+   "offlineTitle": "Whakamāoritanga tuimotu",
+   "offlineHint": "Ka utaina ngā whakamāoritanga kupu mai i te ipurangi. Tikiake kia pānui tuimotu ai.",
+   "offlineDownload": "Tikiake",
+   "offlineReady": "Kua tikiakehia · e wātea tuimotu ana",
+   "offlineDelete": "Muku",
+   "offlineUpdate": "Whakahou",
+   "offlineError": "I rahua te tikiake. Tirohia tō hononga ipurangi.",
+   "langLoading": "E uta ana i te reo…",
+   "wordsLoading": "E uta ana i te whakamāoritanga…",
+   "wordsOffline": "Kāore he ipurangi: kāore e wātea ana ngā whakamāoritanga kupu. Tikiake i roto i ngā Tautuhinga.",
+   "ayahOne": "irava",
+   "ayahFew": "irava",
+   "ayahMany": "irava",
+   "pluralRule": "none",
+   "contactDev": "Whakapā atu ki te kaiwhakawhanake",
+   "emailCopied": "Kua tāruatia te wāhitau īmēra",
+   "downloadSize": "Rahi o te tikiake",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Merina"
+  },
+  "reader": {
+   "note": "Tuhipoka",
+   "copy": "Tārua",
+   "audio": "Ororongo",
+   "noteAdded": "Kua tāpirihia te tuhipoka",
+   "noteRemoved": "Kua tangohia te tuhipoka",
+   "copied": "Kua tāruatia te irava",
+   "audioSoon": "E purei ana te ororongo",
+   "notReady": "E whakaritea ana tēnei hūra",
+   "savedWords": "Ngā kupu kua tiakina",
+   "ayahBg": "Papamuri o te irava",
+   "bg_white": "Mā",
+   "bg_sepia": "Hēpia",
+   "bg_grey": "Kiwikiwi",
+   "bg_night": "Pō",
+   "bg_black": "Pango",
+   "allSurahs": "Ngā hūra katoa",
+   "bookmarks": "Ngā tohuwāhi",
+   "wordSaved": "Kua tiakina te kupu",
+   "saveWord": "Tiakina te kupu",
+   "empty": "Kāore anō he mea i konei",
+   "theme": "Kaupapa tae",
+   "light": "Māmā",
+   "darkMode": "Pōuri",
+   "auto": "Aunoa",
+   "close": "Kati",
+   "bookmarkAdd": "Tiaki",
+   "unsaveWord": "Wetekina",
+   "wordRemoved": "Kua tangohia te kupu i ngā mea kua tiakina",
+   "readMode": "Aratau pānui",
+   "whole": "Haere tonu",
+   "byPages": "Mā ngā whārangi",
+   "quranFull": "Te Kurānu katoa",
+   "translationMode": "Whakamāoritanga",
+   "mode": "Aratau",
+   "pages": "Ngā whārangi",
+   "font": "Momotuhi",
+   "reciter": "Kaitaki",
+   "bismillahTr": "I runga i te ingoa o Allah, te Atawhai, te Aroha",
+   "all": "Katoa",
+   "ready": "Kua rite",
+   "withNotes": "Whai tuhipoka",
+   "juz": "Juz",
+   "continue": "Haere tonu te pānui",
+   "startReading": "Tīmata te pānui",
+   "bookmarksLow": "Ngā tohuwāhi",
+   "wordsInList": "Ngā kupu",
+   "readOf": "Kua pānuitia",
+   "preparing": "E whakaritea ana",
+   "home": "Kāinga",
+   "words": "Ngā kupu",
+   "subtitle": "Ngā tikanga o ngā kupu o te Kurānu Tapu",
+   "audioError": "Kāore i taea te uta i te ororongo",
+   "aaDownloadQ": "Tikiake i te ororongo o ngā irava katoa a tēnei kaitaki? He nui te wāhi ka pau.",
+   "aaDeleteQ": "Mukua te ororongo irava kua tikiakehia a tēnei kaitaki?",
+   "aaError": "Kāore i taea te tikiake i te ororongo. Tirohia tō hononga.",
+   "aaOffline": "tuimotu",
+   "copyWord": "Tārua",
+   "copiedShort": "Kua tāruatia",
+   "showArExplain": "Whakamārama Ārapi",
+   "hintWord": "Pātohia tētahi kupu",
+   "hintWordSub": "Whakamāoritanga me te whakamārama",
+   "hintAyah": "Pātohia te nama irava",
+   "hintAyahSub": "Tohuwāhi, tārua, ororongo"
+  },
+  "ai_chat": {
+   "left": "E {n} ngā pātai e toe ana i tēnei rā",
+   "hint": "Pātai",
+   "choose": "Me whakamārama au i te aha i tēnei irava?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Tātarihia tēnei irava i runga i ngā ture tajwid: ko ēhea ture kei roto, kei ēhea kupu, ā, me pēhea te pānui tika.",
+   "q_explain": "Whakamāramahia te tikanga o tēnei irava i runga i ngā tafsir pono, ā, whakaingoatia ngā puna e whakawhirinaki ana koe.",
+   "c_explain": "Whakamārama i te irava",
+   "c_words": "Kupu mā kupu",
+   "c_context": "Horopaki",
+   "c_surah": "Mō tēnei hūra",
+   "c_themes": "Ngā kaupapa matua",
+   "needPremium": "He wāhanga te kaiāwhina AI o Premium",
+   "subscribe": "Ohauru",
+   "copy": "Tārua",
+   "copied": "Kua tāruatia",
+   "error": "Kāore i whiwhi whakautu. Tēnā, whakamātau anō.",
+   "leftShort": "E toe ana: {n}",
+   "history": "Hītori",
+   "backToChat": "Kōrerorero",
+   "newChat": "Kōrerorero hou",
+   "noChats": "Kāore anō he kōrerorero kua tiakina",
+   "expand": "Mata katoa",
+   "collapse": "Whakaiti",
+   "ayahWord": "irava"
+  },
+  "ai_history": {
+   "history": "Hītori",
+   "bills": "Ngā rīhīti",
+   "deleteAll": "Muku katoa",
+   "deleteAllText": "Mukua te hītori tono katoa? Kāore e taea te wetewete.",
+   "emptyHistory": "Kāore anō he tono AI",
+   "emptyBills": "Kāore anō he utunga",
+   "paid": "Kua utua",
+   "managePlay": "Whakahaere i Google Play"
+  },
+  "mp3": {
+   "reciters": "Ngā kaitaki",
+   "all": "Katoa",
+   "listen": "Whakarongo ki ngā hūra",
+   "nowPlaying": "E purei ana ināianei",
+   "tapToListen": "MP3 o te hūra",
+   "pickSurah": "Kōwhiria he hūra i raro",
+   "notAvailable": "Kāore i tēnei kaitaki",
+   "loading": "E uta ana i ngā kaitaki…",
+   "loadError": "Kāore i taea te uta i ngā kaitaki. Tirohia tō hononga.",
+   "playError": "Kāore i taea te purei i te ororongo",
+   "retry": "Whakamātau anō",
+   "searchReciter": "Rapua he kaitaki",
+   "variants": "takinga",
+   "shuffle": "Whakaranu",
+   "repeat": "Tukurua te hūra",
+   "download": "Tikiake",
+   "downloadError": "Kāore i taea te tikiake i te hūra",
+   "deleteDownload": "Tangohia te hūra kua tikiakehia i tēnei waea?",
+   "delete": "Tango",
+   "cancel": "Whakakore",
+   "surahsShort": "hūra",
+   "reciter": "Kaitaki",
+   "surahs": "Ngā hūra",
+   "downloadAllQ": "Tikiake i ngā hūra katoa a tēnei kaitaki? He nui te wāhi ka pau.",
+   "deleteAllQ": "Mukua ngā hūra kua tikiakehia a tēnei kaitaki?",
+   "size": "Rahi",
+   "allSurahsN": "Ngā hūra katoa",
+   "left": "E toe ana hei tikiake",
+   "sizeUnknown": "Kāore i taea te kite i te rahi",
+   "noNet": "Kāore he hononga ipurangi",
+   "noNetHint": "I te tuimotu, ko ngā hūra kua tikiakehia anake e wātea ana",
+   "more": "Ētahi atu"
+  },
+  "premium": {
+   "title": "Premium me te kaiāwhina AI",
+   "perDay": "Ngā pātai i te rā",
+   "period": "WĀ",
+   "p_day": "Rā",
+   "p_week": "Wiki",
+   "p_2weeks": "2 wiki",
+   "p_month": "Marama",
+   "p_6months": "6 marama",
+   "p_year": "Tau",
+   "per_week": "i te wiki",
+   "per_month": "i te marama",
+   "per_6months": "i te 6 marama",
+   "per_year": "i te tau",
+   "total": "E {n} ngā pātai katoa · {p} mō ia 100 pātai",
+   "buy": "Tīkina mō te {p}",
+   "renew": "Ka whakahou aunoa. Whakakorehia i ngā wā katoa i Google Play.",
+   "pending": "E tukatukahia ana te utu. Ka kā aunoa a Premium.",
+   "notDone": "Kāore i oti te hoko",
+   "forAccount": "Ka honoa a Premium ki te pūkete:",
+   "transferTitle": "Kei tētahi atu pūkete te ohaurunga",
+   "transferText": "Kua utua tēnei ohaurunga engari kua honoa ki tētahi atu pūkete o te taupānga. Nukuhia a Premium ki te pūkete o nāianei? Ka whakawetohia te kaiāwhina AI i tērā atu pūkete.",
+   "transferYes": "Nuku",
+   "transferNo": "Whakakore",
+   "linkHere": "Hono ki tēnei pūkete",
+   "subscribed": "Kua ohauru",
+   "alreadyOwned": "Kei a koe kē tēnei mahere"
+  },
+  "profile": {
+   "signIn": "Takiuru",
+   "profile": "Kōtaha",
+   "guestTitle": "Kāore koe i te takiuru",
+   "guestText": "Takiuru kia puritia ngā tohuwāhi me ngā kupu ki te kapua, ā, kia huakina a Premium me te AI",
+   "localOnly": "Mō tēnei wā, kei tēnei waea anake ngā mea katoa e pupuri ana",
+   "linked": "Kua honoa te pūkete Google",
+   "ofAyahs": "o ngā irava {n} o te Kurānu",
+   "surahsDone": "Ngā hūra kua oti: {n}",
+   "ayahsRead": "ngā irava kua pānuitia",
+   "premText": "Ākuanei tae mai ai",
+   "aiTitle": "Kaiāwhina AI",
+   "aiSub": "Ngā whakamārama me ngā whakautu mō ngā irava me ngā kupu",
+   "aiSoon": "Ākuanei wātea ai",
+   "cancelSub": "Whakakore i te ohaurunga",
+   "deleteProfile": "Muku i te kōtaha",
+   "deleteQ": "Mukua te kōtaha?",
+   "deleteText": "Ka mukua tō pūkete me ōna raraunga katoa (ngā tohuwāhi, ngā kupu kua tiakina, te ahunga pānui me te hītori AI) i te tūmau, i tēnei waea hoki. Kāore e taea te wetewete.\n\nKāore tēnei e whakakore i tō ohaurunga Google Play.",
+   "cancelSubQ": "Whakakorehia te ohaurunga?",
+   "cancelSubText": "Ka tuwhera a Google Play, ā, ka taea e koe te whakakore i te ohaurunga i reira. Ka mahi tonu a Premium me te kaiāwhina AI tae noa ki te mutunga o te wā kua utua.",
+   "keepSub": "Pupuri",
+   "toCancel": "Āe, whakakore",
+   "cancel": "Hoki",
+   "delete": "Muku",
+   "signOut": "Takiputa",
+   "subBlockTitle": "Whakakorehia tō ohaurunga i te tuatahi",
+   "subBlockText": "He ohaurunga Premium tāu e whakahou aunoa ana. Kāore te muku i tō pūkete e whakakore i taua ohaurunga: ka utu tonu koe ki a Google Play. Whakakorehia te ohaurunga i Google Play, kātahi ka taea e koe te muku i tō pūkete.",
+   "delWillTitle": "Ka mukua mō ake tonu atu:",
+   "delBookmarks": "Ngā tohuwāhi",
+   "delWords": "Ngā kupu kua tiakina",
+   "delProgress": "Te ahunga pānui",
+   "delAiHistory": "Te hītori AI",
+   "delSubNote": "Kāore tēnei e whakakore i tō ohaurunga Google Play.",
+   "subNextTitle": "Ka aha ā muri ake:",
+   "subOpensPlay": "Ka tuwhera a Google Play",
+   "subWorksUntil": "Ka mahi a Premium tae noa ki te mutunga o te wā",
+   "subNoCharges": "Kāore he utu hou"
+  },
+  "onboarding": {
+   "lang": "REO",
+   "syncTitle": "Takiuru, ka pupuri i ngā mea katoa",
+   "syncText": "Ngā tohuwāhi me ngā kupu ki te kapua, te wāhi pānui ki ia pūrere",
+   "premTitle": "Premium me te AI",
+   "premText": "E wātea ana i muri i te takiuru",
+   "google": "Takiuru mā Google",
+   "skip": "Tīpoka",
+   "terms": "Mā te haere tonu, e whakaae ana koe ki ngā Tikanga me te Kaupapahere Tūmataiti",
+   "soon": "Ākuanei tae mai ai te takiuru mā Google",
+   "netError": "Kāore he ipurangi. Kāore i tikiakehia te reo. Honoa, ka whakamātau anō",
+   "retry": "Whakamātau anō",
+   "loading": "E uta ana i te reo…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Kāore i kitea te kōnae reo i GitHub (404). Tirohia te ingoa pūkete, mēnā he tūmatanui te pātaka, ā, kei tōna pūtake ngā kōnae",
+   "failed": "I rahua te takiuru. Tēnā, whakamātau anō"
+  },
+  "legal": {
+   "terms": "Ngā Tikanga",
+   "privacy": "Tūmataiti",
+   "offline": "Kāore i taea te uta. Tirohia tō hononga ipurangi, ka whakamātau anō."
+  },
+  "recite": {
+   "mode_voice": "Taki ā-ngākau",
+   "voiceTap": "Pātohia, ka taki",
+   "voiceListening": "E whakarongo ana",
+   "voiceLoading": "E uta ana i te tauira…",
+   "voiceNoStt": "Kāore e wātea ana te mōhio kōrero. Tikiake i te tauira i raro.",
+   "voiceNoArabic": "Kāore anō kia tāutahia te tāuru reo Ārapi. Tikiake i te tauira i raro.",
+   "voiceMic": "Kāore he whakaaetanga hopuoro. Whakaaetia i ngā tautuhinga o te waea.",
+   "voiceLoad": "Kāore i taea te tīmata i te mōhio. Tēnā, whakamātau anō.",
+   "voiceUseSystem": "Whakamahia te mōhio a te pūnaha",
+   "voiceErr": "Hapa",
+   "voiceDone": "Kua oti",
+   "tileErr": "ngā hapa",
+   "tileTime": "wā",
+   "tileHints": "ngā tīwhiri",
+   "repeat": "Arotake",
+   "asrLog": "Rārangi mōhio",
+   "asrCopy": "Tārua",
+   "modelTitle": "Te mōhio tika ki te takinga",
+   "modelSub": "Tauira Kurānu, 60 MB. Ka mahi tuimotu",
+   "modelDownload": "Tikiake",
+   "modelCancel": "Whakakore",
+   "modelDelete": "Muku",
+   "modelReady": "Kua tāutahia te tauira",
+   "modelError": "I rahua te tikiake. Tirohia tō hononga",
+   "surahOf": "Hūra {n} o te {t}",
+   "pageOf": "Whārangi {p} o te {n}",
+   "voiceNoNet": "Kāore he ipurangi. Tikiake i te tauira Kurānu i ngā Tautuhinga: ka mahi tuimotu.",
+   "reciteClose": "Kati",
+   "hint_read": "Takina kia rangona",
+   "hint_readSub": "Kua hunaia te kuputuhi. Ka puta ngā kupu i a koe e taki ana.",
+   "hint_hint": "Pātohia te nama o tētahi irava",
+   "hint_hintSub": "He tīwhiri: ka whakaaturia te kupu e whai ake ana mō te wā poto.",
+   "hint_err": "Hapa: te irava anō",
+   "hint_errSub": "Ka hunaia anō te irava. Takina mai i te tīmatanga.",
+   "hint_start": "Tīmata"
+  },
+  "rate": {
+   "title": "Whakatauria te taupānga 114",
+   "cancel": "Whakakore"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

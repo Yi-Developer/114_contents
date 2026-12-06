@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "zh",
+ "groups": {
+  "app": {
+   "subtitle": "114 · 逐词解读",
+   "search": "搜索章…",
+   "prev": "‹  上一章",
+   "next": "下一章  ›",
+   "surah": "章",
+   "meaning": "含义",
+   "ayahs": "节数",
+   "ayah": "节",
+   "settings": "设置",
+   "display": "显示",
+   "showTranslation": "显示译文",
+   "showTranslit": "显示音译",
+   "arFontSize": "阿拉伯文字号",
+   "trFontSize": "译文字号",
+   "translitSize": "音译字号",
+   "sidebarColor": "章页面颜色",
+   "parchment": "羊皮纸",
+   "white": "白色",
+   "dark": "深色",
+   "wordAlign": "单词对齐",
+   "center": "居中",
+   "rtlAlign": "从右到左",
+   "appLang": "应用语言",
+   "langSoon": "即将推出",
+   "arFont": "章的字体",
+   "trFont": "译文字体",
+   "both": "两者",
+   "fullMeaning": "完整含义",
+   "noTranslation": "此语言的译文将在以后添加。",
+   "done": "完成",
+   "notes": "笔记",
+   "noNotes": "暂无笔记",
+   "offlineTitle": "离线译文",
+   "offlineHint": "单词译文从互联网加载。下载后即可离线阅读。",
+   "offlineDownload": "下载",
+   "offlineReady": "已下载 · 可离线使用",
+   "offlineDelete": "删除",
+   "offlineUpdate": "更新",
+   "offlineError": "下载失败。请检查网络连接。",
+   "langLoading": "正在加载语言…",
+   "wordsLoading": "正在加载译文…",
+   "wordsOffline": "无网络：单词译文不可用。请在设置中下载。",
+   "ayahOne": "节",
+   "ayahFew": "节",
+   "ayahMany": "节",
+   "pluralRule": "none",
+   "contactDev": "联系开发者",
+   "emailCopied": "邮箱已复制",
+   "downloadSize": "下载大小",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "麦加",
+   "Мединская": "麦地那"
+  },
+  "reader": {
+   "note": "笔记",
+   "copy": "复制",
+   "audio": "音频",
+   "noteAdded": "已添加笔记",
+   "noteRemoved": "已删除笔记",
+   "copied": "已复制经文",
+   "audioSoon": "正在播放音频",
+   "notReady": "本章正在准备中",
+   "savedWords": "已保存的单词",
+   "ayahBg": "经文背景",
+   "bg_white": "白色",
+   "bg_sepia": "棕褐色",
+   "bg_grey": "灰色",
+   "bg_night": "夜间",
+   "bg_black": "黑色",
+   "allSurahs": "全部章",
+   "bookmarks": "书签",
+   "wordSaved": "单词已保存",
+   "saveWord": "保存单词",
+   "empty": "这里还没有内容",
+   "theme": "主题",
+   "light": "浅色",
+   "darkMode": "深色",
+   "auto": "自动",
+   "close": "关闭",
+   "bookmarkAdd": "保存",
+   "unsaveWord": "撤销",
+   "wordRemoved": "单词已从保存中移除",
+   "readMode": "阅读模式",
+   "whole": "连续",
+   "byPages": "分页",
+   "quranFull": "完整古兰经",
+   "translationMode": "译文",
+   "mode": "模式",
+   "pages": "页",
+   "font": "字体",
+   "reciter": "诵读者",
+   "bismillahTr": "奉至仁至慈的安拉之名",
+   "all": "全部",
+   "ready": "就绪",
+   "withNotes": "有笔记",
+   "juz": "卷",
+   "continue": "继续阅读",
+   "startReading": "开始阅读",
+   "bookmarksLow": "书签",
+   "wordsInList": "单词",
+   "readOf": "已读",
+   "preparing": "准备中",
+   "home": "首页",
+   "words": "单词",
+   "subtitle": "尊贵古兰经的词义",
+   "audioError": "无法加载音频",
+   "aaDownloadQ": "下载这位诵读者的全部经文音频？这会占用大量空间。",
+   "aaDeleteQ": "删除这位诵读者已下载的经文音频？",
+   "aaError": "无法下载音频。请检查网络连接。",
+   "aaOffline": "离线",
+   "copyWord": "复制",
+   "copiedShort": "已复制",
+   "showArExplain": "阿拉伯文解释",
+   "hintWord": "点按单词",
+   "hintWordSub": "译文和解释",
+   "hintAyah": "点按节号",
+   "hintAyahSub": "书签、复制、音频"
+  },
+  "ai_chat": {
+   "left": "今天还剩 {n} 个问题",
+   "hint": "提问",
+   "choose": "这节经文需要我解释什么？",
+   "c_tafsir": "经注",
+   "c_tajwid": "诵读规则",
+   "q_tajwid": "请按诵读规则（泰吉威德）分析这节经文：出现了哪些规则，在哪些单词中，以及应如何正确诵读。",
+   "q_explain": "请依据可靠的经注解释这节经文的含义，并说明你所依据的来源。",
+   "c_explain": "解释经文",
+   "c_words": "逐词",
+   "c_context": "背景",
+   "c_surah": "关于本章",
+   "c_themes": "主要主题",
+   "needPremium": "AI 助手属于高级版功能",
+   "subscribe": "订阅",
+   "copy": "复制",
+   "copied": "已复制",
+   "error": "未能获得回答。请重试。",
+   "leftShort": "剩余：{n}",
+   "history": "历史",
+   "backToChat": "对话",
+   "newChat": "新对话",
+   "noChats": "暂无已保存的对话",
+   "expand": "全屏",
+   "collapse": "收起",
+   "ayahWord": "节"
+  },
+  "ai_history": {
+   "history": "历史",
+   "bills": "收据",
+   "deleteAll": "全部删除",
+   "deleteAllText": "删除全部提问历史？此操作无法撤销。",
+   "emptyHistory": "暂无 AI 提问",
+   "emptyBills": "暂无付款",
+   "paid": "已付款",
+   "managePlay": "在 Google Play 中管理"
+  },
+  "mp3": {
+   "reciters": "诵读者",
+   "all": "全部",
+   "listen": "收听各章",
+   "nowPlaying": "正在播放",
+   "tapToListen": "章的 MP3",
+   "pickSurah": "请在下方选择一章",
+   "notAvailable": "这位诵读者没有此章",
+   "loading": "正在加载诵读者…",
+   "loadError": "无法加载诵读者。请检查网络连接。",
+   "playError": "无法播放音频",
+   "retry": "重试",
+   "searchReciter": "搜索诵读者",
+   "variants": "种诵读",
+   "shuffle": "随机",
+   "repeat": "重复本章",
+   "download": "下载",
+   "downloadError": "无法下载本章",
+   "deleteDownload": "从这部手机中移除已下载的章？",
+   "delete": "移除",
+   "cancel": "取消",
+   "surahsShort": "章",
+   "reciter": "诵读者",
+   "surahs": "章",
+   "downloadAllQ": "下载这位诵读者的全部章？这会占用大量空间。",
+   "deleteAllQ": "删除这位诵读者已下载的章？",
+   "size": "大小",
+   "allSurahsN": "全部章",
+   "left": "待下载",
+   "sizeUnknown": "无法获取大小",
+   "noNet": "没有网络连接",
+   "noNetHint": "离线时只能使用已下载的章",
+   "more": "更多"
+  },
+  "premium": {
+   "title": "带 AI 助手的高级版",
+   "perDay": "每天问题数",
+   "period": "期限",
+   "p_day": "天",
+   "p_week": "周",
+   "p_2weeks": "2 周",
+   "p_month": "月",
+   "p_6months": "6 个月",
+   "p_year": "年",
+   "per_week": "每周",
+   "per_month": "每月",
+   "per_6months": "每 6 个月",
+   "per_year": "每年",
+   "total": "共 {n} 个问题 · 每 100 个问题 {p}",
+   "buy": "以 {p} 获取",
+   "renew": "自动续订。可随时在 Google Play 中取消。",
+   "pending": "付款处理中。高级版将自动开启。",
+   "notDone": "购买未完成",
+   "forAccount": "高级版将关联到账户：",
+   "transferTitle": "订阅在另一个账户上",
+   "transferText": "此订阅已付款，但关联的是应用的另一个账户。要把高级版转移到当前账户吗？另一个账户上的 AI 助手将被关闭。",
+   "transferYes": "转移",
+   "transferNo": "取消",
+   "linkHere": "关联到此账户",
+   "subscribed": "已订阅",
+   "alreadyOwned": "你已拥有此套餐"
+  },
+  "profile": {
+   "signIn": "登录",
+   "profile": "个人资料",
+   "guestTitle": "你尚未登录",
+   "guestText": "登录后可将书签和单词保存到云端，并解锁带 AI 的高级版",
+   "localOnly": "目前所有内容只保存在这部手机上",
+   "linked": "已连接 Google 账户",
+   "ofAyahs": "共 {n} 节古兰经经文",
+   "surahsDone": "完整的章：{n}",
+   "ayahsRead": "节已读",
+   "premText": "即将推出",
+   "aiTitle": "AI 助手",
+   "aiSub": "关于经文和单词的解释与解答",
+   "aiSoon": "即将可用",
+   "cancelSub": "取消订阅",
+   "deleteProfile": "删除个人资料",
+   "deleteQ": "删除个人资料？",
+   "deleteText": "你的账户及其全部数据（书签、已保存的单词、阅读进度和 AI 历史）将从服务器和这部手机上删除。此操作无法撤销。\n\n这不会取消你的 Google Play 订阅。",
+   "cancelSubQ": "取消订阅？",
+   "cancelSubText": "将打开 Google Play，你可以在那里取消订阅。高级版和 AI 助手可使用到已付费期限结束。",
+   "keepSub": "保留",
+   "toCancel": "是，取消",
+   "cancel": "返回",
+   "delete": "删除",
+   "signOut": "退出登录",
+   "subBlockTitle": "请先取消订阅",
+   "subBlockText": "你有一个自动续订的高级版订阅。删除账户并不会取消它：Google Play 仍会继续扣费。请先在 Google Play 中取消订阅，然后再删除账户。",
+   "delWillTitle": "将被永久删除：",
+   "delBookmarks": "书签",
+   "delWords": "已保存的单词",
+   "delProgress": "阅读进度",
+   "delAiHistory": "AI 历史",
+   "delSubNote": "这不会取消你的 Google Play 订阅。",
+   "subNextTitle": "接下来会发生什么：",
+   "subOpensPlay": "将打开 Google Play",
+   "subWorksUntil": "高级版可使用到期限结束",
+   "subNoCharges": "不会产生新的扣费"
+  },
+  "onboarding": {
+   "lang": "语言",
+   "syncTitle": "登录后一切都不会丢失",
+   "syncText": "书签和单词保存在云端，阅读位置在所有设备上同步",
+   "premTitle": "带 AI 的高级版",
+   "premText": "登录后可用",
+   "google": "使用 Google 登录",
+   "skip": "跳过",
+   "terms": "继续即表示你接受《使用条款》和《隐私政策》",
+   "soon": "Google 登录即将推出",
+   "netError": "无网络。语言未下载。请联网后重试",
+   "retry": "重试",
+   "loading": "正在加载语言…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "在 GitHub 上未找到语言文件（404）。请检查账户名、仓库是否公开以及文件是否位于根目录",
+   "failed": "登录失败。请重试"
+  },
+  "legal": {
+   "terms": "条款",
+   "privacy": "隐私",
+   "offline": "无法加载。请检查网络连接后重试。"
+  },
+  "recite": {
+   "mode_voice": "背诵",
+   "voiceTap": "点按并诵读",
+   "voiceListening": "正在聆听",
+   "voiceLoading": "正在加载模型…",
+   "voiceNoStt": "语音识别不可用。请在下方下载模型。",
+   "voiceNoArabic": "未安装阿拉伯语语音输入。请在下方下载模型。",
+   "voiceMic": "没有麦克风权限。请在手机设置中允许。",
+   "voiceLoad": "无法启动识别。请重试。",
+   "voiceUseSystem": "使用系统识别",
+   "voiceErr": "错误",
+   "voiceDone": "完成",
+   "tileErr": "错误",
+   "tileTime": "时间",
+   "tileHints": "提示",
+   "repeat": "复习",
+   "asrLog": "识别日志",
+   "asrCopy": "复制",
+   "modelTitle": "精确识别诵读",
+   "modelSub": "古兰经模型，60 MB。可离线使用",
+   "modelDownload": "下载",
+   "modelCancel": "取消",
+   "modelDelete": "删除",
+   "modelReady": "模型已安装",
+   "modelError": "下载失败。请检查网络连接",
+   "surahOf": "第 {n} 章，共 {t} 章",
+   "pageOf": "第 {p} 页，共 {n} 页",
+   "voiceNoNet": "无网络。请在设置中下载古兰经模型：它可离线使用。",
+   "reciteClose": "关闭",
+   "hint_read": "请出声诵读",
+   "hint_readSub": "文字已隐藏。你诵读时单词会逐个出现。",
+   "hint_hint": "点按节号",
+   "hint_hintSub": "提示：下一个单词会短暂显示。",
+   "hint_err": "错误：重读本节",
+   "hint_errSub": "经文再次隐藏。请从头诵读。",
+   "hint_start": "开始"
+  },
+  "rate": {
+   "title": "为 114 应用评分",
+   "cancel": "取消"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

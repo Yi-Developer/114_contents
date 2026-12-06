@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "mg",
+ "groups": {
+  "app": {
+   "subtitle": "114 · TENY ISAKY NY TENY",
+   "search": "Hitady sora…",
+   "prev": "‹  Teo aloha",
+   "next": "Manaraka  ›",
+   "surah": "SORA",
+   "meaning": "Dikany",
+   "ayahs": "Andininy",
+   "ayah": "Andininy",
+   "settings": "Fikirana",
+   "display": "Fampisehoana",
+   "showTranslation": "Asehoy ny dikanteny",
+   "showTranslit": "Asehoy ny fanoratana ny fanononana",
+   "arFontSize": "Haben'ny soratra arabo",
+   "trFontSize": "Haben'ny soratry ny dikanteny",
+   "translitSize": "Haben'ny fanoratana ny fanononana",
+   "sidebarColor": "Lokon'ny pejin'ny sora",
+   "parchment": "Hoditra fanoratana",
+   "white": "Fotsy",
+   "dark": "Maizina",
+   "wordAlign": "Fandaharana ny teny",
+   "center": "Afovoany",
+   "rtlAlign": "Havanana miankavia",
+   "appLang": "Fitenin'ny fampiharana",
+   "langSoon": "Tsy ho ela",
+   "arFont": "Endri-tsoratry ny sora",
+   "trFont": "Endri-tsoratry ny dikanteny",
+   "both": "Izy roa",
+   "fullMeaning": "DIKANY FENO",
+   "noTranslation": "Hampiana any aoriana ny dikanteny ho an'ity fiteny ity.",
+   "done": "Vita",
+   "notes": "Naoty",
+   "noNotes": "Mbola tsy misy naoty",
+   "offlineTitle": "Dikanteny tsy mila internet",
+   "offlineHint": "Avy amin'ny internet no ampidirina ny dikan'ny teny. Alaivo izy ireo mba hamakiana tsy misy internet.",
+   "offlineDownload": "Alaina",
+   "offlineReady": "Voaray · azo ampiasaina tsy misy internet",
+   "offlineDelete": "Fafao",
+   "offlineUpdate": "Havaozy",
+   "offlineError": "Tsy nahomby ny fakana. Hamarino ny fifandraisanao amin'ny internet.",
+   "langLoading": "Eo am-pampidirana ny fiteny…",
+   "wordsLoading": "Eo am-pampidirana ny dikanteny…",
+   "wordsOffline": "Tsy misy internet: tsy azo ny dikan'ny teny. Alaivo ao amin'ny Fikirana.",
+   "ayahOne": "andininy",
+   "ayahFew": "andininy",
+   "ayahMany": "andininy",
+   "pluralRule": "none",
+   "contactDev": "Mifandraisa amin'ny mpamorona",
+   "emailCopied": "Voadika ny adiresy mailaka",
+   "downloadSize": "Haben'ny fakana",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Lameka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Naoty",
+   "copy": "Adikao",
+   "audio": "Feo",
+   "noteAdded": "Nampiana naoty",
+   "noteRemoved": "Nesorina ny naoty",
+   "copied": "Voadika ny andininy",
+   "audioSoon": "Mandeha ny feo",
+   "notReady": "Eo am-panomanana ity sora ity",
+   "savedWords": "Teny voatahiry",
+   "ayahBg": "Lafika ambadiky ny andininy",
+   "bg_white": "Fotsy",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Volondavenona",
+   "bg_night": "Alina",
+   "bg_black": "Mainty",
+   "allSurahs": "Ny sora rehetra",
+   "bookmarks": "Mariboky",
+   "wordSaved": "Voatahiry ny teny",
+   "saveWord": "Tehirizo ny teny",
+   "empty": "Mbola tsy misy na inona na inona eto",
+   "theme": "Lohahevitra",
+   "light": "Mazava",
+   "darkMode": "Maizina",
+   "auto": "Mandeha ho azy",
+   "close": "Hidio",
+   "bookmarkAdd": "Tehirizo",
+   "unsaveWord": "Averina",
+   "wordRemoved": "Nesorina tamin'ny voatahiry ny teny",
+   "readMode": "Fomba famakiana",
+   "whole": "Mitohy",
+   "byPages": "Isaky ny pejy",
+   "quranFull": "Kor'any manontolo",
+   "translationMode": "Dikanteny",
+   "mode": "Fomba",
+   "pages": "Pejy",
+   "font": "Endri-tsoratra",
+   "reciter": "Mpamaky",
+   "bismillahTr": "Amin'ny anaran'i Allah, ilay Be indrafo, ilay Be famindram-po",
+   "all": "Rehetra",
+   "ready": "Vonona",
+   "withNotes": "Misy naoty",
+   "juz": "Juz",
+   "continue": "Tohizo ny famakiana",
+   "startReading": "Atombohy ny famakiana",
+   "bookmarksLow": "Mariboky",
+   "wordsInList": "Teny",
+   "readOf": "Voavaky",
+   "preparing": "Eo am-panomanana",
+   "home": "Fandraisana",
+   "words": "Teny",
+   "subtitle": "Dikan'ny teny ao amin'ny Kor'any Masina",
+   "audioError": "Tsy tafiditra ny feo",
+   "aaDownloadQ": "Alaina ve ny feon'ny andininy rehetra an'ity mpamaky ity? Mila toerana be izany.",
+   "aaDeleteQ": "Fafana ve ny feon'ny andininy voaray an'ity mpamaky ity?",
+   "aaError": "Tsy azo ny feo. Hamarino ny fifandraisanao.",
+   "aaOffline": "tsy misy internet",
+   "copyWord": "Adikao",
+   "copiedShort": "Voadika",
+   "showArExplain": "Fanazavana amin'ny teny arabo",
+   "hintWord": "Tsindrio ny teny iray",
+   "hintWordSub": "Dikanteny sy fanazavana",
+   "hintAyah": "Tsindrio ny laharan'ny andininy",
+   "hintAyahSub": "Mariboky, dika, feo"
+  },
+  "ai_chat": {
+   "left": "Fanontaniana {n} sisa anio",
+   "hint": "Manontania",
+   "choose": "Inona no hazavaiko amin'ity andininy ity?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Fakafakao araka ny fitsipiky ny tajwid ity andininy ity: inona avy ny fitsipika ao, amin'ny teny inona, ary ahoana no famaky azy tsara.",
+   "q_explain": "Hazavao ny dikan'ity andininy ity miorina amin'ny tafsir azo itokisana, ary lazao ny loharano iorenanao.",
+   "c_explain": "Hazavao ny andininy",
+   "c_words": "Teny isaky ny teny",
+   "c_context": "Toe-javatra manodidina",
+   "c_surah": "Momba ity sora ity",
+   "c_themes": "Lohahevitra fototra",
+   "needPremium": "Anisan'ny Premium ny mpanampy AI",
+   "subscribe": "Misorata anarana",
+   "copy": "Adikao",
+   "copied": "Voadika",
+   "error": "Tsy nahazo valiny. Andramo indray azafady.",
+   "leftShort": "Sisa: {n}",
+   "history": "Tantara",
+   "backToChat": "Resaka",
+   "newChat": "Resaka vaovao",
+   "noChats": "Mbola tsy misy resaka voatahiry",
+   "expand": "Efijery feno",
+   "collapse": "Aforeto",
+   "ayahWord": "andininy"
+  },
+  "ai_history": {
+   "history": "Tantara",
+   "bills": "Rosia",
+   "deleteAll": "Fafao daholo",
+   "deleteAllText": "Fafana ve ny tantaran'ny fangatahana rehetra? Tsy azo averina izany.",
+   "emptyHistory": "Mbola tsy misy fangatahana AI",
+   "emptyBills": "Mbola tsy misy fandoavam-bola",
+   "paid": "Voaloa",
+   "managePlay": "Tantano ao amin'ny Google Play"
+  },
+  "mp3": {
+   "reciters": "Mpamaky",
+   "all": "Rehetra",
+   "listen": "Mihainoa sora",
+   "nowPlaying": "Mandeha izao",
+   "tapToListen": "MP3-n'ny sora",
+   "pickSurah": "Mifidiana sora eo ambany",
+   "notAvailable": "Tsy ananan'ity mpamaky ity",
+   "loading": "Eo am-pampidirana ny mpamaky…",
+   "loadError": "Tsy tafiditra ny mpamaky. Hamarino ny fifandraisanao.",
+   "playError": "Tsy nandeha ny feo",
+   "retry": "Andramo indray",
+   "searchReciter": "Hitady mpamaky",
+   "variants": "famakiana",
+   "shuffle": "Afangaro",
+   "repeat": "Avereno ny sora",
+   "download": "Alaina",
+   "downloadError": "Tsy azo ny sora",
+   "deleteDownload": "Esorina amin'ity finday ity ve ny sora voaray?",
+   "delete": "Esory",
+   "cancel": "Aoka ihany",
+   "surahsShort": "sora",
+   "reciter": "Mpamaky",
+   "surahs": "Sora",
+   "downloadAllQ": "Alaina ve ny sora rehetra an'ity mpamaky ity? Mila toerana be izany.",
+   "deleteAllQ": "Fafana ve ny sora voaray an'ity mpamaky ity?",
+   "size": "Habe",
+   "allSurahsN": "Ny sora rehetra",
+   "left": "Sisa halaina",
+   "sizeUnknown": "Tsy fantatra ny habe",
+   "noNet": "Tsy misy fifandraisana internet",
+   "noNetHint": "Raha tsy misy internet dia ny sora voaray ihany no azo",
+   "more": "Hafa koa"
+  },
+  "premium": {
+   "title": "Premium miaraka amin'ny mpanampy AI",
+   "perDay": "Fanontaniana isan'andro",
+   "period": "FE-POTOANA",
+   "p_day": "Andro",
+   "p_week": "Herinandro",
+   "p_2weeks": "Herinandro 2",
+   "p_month": "Volana",
+   "p_6months": "Volana 6",
+   "p_year": "Taona",
+   "per_week": "isan-kerinandro",
+   "per_month": "isam-bolana",
+   "per_6months": "isaky ny 6 volana",
+   "per_year": "isan-taona",
+   "total": "Fanontaniana {n} amin'ny fitambarany · {p} isaky ny fanontaniana 100",
+   "buy": "Raiso amin'ny {p}",
+   "renew": "Mihavao ho azy. Azo foanana amin'ny fotoana rehetra ao amin'ny Google Play.",
+   "pending": "Eo am-pikarakarana ny fandoavam-bola. Hirehitra ho azy ny Premium.",
+   "notDone": "Tsy vita ny fividianana",
+   "forAccount": "Hampifandraisina amin'ity kaonty ity ny Premium:",
+   "transferTitle": "Ao amin'ny kaonty hafa ny famandrihana",
+   "transferText": "Efa voaloa ity famandrihana ity saingy mifandray amin'ny kaonty hafa ao amin'ny fampiharana. Hafindra amin'ny kaonty ankehitriny ve ny Premium? Hovonoina ao amin'ny kaonty hafa ny mpanampy AI.",
+   "transferYes": "Afindrao",
+   "transferNo": "Aoka ihany",
+   "linkHere": "Ampifandraiso amin'ity kaonty ity",
+   "subscribed": "Efa misoratra anarana",
+   "alreadyOwned": "Efa anananao ity drafitra ity"
+  },
+  "profile": {
+   "signIn": "Midira",
+   "profile": "Mombamomba",
+   "guestTitle": "Tsy tafiditra ianao",
+   "guestText": "Midira mba hitahirizana ny mariboky sy ny teny ao amin'ny rahona ary hanokafana ny Premium misy AI",
+   "localOnly": "Amin'izao fotoana izao dia amin'ity finday ity ihany no itehirizana ny zava-drehetra",
+   "linked": "Mifandray ny kaonty Google",
+   "ofAyahs": "amin'ny andininy {n} ao amin'ny Kor'any",
+   "surahsDone": "Sora feno: {n}",
+   "ayahsRead": "andininy voavaky",
+   "premText": "Ho avy tsy ho ela",
+   "aiTitle": "Mpanampy AI",
+   "aiSub": "Fanazavana sy valiny momba ny andininy sy ny teny",
+   "aiSoon": "Ho azo tsy ho ela",
+   "cancelSub": "Foano ny famandrihana",
+   "deleteProfile": "Fafao ny mombamomba",
+   "deleteQ": "Fafana ve ny mombamomba?",
+   "deleteText": "Ny kaontinao sy ny angon-drakitra rehetra ao aminy (mariboky, teny voatahiry, fandrosoan'ny famakiana ary tantaran'ny AI) dia hofafana ao amin'ny mpizara sy amin'ity finday ity. Tsy azo averina izany.\n\nTsy foanan'izany ny famandrihanao ao amin'ny Google Play.",
+   "cancelSubQ": "Foanana ve ny famandrihana?",
+   "cancelSubText": "Hisokatra ny Google Play, ary azonao foanana ao ny famandrihana. Mbola handeha ny Premium sy ny mpanampy AI mandra-pahatapitry ny fe-potoana voaloa.",
+   "keepSub": "Tazony",
+   "toCancel": "Eny, foano",
+   "cancel": "Miverina",
+   "delete": "Fafao",
+   "signOut": "Mivoaka",
+   "subBlockTitle": "Foano aloha ny famandrihanao",
+   "subBlockText": "Manana famandrihana Premium mihavao ho azy ianao. Tsy manafoana azy ny famafana ny kaontinao: mbola hanohy haka vola aminao ny Google Play. Foano ao amin'ny Google Play ny famandrihana, avy eo azonao fafana ny kaontinao.",
+   "delWillTitle": "Hofafana mandrakizay:",
+   "delBookmarks": "Mariboky",
+   "delWords": "Teny voatahiry",
+   "delProgress": "Fandrosoan'ny famakiana",
+   "delAiHistory": "Tantaran'ny AI",
+   "delSubNote": "Tsy foanan'izany ny famandrihanao ao amin'ny Google Play.",
+   "subNextTitle": "Izao no hitranga manaraka:",
+   "subOpensPlay": "Hisokatra ny Google Play",
+   "subWorksUntil": "Mandeha ny Premium mandra-pahatapitry ny fe-potoana",
+   "subNoCharges": "Tsy misy fandoavana vaovao"
+  },
+  "onboarding": {
+   "lang": "FITENY",
+   "syncTitle": "Midira ary tazony ny zava-drehetra",
+   "syncText": "Mariboky sy teny ao amin'ny rahona, toeram-pamakiana amin'ny fitaovana rehetra",
+   "premTitle": "Premium misy AI",
+   "premText": "Azo aorian'ny fidirana",
+   "google": "Midira amin'ny Google",
+   "skip": "Dingano",
+   "terms": "Raha manohy ianao dia manaiky ny Fepetra sy ny Politikan'ny Tsiambaratelo",
+   "soon": "Ho avy tsy ho ela ny fidirana amin'ny Google",
+   "netError": "Tsy misy internet. Tsy voaray ny fiteny. Mifandraisa dia andramo indray",
+   "retry": "Andramo indray",
+   "loading": "Eo am-pampidirana ny fiteny…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Tsy hita ao amin'ny GitHub ny rakitry ny fiteny (404). Hamarino ny anaran'ny kaonty, fa ho an'ny besinimaro ny tahiry ary ao amin'ny fakany ny rakitra",
+   "failed": "Tsy nahomby ny fidirana. Andramo indray azafady"
+  },
+  "legal": {
+   "terms": "Fepetra",
+   "privacy": "Tsiambaratelo",
+   "offline": "Tsy tafiditra. Hamarino ny fifandraisanao amin'ny internet dia andramo indray."
+  },
+  "recite": {
+   "mode_voice": "Tsianjery",
+   "voiceTap": "Tsindrio dia tanisao",
+   "voiceListening": "Mihaino",
+   "voiceLoading": "Eo am-pampidirana ny modely…",
+   "voiceNoStt": "Tsy misy ny famantarana ny teny. Alaivo eo ambany ny modely.",
+   "voiceNoArabic": "Tsy voapetraka ny fampidirana feo amin'ny teny arabo. Alaivo eo ambany ny modely.",
+   "voiceMic": "Tsy misy alalana amin'ny mikrô. Omeo alalana ao amin'ny fikiran'ny finday.",
+   "voiceLoad": "Tsy afaka nanomboka ny famantarana. Andramo indray azafady.",
+   "voiceUseSystem": "Ampiasao ny famantaran'ny rafitra",
+   "voiceErr": "Diso",
+   "voiceDone": "Vita",
+   "tileErr": "diso",
+   "tileTime": "fotoana",
+   "tileHints": "fanoroana",
+   "repeat": "Famerenana",
+   "asrLog": "Rakitsoratry ny famantarana",
+   "asrCopy": "Adikao",
+   "modelTitle": "Famantarana marina ny fitanisana",
+   "modelSub": "Modelin'ny Kor'any, 60 MB. Mandeha tsy misy internet",
+   "modelDownload": "Alaina",
+   "modelCancel": "Aoka ihany",
+   "modelDelete": "Fafao",
+   "modelReady": "Voapetraka ny modely",
+   "modelError": "Tsy nahomby ny fakana. Hamarino ny fifandraisanao",
+   "surahOf": "Sora {n} amin'ny {t}",
+   "pageOf": "Pejy {p} amin'ny {n}",
+   "voiceNoNet": "Tsy misy internet. Alaivo ao amin'ny Fikirana ny modelin'ny Kor'any: mandeha tsy misy internet izy.",
+   "reciteClose": "Hidio",
+   "hint_read": "Tanisao mafy",
+   "hint_readSub": "Miafina ny lahatsoratra. Miseho ny teny rehefa tanisainao.",
+   "hint_hint": "Tsindrio ny laharan'ny andininy iray",
+   "hint_hintSub": "Fanoroana: miseho vetivety ny teny manaraka.",
+   "hint_err": "Diso: avereno ny andininy",
+   "hint_errSub": "Miafina indray ny andininy. Tanisao hatrany am-piandohana.",
+   "hint_start": "Atombohy"
+  },
+  "rate": {
+   "title": "Omeo naoty ny fampiharana 114",
+   "cancel": "Aoka ihany"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

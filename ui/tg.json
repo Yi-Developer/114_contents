@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "tg",
+ "groups": {
+  "app": {
+   "subtitle": "114 · КАЛИМА БА КАЛИМА",
+   "search": "Ҷустуҷӯи сура…",
+   "prev": "‹  Қаблӣ",
+   "next": "Баъдӣ  ›",
+   "surah": "СУРА",
+   "meaning": "Маъно",
+   "ayahs": "Оятҳо",
+   "ayah": "Оят",
+   "settings": "Танзимот",
+   "display": "Намоиш",
+   "showTranslation": "Нишон додани тарҷума",
+   "showTranslit": "Нишон додани транскрипсия",
+   "arFontSize": "Андозаи ҳуруфи арабӣ",
+   "trFontSize": "Андозаи ҳуруфи тарҷума",
+   "translitSize": "Андозаи транскрипсия",
+   "sidebarColor": "Ранги саҳифаи сура",
+   "parchment": "Пергамент",
+   "white": "Сафед",
+   "dark": "Торик",
+   "wordAlign": "Ҳамворкунии калимаҳо",
+   "center": "Марказ",
+   "rtlAlign": "Аз рост ба чап",
+   "appLang": "Забони барнома",
+   "langSoon": "Ба қарибӣ",
+   "arFont": "Ҳуруфи сура",
+   "trFont": "Ҳуруфи тарҷума",
+   "both": "Ҳарду",
+   "fullMeaning": "МАЪНОИ ПУРРА",
+   "noTranslation": "Тарҷума барои ин забон баъдтар илова мешавад.",
+   "done": "Тайёр",
+   "notes": "Қайдҳо",
+   "noNotes": "Ҳоло қайд нест",
+   "offlineTitle": "Тарҷумаҳои офлайн",
+   "offlineHint": "Тарҷумаи калимаҳо аз интернет бор мешавад. Барои хондан бе интернет онҳоро боргирӣ кунед.",
+   "offlineDownload": "Боргирӣ",
+   "offlineReady": "Боргирӣ шуд · бе интернет дастрас аст",
+   "offlineDelete": "Нест кардан",
+   "offlineUpdate": "Навсозӣ",
+   "offlineError": "Боргирӣ нашуд. Пайвасти интернетро санҷед.",
+   "langLoading": "Забон бор мешавад…",
+   "wordsLoading": "Тарҷума бор мешавад…",
+   "wordsOffline": "Интернет нест: тарҷумаи калимаҳо дастрас нест. Онҳоро дар Танзимот боргирӣ кунед.",
+   "ayahOne": "оят",
+   "ayahFew": "оят",
+   "ayahMany": "оят",
+   "pluralRule": "none",
+   "contactDev": "Тамос бо таҳиягар",
+   "emailCopied": "Суроғаи почта нусхабардорӣ шуд",
+   "downloadSize": "Андозаи боргирӣ",
+   "unitMB": "МБ",
+   "unitGB": "ГБ"
+  },
+  "place": {
+   "Мекканская": "Макка",
+   "Мединская": "Мадина"
+  },
+  "reader": {
+   "note": "Қайд",
+   "copy": "Нусхабардорӣ",
+   "audio": "Аудио",
+   "noteAdded": "Қайд илова шуд",
+   "noteRemoved": "Қайд нест карда шуд",
+   "copied": "Оят нусхабардорӣ шуд",
+   "audioSoon": "Аудио пахш мешавад",
+   "notReady": "Ин сура омода мешавад",
+   "savedWords": "Калимаҳои нигоҳдошта",
+   "ayahBg": "Заминаи оят",
+   "bg_white": "Сафед",
+   "bg_sepia": "Сепия",
+   "bg_grey": "Хокистарӣ",
+   "bg_night": "Шабона",
+   "bg_black": "Сиёҳ",
+   "allSurahs": "Ҳамаи сураҳо",
+   "bookmarks": "Хатчӯбҳо",
+   "wordSaved": "Калима нигоҳ дошта шуд",
+   "saveWord": "Нигоҳ доштани калима",
+   "empty": "Ҳоло ин ҷо чизе нест",
+   "theme": "Мавзӯъ",
+   "light": "Равшан",
+   "darkMode": "Торик",
+   "auto": "Худкор",
+   "close": "Пӯшидан",
+   "bookmarkAdd": "Нигоҳ доштан",
+   "unsaveWord": "Бекор кардан",
+   "wordRemoved": "Калима аз нигоҳдоштаҳо нест карда шуд",
+   "readMode": "Ҳолати хониш",
+   "whole": "Пайваста",
+   "byPages": "Саҳифа ба саҳифа",
+   "quranFull": "Қуръон пурра",
+   "translationMode": "Тарҷума",
+   "mode": "Ҳолат",
+   "pages": "Саҳифаҳо",
+   "font": "Ҳуруф",
+   "reciter": "Қорӣ",
+   "bismillahTr": "Ба номи Аллоҳи Бахшандаи Меҳрубон",
+   "all": "Ҳама",
+   "ready": "Тайёр",
+   "withNotes": "Бо қайдҳо",
+   "juz": "Ҷузъ",
+   "continue": "Идомаи хониш",
+   "startReading": "Оғози хониш",
+   "bookmarksLow": "Хатчӯбҳо",
+   "wordsInList": "Калимаҳо",
+   "readOf": "Хонда шуд",
+   "preparing": "Омода мешавад",
+   "home": "Асосӣ",
+   "words": "Калимаҳо",
+   "subtitle": "Маънои калимаҳои Қуръони Карим",
+   "audioError": "Аудио бор нашуд",
+   "aaDownloadQ": "Аудиои ҳамаи оятҳои ин қорӣ боргирӣ шавад? Ин ҷойи зиёдро мегирад.",
+   "aaDeleteQ": "Аудиои боргиришудаи оятҳои ин қорӣ нест карда шавад?",
+   "aaError": "Аудио боргирӣ нашуд. Пайвастро санҷед.",
+   "aaOffline": "офлайн",
+   "copyWord": "Нусхабардорӣ",
+   "copiedShort": "Нусхабардорӣ шуд",
+   "showArExplain": "Шарҳи арабӣ",
+   "hintWord": "Калимаро пахш кунед",
+   "hintWordSub": "Тарҷума ва шарҳ",
+   "hintAyah": "Рақами оятро пахш кунед",
+   "hintAyahSub": "Хатчӯб, нусхабардорӣ, аудио"
+  },
+  "ai_chat": {
+   "left": "Имрӯз {n} савол мондааст",
+   "hint": "Пурсидан",
+   "choose": "Дар ин оят чиро шарҳ диҳам?",
+   "c_tafsir": "Тафсир",
+   "c_tajwid": "Таҷвид",
+   "q_tajwid": "Ин оятро аз рӯи қоидаҳои таҷвид таҳлил кун: кадом қоидаҳо вомехӯранд, дар кадом калимаҳо ва онҳоро чӣ гуна дуруст бояд хонд.",
+   "q_explain": "Маънои ин оятро дар асоси тафсирҳои боэътимод шарҳ деҳ ва манбаъҳоеро, ки ба онҳо такя мекунӣ, ном бар.",
+   "c_explain": "Шарҳи оят",
+   "c_words": "Калима ба калима",
+   "c_context": "Матн",
+   "c_surah": "Дар бораи ин сура",
+   "c_themes": "Мавзӯъҳои асосӣ",
+   "needPremium": "Ёрдамчии ҲМ ба Премиум дохил мешавад",
+   "subscribe": "Обуна шудан",
+   "copy": "Нусхабардорӣ",
+   "copied": "Нусхабардорӣ шуд",
+   "error": "Ҷавоб гирифта нашуд. Бори дигар кӯшиш кунед.",
+   "leftShort": "Мондааст: {n}",
+   "history": "Таърих",
+   "backToChat": "Чат",
+   "newChat": "Чати нав",
+   "noChats": "Ҳоло чати нигоҳдошта нест",
+   "expand": "Экрани пурра",
+   "collapse": "Ҷамъ кардан",
+   "ayahWord": "оят"
+  },
+  "ai_history": {
+   "history": "Таърих",
+   "bills": "Чекҳо",
+   "deleteAll": "Ҳамаро нест кардан",
+   "deleteAllText": "Тамоми таърихи дархостҳо нест карда шавад? Инро баргардонидан мумкин нест.",
+   "emptyHistory": "Ҳоло дархост ба ҲМ нест",
+   "emptyBills": "Ҳоло пардохт нест",
+   "paid": "Пардохт шуд",
+   "managePlay": "Идора дар Google Play"
+  },
+  "mp3": {
+   "reciters": "Қориён",
+   "all": "Ҳама",
+   "listen": "Гӯш кардани сураҳо",
+   "nowPlaying": "Ҳоло пахш мешавад",
+   "tapToListen": "MP3-и сура",
+   "pickSurah": "Аз поён сураро интихоб кунед",
+   "notAvailable": "Дар ин қорӣ нест",
+   "loading": "Қориён бор мешаванд…",
+   "loadError": "Қориён бор нашуданд. Пайвастро санҷед.",
+   "playError": "Аудио пахш нашуд",
+   "retry": "Такрор",
+   "searchReciter": "Ҷустуҷӯи қорӣ",
+   "variants": "қироат",
+   "shuffle": "Омехта",
+   "repeat": "Такрори сура",
+   "download": "Боргирӣ",
+   "downloadError": "Сура боргирӣ нашуд",
+   "deleteDownload": "Сураи боргиришуда аз ин телефон нест карда шавад?",
+   "delete": "Нест кардан",
+   "cancel": "Бекор кардан",
+   "surahsShort": "сура",
+   "reciter": "Қорӣ",
+   "surahs": "Сураҳо",
+   "downloadAllQ": "Ҳамаи сураҳои ин қорӣ боргирӣ шаванд? Ин ҷойи зиёдро мегирад.",
+   "deleteAllQ": "Сураҳои боргиришудаи ин қорӣ нест карда шаванд?",
+   "size": "Андоза",
+   "allSurahsN": "Ҳамаи сураҳо",
+   "left": "Барои боргирӣ мондааст",
+   "sizeUnknown": "Андоза муайян нашуд",
+   "noNet": "Пайвасти интернет нест",
+   "noNetHint": "Бе интернет танҳо сураҳои боргиришуда дастрасанд",
+   "more": "Бештар"
+  },
+  "premium": {
+   "title": "Премиум бо ёрдамчии ҲМ",
+   "perDay": "Савол дар як рӯз",
+   "period": "ДАВРА",
+   "p_day": "Рӯз",
+   "p_week": "Ҳафта",
+   "p_2weeks": "2 ҳафта",
+   "p_month": "Моҳ",
+   "p_6months": "6 моҳ",
+   "p_year": "Сол",
+   "per_week": "дар як ҳафта",
+   "per_month": "дар як моҳ",
+   "per_6months": "барои 6 моҳ",
+   "per_year": "дар як сол",
+   "total": "Ҳамагӣ {n} савол · {p} барои 100 савол",
+   "buy": "Гирифтан бо {p}",
+   "renew": "Худкор тамдид мешавад. Ҳар вақт дар Google Play бекор карда метавонед.",
+   "pending": "Пардохт коркард мешавад. Премиум худкор фаъол мешавад.",
+   "notDone": "Харид анҷом наёфт",
+   "forAccount": "Премиум ба ин ҳисоб пайваст мешавад:",
+   "transferTitle": "Обуна дар ҳисоби дигар аст",
+   "transferText": "Ин обуна пардохт шудааст, вале ба ҳисоби дигари барнома пайваст аст. Премиум ба ҳисоби ҷорӣ гузаронида шавад? Дар ҳисоби дигар ёрдамчии ҲМ хомӯш мешавад.",
+   "transferYes": "Гузаронидан",
+   "transferNo": "Бекор кардан",
+   "linkHere": "Пайваст ба ин ҳисоб",
+   "subscribed": "Обуна шудед",
+   "alreadyOwned": "Шумо аллакай ин тарифро доред"
+  },
+  "profile": {
+   "signIn": "Даромадан",
+   "profile": "Профил",
+   "guestTitle": "Шумо ворид нашудаед",
+   "guestText": "Ворид шавед, то хатчӯбҳо ва калимаҳоро дар абр нигоҳ доред ва Премиум бо ҲМ-ро кушоед",
+   "localOnly": "Ҳоло ҳама чиз танҳо дар ҳамин телефон нигоҳ дошта мешавад",
+   "linked": "Ҳисоби Google пайваст шуд",
+   "ofAyahs": "аз {n} ояти Қуръон",
+   "surahsDone": "Сураҳои пурра: {n}",
+   "ayahsRead": "оят хонда шуд",
+   "premText": "Ба қарибӣ",
+   "aiTitle": "Ёрдамчии ҲМ",
+   "aiSub": "Шарҳҳо ва ҷавобҳо дар бораи оятҳо ва калимаҳо",
+   "aiSoon": "Ба қарибӣ дастрас мешавад",
+   "cancelSub": "Бекор кардани обуна",
+   "deleteProfile": "Нест кардани профил",
+   "deleteQ": "Профил нест карда шавад?",
+   "deleteText": "Ҳисоби шумо ва ҳамаи маълумоти он (хатчӯбҳо, калимаҳои нигоҳдошта, пешрафти хониш ва таърихи ҲМ) аз сервер ва аз ин телефон нест карда мешаванд. Инро баргардонидан мумкин нест.\n\nОбунаи шумо дар Google Play бо ин бекор намешавад.",
+   "cancelSubQ": "Обуна бекор карда шавад?",
+   "cancelSubText": "Google Play кушода мешавад, дар он ҷо обунаро бекор карда метавонед. Премиум ва ёрдамчии ҲМ то охири давраи пардохтшуда кор мекунанд.",
+   "keepSub": "Монондан",
+   "toCancel": "Ҳа, бекор кардан",
+   "cancel": "Рад кардан",
+   "delete": "Нест кардан",
+   "signOut": "Баромадан",
+   "subBlockTitle": "Аввал обунаро бекор кунед",
+   "subBlockText": "Шумо обунаи Премиум доред, ки худкор тамдид мешавад. Нест кардани ҳисоб онро бекор намекунад: Google Play гирифтани маблағро идома медиҳад. Обунаро дар Google Play бекор кунед, баъд ҳисобро нест карда метавонед.",
+   "delWillTitle": "Барои ҳамеша нест мешавад:",
+   "delBookmarks": "Хатчӯбҳо",
+   "delWords": "Калимаҳои нигоҳдошта",
+   "delProgress": "Пешрафти хониш",
+   "delAiHistory": "Таърихи ҲМ",
+   "delSubNote": "Обунаи шумо дар Google Play бо ин бекор намешавад.",
+   "subNextTitle": "Баъд чӣ мешавад:",
+   "subOpensPlay": "Google Play кушода мешавад",
+   "subWorksUntil": "Премиум то охири давра кор мекунад",
+   "subNoCharges": "Маблағи нав гирифта намешавад"
+  },
+  "onboarding": {
+   "lang": "ЗАБОН",
+   "syncTitle": "Ворид шавед, ва ҳеҷ чиз гум намешавад",
+   "syncText": "Хатчӯбҳо ва калимаҳо дар абр, ҷойи хониш дар ҳамаи дастгоҳҳо",
+   "premTitle": "Премиум бо ҲМ",
+   "premText": "Баъд аз воридшавӣ дастрас аст",
+   "google": "Даромадан бо Google",
+   "skip": "Гузаштан",
+   "terms": "Бо идома додан шумо Шартҳо ва Сиёсати махфиятро қабул мекунед",
+   "soon": "Воридшавӣ бо Google ба қарибӣ дастрас мешавад",
+   "netError": "Интернет нест. Забон бор нашуд. Пайваст шавед ва бори дигар кӯшиш кунед",
+   "retry": "Такрор",
+   "loading": "Забон бор мешавад…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Файли забон дар GitHub ёфт нашуд (404). Номи ҳисоб, оммавӣ будани репозиторий ва дар решаи он будани файлҳоро санҷед",
+   "failed": "Ворид шудан нашуд. Бори дигар кӯшиш кунед"
+  },
+  "legal": {
+   "terms": "Шартҳо",
+   "privacy": "Махфият",
+   "offline": "Бор нашуд. Пайвасти интернетро санҷед ва бори дигар кӯшиш кунед."
+  },
+  "recite": {
+   "mode_voice": "Аз ёд",
+   "voiceTap": "Пахш кунед ва хонед",
+   "voiceListening": "Гӯш мекунам",
+   "voiceLoading": "Модел бор мешавад…",
+   "voiceNoStt": "Шинохти нутқ дастрас нест. Моделро аз поён боргирӣ кунед.",
+   "voiceNoArabic": "Вуруди овозии арабӣ насб нашудааст. Моделро аз поён боргирӣ кунед.",
+   "voiceMic": "Иҷозат ба микрофон нест. Дар танзимоти телефон иҷозат диҳед.",
+   "voiceLoad": "Шинохт оғоз нашуд. Бори дигар кӯшиш кунед.",
+   "voiceUseSystem": "Истифодаи шинохти система",
+   "voiceErr": "Хато",
+   "voiceDone": "Хонда шуд",
+   "tileErr": "хато",
+   "tileTime": "вақт",
+   "tileHints": "ишора",
+   "repeat": "Такрор",
+   "asrLog": "Журнали шинохт",
+   "asrCopy": "Нусхабардорӣ",
+   "modelTitle": "Шинохти дақиқи қироат",
+   "modelSub": "Модел барои Қуръон, 60 МБ. Бе интернет кор мекунад",
+   "modelDownload": "Боргирӣ",
+   "modelCancel": "Бекор кардан",
+   "modelDelete": "Нест кардан",
+   "modelReady": "Модел насб шуд",
+   "modelError": "Боргирӣ нашуд. Пайвастро санҷед",
+   "surahOf": "Сураи {n} аз {t}",
+   "pageOf": "Саҳифаи {p} аз {n}",
+   "voiceNoNet": "Интернет нест. Модели Қуръонро дар Танзимот боргирӣ кунед: он бе интернет кор мекунад.",
+   "reciteClose": "Пӯшидан",
+   "hint_read": "Бо овози баланд хонед",
+   "hint_readSub": "Матн пинҳон аст. Калимаҳо ҳангоми хондани шумо пайдо мешаванд.",
+   "hint_hint": "Рақами оятро пахш кунед",
+   "hint_hintSub": "Ишора: калимаи навбатӣ як лаҳза нишон дода мешавад.",
+   "hint_err": "Хато: оят аз аввал",
+   "hint_errSub": "Оят боз пинҳон мешавад. Онро аз аввал хонед.",
+   "hint_start": "Оғоз"
+  },
+  "rate": {
+   "title": "Барномаи 114-ро баҳо диҳед",
+   "cancel": "Бекор кардан"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

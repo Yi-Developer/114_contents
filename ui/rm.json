@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "rm",
+ "groups": {
+  "app": {
+   "subtitle": "114 · PLED PER PLED",
+   "search": "Tschertgar ina sura…",
+   "prev": "‹  Precedenta",
+   "next": "Proxima  ›",
+   "surah": "SURA",
+   "meaning": "Significaziun",
+   "ayahs": "Vers",
+   "ayah": "Vers",
+   "settings": "Parameters",
+   "display": "Visualisaziun",
+   "showTranslation": "Mussar la translaziun",
+   "showTranslit": "Mussar la transcripziun",
+   "arFontSize": "Grondezza da la scrittira araba",
+   "trFontSize": "Grondezza da la scrittira da la translaziun",
+   "translitSize": "Grondezza da la transcripziun",
+   "sidebarColor": "Colur da la pagina da la sura",
+   "parchment": "Pergiamina",
+   "white": "Alv",
+   "dark": "Stgir",
+   "wordAlign": "Alineaziun dals pleds",
+   "center": "Entamez",
+   "rtlAlign": "Da dretga a sanestra",
+   "appLang": "Lingua da l'applicaziun",
+   "langSoon": "Prest",
+   "arFont": "Scrittira da la sura",
+   "trFont": "Scrittira da la translaziun",
+   "both": "Tuttas duas",
+   "fullMeaning": "SIGNIFICAZIUN CUMPLETTA",
+   "noTranslation": "La translaziun per questa lingua vegn agiuntada pli tard.",
+   "done": "Fatg",
+   "notes": "Notizias",
+   "noNotes": "Anc naginas notizias",
+   "offlineTitle": "Translaziuns offline",
+   "offlineHint": "Las translaziuns dals pleds vegnan chargiadas da l'internet. Telechargia ellas per leger offline.",
+   "offlineDownload": "Telechargiar",
+   "offlineReady": "Telechargià · disponibel offline",
+   "offlineDelete": "Stizzar",
+   "offlineUpdate": "Actualisar",
+   "offlineError": "Il telechargiar n'è betg reussì. Controllescha tia colliaziun cun l'internet.",
+   "langLoading": "Chargiar la lingua…",
+   "wordsLoading": "Chargiar la translaziun…",
+   "wordsOffline": "Nagin internet: las translaziuns dals pleds n'èn betg disponiblas. Telechargia ellas en ils parameters.",
+   "ayahOne": "vers",
+   "ayahFew": "vers",
+   "ayahMany": "vers",
+   "pluralRule": "none",
+   "contactDev": "Contactar il sviluppader",
+   "emailCopied": "Copià l'adressa dad e-mail",
+   "downloadSize": "Grondezza dal telechargiament",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mecca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Notizia",
+   "copy": "Copiar",
+   "audio": "Audio",
+   "noteAdded": "Agiuntà la notizia",
+   "noteRemoved": "Allontanà la notizia",
+   "copied": "Copià il vers",
+   "audioSoon": "L'audio vegn sunà",
+   "notReady": "Questa sura vegn preparada",
+   "savedWords": "Pleds memorisads",
+   "ayahBg": "Fund dal vers",
+   "bg_white": "Alv",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Grisch",
+   "bg_night": "Notg",
+   "bg_black": "Nair",
+   "allSurahs": "Tut las suras",
+   "bookmarks": "Segnapaginas",
+   "wordSaved": "Memorisà il pled",
+   "saveWord": "Memorisar il pled",
+   "empty": "Qua n'hai anc nagut",
+   "theme": "Tema",
+   "light": "Cler",
+   "darkMode": "Stgir",
+   "auto": "Automatic",
+   "close": "Serrar",
+   "bookmarkAdd": "Memorisar",
+   "unsaveWord": "Revocar",
+   "wordRemoved": "Allontanà il pled dals memorisads",
+   "readMode": "Modus da leger",
+   "whole": "Cuntinuà",
+   "byPages": "Pagina per pagina",
+   "quranFull": "Coran cumplet",
+   "translationMode": "Translaziun",
+   "mode": "Modus",
+   "pages": "Paginas",
+   "font": "Scrittira",
+   "reciter": "Recitader",
+   "bismillahTr": "En num dad Allah, il Misericordaivel, il Grazius",
+   "all": "Tut",
+   "ready": "Pront",
+   "withNotes": "Cun notizias",
+   "juz": "Juz",
+   "continue": "Cuntinuar a leger",
+   "startReading": "Cumenzar a leger",
+   "bookmarksLow": "Segnapaginas",
+   "wordsInList": "Pleds",
+   "readOf": "Legì",
+   "preparing": "En preparaziun",
+   "home": "Pagina iniziala",
+   "words": "Pleds",
+   "subtitle": "Significaziuns dals pleds dal Sontg Coran",
+   "audioError": "Impussibel da chargiar l'audio",
+   "aaDownloadQ": "Telechargiar l'audio da tut ils vers da quest recitader? Quai dovra bler spazi.",
+   "aaDeleteQ": "Stizzar l'audio telechargià dals vers da quest recitader?",
+   "aaError": "Impussibel da telechargiar l'audio. Controllescha tia colliaziun.",
+   "aaOffline": "offline",
+   "copyWord": "Copiar",
+   "copiedShort": "Copià",
+   "showArExplain": "Explicaziun en arab",
+   "hintWord": "Tutga in pled",
+   "hintWordSub": "Translaziun ed explicaziun",
+   "hintAyah": "Tutga il numer dal vers",
+   "hintAyahSub": "Segnapagina, copiar, audio"
+  },
+  "ai_chat": {
+   "left": "Oz restan anc {n} dumondas",
+   "hint": "Dumandar",
+   "choose": "Tge duai jau explitgar en quest vers?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analisescha quest vers tenor las reglas dal tajwid: tge reglas ch'i dat, en tge pleds, e co ch'ins las legia correctamain.",
+   "q_explain": "Explitgescha la significaziun da quest vers sin basa da tafsirs fidads e numna las funtaunas, sin las qualas ti ta basas.",
+   "c_explain": "Explitgar il vers",
+   "c_words": "Pled per pled",
+   "c_context": "Context",
+   "c_surah": "Davart questa sura",
+   "c_themes": "Temas principals",
+   "needPremium": "L'assistent da IA fa part da Premium",
+   "subscribe": "Abunar",
+   "copy": "Copiar",
+   "copied": "Copià",
+   "error": "Nagina resposta retschavida. Emprova per plaschair anc ina giada.",
+   "leftShort": "Restan: {n}",
+   "history": "Cronologia",
+   "backToChat": "Chat",
+   "newChat": "Nov chat",
+   "noChats": "Anc nagins chats memorisads",
+   "expand": "Visur cumplain",
+   "collapse": "Reducir",
+   "ayahWord": "vers"
+  },
+  "ai_history": {
+   "history": "Cronologia",
+   "bills": "Quittanzas",
+   "deleteAll": "Stizzar tut",
+   "deleteAllText": "Stizzar l'entira cronologia da las dumondas? Quai na po betg vegnir revocà.",
+   "emptyHistory": "Anc naginas dumondas a la IA",
+   "emptyBills": "Anc nagins pajaments",
+   "paid": "Pajà",
+   "managePlay": "Administrar en Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitaders",
+   "all": "Tuts",
+   "listen": "Tadlar suras",
+   "nowPlaying": "Vegn sunà ussa",
+   "tapToListen": "MP3 da la sura",
+   "pickSurah": "Tscherna ina sura sutvart",
+   "notAvailable": "Betg avant maun tar quest recitader",
+   "loading": "Chargiar ils recitaders…",
+   "loadError": "Impussibel da chargiar ils recitaders. Controllescha tia colliaziun.",
+   "playError": "Impussibel da sunar l'audio",
+   "retry": "Empruvar anc ina giada",
+   "searchReciter": "Tschertgar in recitader",
+   "variants": "recitaziuns",
+   "shuffle": "Casual",
+   "repeat": "Repeter la sura",
+   "download": "Telechargiar",
+   "downloadError": "Impussibel da telechargiar la sura",
+   "deleteDownload": "Allontanar la sura telechargiada da quest telefon?",
+   "delete": "Allontanar",
+   "cancel": "Interrumper",
+   "surahsShort": "suras",
+   "reciter": "Recitader",
+   "surahs": "Suras",
+   "downloadAllQ": "Telechargiar tut las suras da quest recitader? Quai dovra bler spazi.",
+   "deleteAllQ": "Stizzar las suras telechargiadas da quest recitader?",
+   "size": "Grondezza",
+   "allSurahsN": "Tut las suras",
+   "left": "Resta da telechargiar",
+   "sizeUnknown": "Impussibel d'eruir la grondezza",
+   "noNet": "Nagina colliaziun cun l'internet",
+   "noNetHint": "Offline èn disponiblas mo las suras telechargiadas",
+   "more": "Dapli"
+  },
+  "premium": {
+   "title": "Premium cun assistent da IA",
+   "perDay": "Dumondas per di",
+   "period": "PERIODA",
+   "p_day": "Di",
+   "p_week": "Emna",
+   "p_2weeks": "2 emnas",
+   "p_month": "Mais",
+   "p_6months": "6 mais",
+   "p_year": "Onn",
+   "per_week": "per emna",
+   "per_month": "per mais",
+   "per_6months": "per 6 mais",
+   "per_year": "per onn",
+   "total": "En tut {n} dumondas · {p} per 100 dumondas",
+   "buy": "Retschaiver per {p}",
+   "renew": "Vegn prolungà automaticamain. Ti pos annullar da tut temp en Google Play.",
+   "pending": "Il pajament vegn elavurà. Premium vegn activà automaticamain.",
+   "notDone": "La cumpra n'è betg vegnida terminada",
+   "forAccount": "Premium vegn collià cun il conto:",
+   "transferTitle": "L'abunament è sin in auter conto",
+   "transferText": "Quest abunament è pajà, ma collià cun in auter conto da l'applicaziun. Transferir Premium sin il conto actual? L'assistent da IA vegn deactivà sin l'auter conto.",
+   "transferYes": "Transferir",
+   "transferNo": "Interrumper",
+   "linkHere": "Colliar cun quest conto",
+   "subscribed": "Abunà",
+   "alreadyOwned": "Ti has gia quest plan"
+  },
+  "profile": {
+   "signIn": "S'annunziar",
+   "profile": "Profil",
+   "guestTitle": "Ti n'es betg annunzià",
+   "guestText": "T'annunzia per tegnair segnapaginas e pleds en la cloud e per activar Premium cun IA",
+   "localOnly": "Per il mument vegn tut memorisà mo sin quest telefon",
+   "linked": "Conto da Google collià",
+   "ofAyahs": "da {n} vers dal Coran",
+   "surahsDone": "Suras cumplettas: {n}",
+   "ayahsRead": "vers legids",
+   "premText": "Vegn prest",
+   "aiTitle": "Assistent da IA",
+   "aiSub": "Explicaziuns e respostas davart vers e pleds",
+   "aiSoon": "Prest disponibel",
+   "cancelSub": "Annullar l'abunament",
+   "deleteProfile": "Stizzar il profil",
+   "deleteQ": "Stizzar il profil?",
+   "deleteText": "Tes conto e tut sias datas (segnapaginas, pleds memorisads, progress da leger e cronologia da la IA) vegnan stizzads dal server e da quest telefon. Quai na po betg vegnir revocà.\n\nTes abunament da Google Play na vegn betg annullà cun quai.",
+   "cancelSubQ": "Annullar l'abunament?",
+   "cancelSubText": "Google Play vegn avert, là pos ti annullar l'abunament. Premium e l'assistent da IA funcziunan fin a la fin da la perioda pajada.",
+   "keepSub": "Mantegnair",
+   "toCancel": "Gea, annullar",
+   "cancel": "Enavos",
+   "delete": "Stizzar",
+   "signOut": "Sortir",
+   "subBlockTitle": "Annullescha l'emprim tes abunament",
+   "subBlockText": "Ti has in abunament da Premium che vegn prolungà automaticamain. Stizzar il conto n'al annullescha betg: Google Play cuntinuass a debitar tai. Annullescha l'abunament en Google Play, alura pos ti stizzar tes conto.",
+   "delWillTitle": "Vegn stizzà per adina:",
+   "delBookmarks": "Segnapaginas",
+   "delWords": "Pleds memorisads",
+   "delProgress": "Progress da leger",
+   "delAiHistory": "Cronologia da la IA",
+   "delSubNote": "Tes abunament da Google Play na vegn betg annullà cun quai.",
+   "subNextTitle": "Tge che capita suenter:",
+   "subOpensPlay": "Google Play vegn avert",
+   "subWorksUntil": "Premium funcziuna fin a la fin da la perioda",
+   "subNoCharges": "Nagins novs debits"
+  },
+  "onboarding": {
+   "lang": "LINGUA",
+   "syncTitle": "T'annunzia e mantegna tut",
+   "syncText": "Segnapaginas e pleds en la cloud, lieu da leger sin mintga apparat",
+   "premTitle": "Premium cun IA",
+   "premText": "Disponibel suenter l'annunzia",
+   "google": "S'annunziar cun Google",
+   "skip": "Sursiglir",
+   "terms": "Cun cuntinuar acceptas ti las Cundiziuns e la Decleraziun da protecziun da datas",
+   "soon": "L'annunzia cun Google vegn prest",
+   "netError": "Nagin internet. La lingua n'è betg vegnida telechargiada. Collia e emprova anc ina giada",
+   "retry": "Empruvar anc ina giada",
+   "loading": "Chargiar la lingua…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Betg chattà la datoteca da lingua sin GitHub (404). Controllescha il num dal conto, ch'il repositori saja public e che las datotecas sajan en sia ragisch",
+   "failed": "L'annunzia n'è betg reussida. Emprova per plaschair anc ina giada"
+  },
+  "legal": {
+   "terms": "Cundiziuns",
+   "privacy": "Protecziun da datas",
+   "offline": "Impussibel da chargiar. Controllescha tia colliaziun cun l'internet ed emprova anc ina giada."
+  },
+  "recite": {
+   "mode_voice": "Recitar ordadora",
+   "voiceTap": "Tutga e recitescha",
+   "voiceListening": "Jau taidl",
+   "voiceLoading": "Chargiar il model…",
+   "voiceNoStt": "La renconuschientscha da la lingua n'è betg disponibla. Telechargia il model sutvart.",
+   "voiceNoArabic": "L'endataziun da vusch araba n'è betg installada. Telechargia il model sutvart.",
+   "voiceMic": "Nagin access al microfon. Permetta el en ils parameters dal telefon.",
+   "voiceLoad": "Impussibel da cumenzar la renconuschientscha. Emprova per plaschair anc ina giada.",
+   "voiceUseSystem": "Duvrar la renconuschientscha dal sistem",
+   "voiceErr": "Sbagl",
+   "voiceDone": "Fatg",
+   "tileErr": "sbagls",
+   "tileTime": "temp",
+   "tileHints": "indizis",
+   "repeat": "Repetiziun",
+   "asrLog": "Protocol da renconuschientscha",
+   "asrCopy": "Copiar",
+   "modelTitle": "Renconuschientscha exacta da la recitaziun",
+   "modelSub": "Model dal Coran, 60 MB. Funcziuna offline",
+   "modelDownload": "Telechargiar",
+   "modelCancel": "Interrumper",
+   "modelDelete": "Stizzar",
+   "modelReady": "Model installà",
+   "modelError": "Il telechargiar n'è betg reussì. Controllescha tia colliaziun",
+   "surahOf": "Sura {n} da {t}",
+   "pageOf": "Pagina {p} da {n}",
+   "voiceNoNet": "Nagin internet. Telechargia il model dal Coran en ils parameters: el funcziuna offline.",
+   "reciteClose": "Serrar",
+   "hint_read": "Recitescha dad aut",
+   "hint_readSub": "Il text è zuppà. Ils pleds cumparan cur che ti als recitas.",
+   "hint_hint": "Tutga il numer d'in vers",
+   "hint_hintSub": "In indizi: il proxim pled vegn mussà in mument.",
+   "hint_err": "Sbagl: il vers anc ina giada",
+   "hint_errSub": "Il vers vegn puspè zuppà. Recitescha el da l'entschatta.",
+   "hint_start": "Cumenzar"
+  },
+  "rate": {
+   "title": "Valitar l'applicaziun 114",
+   "cancel": "Interrumper"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

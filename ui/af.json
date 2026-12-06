@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "af",
+ "groups": {
+  "app": {
+   "subtitle": "114 · WOORD VIR WOORD",
+   "search": "Soek soera…",
+   "prev": "‹  Vorige",
+   "next": "Volgende  ›",
+   "surah": "SOERA",
+   "meaning": "Betekenis",
+   "ayahs": "Verse",
+   "ayah": "Vers",
+   "settings": "Instellings",
+   "display": "Vertoon",
+   "showTranslation": "Wys vertaling",
+   "showTranslit": "Wys transkripsie",
+   "arFontSize": "Arabiese lettergrootte",
+   "trFontSize": "Lettergrootte van vertaling",
+   "translitSize": "Grootte van transkripsie",
+   "sidebarColor": "Kleur van soerabladsy",
+   "parchment": "Perkament",
+   "white": "Wit",
+   "dark": "Donker",
+   "wordAlign": "Woordbelyning",
+   "center": "Middel",
+   "rtlAlign": "Regs na links",
+   "appLang": "Taal van die app",
+   "langSoon": "Binnekort",
+   "arFont": "Lettertipe van soera",
+   "trFont": "Lettertipe van vertaling",
+   "both": "Albei",
+   "fullMeaning": "VOLLEDIGE BETEKENIS",
+   "noTranslation": "Die vertaling vir hierdie taal sal later bygevoeg word.",
+   "done": "Klaar",
+   "notes": "Notas",
+   "noNotes": "Nog geen notas nie",
+   "offlineTitle": "Vanlyn vertalings",
+   "offlineHint": "Woordvertalings word van die internet af gelaai. Laai hulle af om vanlyn te lees.",
+   "offlineDownload": "Laai af",
+   "offlineReady": "Afgelaai · vanlyn beskikbaar",
+   "offlineDelete": "Vee uit",
+   "offlineUpdate": "Dateer op",
+   "offlineError": "Aflaai het misluk. Kontroleer jou internetverbinding.",
+   "langLoading": "Taal word gelaai…",
+   "wordsLoading": "Vertaling word gelaai…",
+   "wordsOffline": "Geen internet nie: woordvertalings is nie beskikbaar nie. Laai hulle in Instellings af.",
+   "ayahOne": "vers",
+   "ayahFew": "verse",
+   "ayahMany": "verse",
+   "pluralRule": "en",
+   "contactDev": "Kontak die ontwikkelaar",
+   "emailCopied": "E-posadres gekopieer",
+   "downloadSize": "Aflaaigrootte",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Kopieer",
+   "audio": "Oudio",
+   "noteAdded": "Nota bygevoeg",
+   "noteRemoved": "Nota verwyder",
+   "copied": "Vers gekopieer",
+   "audioSoon": "Oudio speel",
+   "notReady": "Hierdie soera word voorberei",
+   "savedWords": "Gestoorde woorde",
+   "ayahBg": "Agtergrond van vers",
+   "bg_white": "Wit",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Grys",
+   "bg_night": "Nag",
+   "bg_black": "Swart",
+   "allSurahs": "Alle soeras",
+   "bookmarks": "Boekmerke",
+   "wordSaved": "Woord gestoor",
+   "saveWord": "Stoor woord",
+   "empty": "Nog niks hier nie",
+   "theme": "Tema",
+   "light": "Lig",
+   "darkMode": "Donker",
+   "auto": "Outomaties",
+   "close": "Maak toe",
+   "bookmarkAdd": "Stoor",
+   "unsaveWord": "Ontdoen",
+   "wordRemoved": "Woord uit gestoordes verwyder",
+   "readMode": "Leesmodus",
+   "whole": "Aaneenlopend",
+   "byPages": "Per bladsy",
+   "quranFull": "Volledige Koran",
+   "translationMode": "Vertaling",
+   "mode": "Modus",
+   "pages": "Bladsye",
+   "font": "Lettertipe",
+   "reciter": "Voordraer",
+   "bismillahTr": "In die naam van Allah, die Barmhartigste, die Genadigste",
+   "all": "Alles",
+   "ready": "Gereed",
+   "withNotes": "Met notas",
+   "juz": "Juz",
+   "continue": "Lees verder",
+   "startReading": "Begin lees",
+   "bookmarksLow": "Boekmerke",
+   "wordsInList": "Woorde",
+   "readOf": "Gelees",
+   "preparing": "In voorbereiding",
+   "home": "Tuis",
+   "words": "Woorde",
+   "subtitle": "Woordbetekenisse van die Heilige Koran",
+   "audioError": "Kon nie die oudio laai nie",
+   "aaDownloadQ": "Laai oudio van alle verse van hierdie voordraer af? Dit neem baie spasie.",
+   "aaDeleteQ": "Vee die afgelaaide vers-oudio van hierdie voordraer uit?",
+   "aaError": "Kon nie die oudio aflaai nie. Kontroleer jou verbinding.",
+   "aaOffline": "vanlyn",
+   "copyWord": "Kopieer",
+   "copiedShort": "Gekopieer",
+   "showArExplain": "Arabiese verduideliking",
+   "hintWord": "Tik op 'n woord",
+   "hintWordSub": "Vertaling en verduideliking",
+   "hintAyah": "Tik op die versnommer",
+   "hintAyahSub": "Boekmerk, kopieer, oudio"
+  },
+  "ai_chat": {
+   "left": "{n} vrae oor vandag",
+   "hint": "Vra",
+   "choose": "Wat moet ek in hierdie vers verduidelik?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Ontleed hierdie vers volgens die tajwid-reëls: watter reëls voorkom, in watter woorde, en hoe om hulle korrek te lees.",
+   "q_explain": "Verduidelik die betekenis van hierdie vers op grond van betroubare tafsirs en noem die bronne waarop jy steun.",
+   "c_explain": "Verduidelik die vers",
+   "c_words": "Woord vir woord",
+   "c_context": "Konteks",
+   "c_surah": "Oor hierdie soera",
+   "c_themes": "Hooftemas",
+   "needPremium": "Die KI-assistent is deel van Premium",
+   "subscribe": "Teken in",
+   "copy": "Kopieer",
+   "copied": "Gekopieer",
+   "error": "Kon nie 'n antwoord kry nie. Probeer weer.",
+   "leftShort": "Oor: {n}",
+   "history": "Geskiedenis",
+   "backToChat": "Klets",
+   "newChat": "Nuwe klets",
+   "noChats": "Nog geen gestoorde kletse nie",
+   "expand": "Volskerm",
+   "collapse": "Vou in",
+   "ayahWord": "vers"
+  },
+  "ai_history": {
+   "history": "Geskiedenis",
+   "bills": "Kwitansies",
+   "deleteAll": "Vee alles uit",
+   "deleteAllText": "Vee die hele versoekgeskiedenis uit? Dit kan nie ontdoen word nie.",
+   "emptyHistory": "Nog geen KI-versoeke nie",
+   "emptyBills": "Nog geen betalings nie",
+   "paid": "Betaal",
+   "managePlay": "Bestuur in Google Play"
+  },
+  "mp3": {
+   "reciters": "Voordraers",
+   "all": "Alles",
+   "listen": "Luister na soeras",
+   "nowPlaying": "Speel nou",
+   "tapToListen": "Soera-MP3",
+   "pickSurah": "Kies 'n soera hieronder",
+   "notAvailable": "Nie by hierdie voordraer nie",
+   "loading": "Voordraers word gelaai…",
+   "loadError": "Kon nie die voordraers laai nie. Kontroleer jou verbinding.",
+   "playError": "Kon nie die oudio speel nie",
+   "retry": "Probeer weer",
+   "searchReciter": "Soek voordraer",
+   "variants": "voordragte",
+   "shuffle": "Skommel",
+   "repeat": "Herhaal soera",
+   "download": "Laai af",
+   "downloadError": "Kon nie die soera aflaai nie",
+   "deleteDownload": "Verwyder die afgelaaide soera van hierdie foon?",
+   "delete": "Verwyder",
+   "cancel": "Kanselleer",
+   "surahsShort": "soeras",
+   "reciter": "Voordraer",
+   "surahs": "Soeras",
+   "downloadAllQ": "Laai alle soeras van hierdie voordraer af? Dit neem baie spasie.",
+   "deleteAllQ": "Vee die afgelaaide soeras van hierdie voordraer uit?",
+   "size": "Grootte",
+   "allSurahsN": "Alle soeras",
+   "left": "Oor om af te laai",
+   "sizeUnknown": "Kon nie die grootte kry nie",
+   "noNet": "Geen internetverbinding nie",
+   "noNetHint": "Vanlyn is net afgelaaide soeras beskikbaar",
+   "more": "Meer"
+  },
+  "premium": {
+   "title": "Premium met KI-assistent",
+   "perDay": "Vrae per dag",
+   "period": "TYDPERK",
+   "p_day": "Dag",
+   "p_week": "Week",
+   "p_2weeks": "2 weke",
+   "p_month": "Maand",
+   "p_6months": "6 maande",
+   "p_year": "Jaar",
+   "per_week": "per week",
+   "per_month": "per maand",
+   "per_6months": "per 6 maande",
+   "per_year": "per jaar",
+   "total": "{n} vrae altesaam · {p} per 100 vrae",
+   "buy": "Kry dit vir {p}",
+   "renew": "Hernu outomaties. Kanselleer enige tyd in Google Play.",
+   "pending": "Betaling word verwerk. Premium sal outomaties aangeskakel word.",
+   "notDone": "Aankoop nie voltooi nie",
+   "forAccount": "Premium sal aan hierdie rekening gekoppel word:",
+   "transferTitle": "Die intekening is op 'n ander rekening",
+   "transferText": "Hierdie intekening is betaal, maar aan 'n ander rekening van die app gekoppel. Skuif Premium na die huidige rekening? Die KI-assistent sal op die ander rekening afgeskakel word.",
+   "transferYes": "Skuif",
+   "transferNo": "Kanselleer",
+   "linkHere": "Koppel aan hierdie rekening",
+   "subscribed": "Ingeteken",
+   "alreadyOwned": "Jy het reeds hierdie plan"
+  },
+  "profile": {
+   "signIn": "Meld aan",
+   "profile": "Profiel",
+   "guestTitle": "Jy is nie aangemeld nie",
+   "guestText": "Meld aan om boekmerke en woorde in die wolk te hou en Premium met KI te ontsluit",
+   "localOnly": "Vir eers word alles net op hierdie foon gestoor",
+   "linked": "Google-rekening gekoppel",
+   "ofAyahs": "van {n} verse van die Koran",
+   "surahsDone": "Volledige soeras: {n}",
+   "ayahsRead": "verse gelees",
+   "premText": "Kom binnekort",
+   "aiTitle": "KI-assistent",
+   "aiSub": "Verduidelikings en antwoorde oor verse en woorde",
+   "aiSoon": "Binnekort beskikbaar",
+   "cancelSub": "Kanselleer intekening",
+   "deleteProfile": "Vee profiel uit",
+   "deleteQ": "Vee profiel uit?",
+   "deleteText": "Jou rekening en al sy data (boekmerke, gestoorde woorde, leesvordering en KI-geskiedenis) sal van die bediener en van hierdie foon uitgevee word. Dit kan nie ontdoen word nie.\n\nJou Google Play-intekening word nie hierdeur gekanselleer nie.",
+   "cancelSubQ": "Kanselleer intekening?",
+   "cancelSubText": "Google Play sal oopmaak, waar jy die intekening kan kanselleer. Premium en die KI-assistent sal tot die einde van die betaalde tydperk werk.",
+   "keepSub": "Behou",
+   "toCancel": "Ja, kanselleer",
+   "cancel": "Terug",
+   "delete": "Vee uit",
+   "signOut": "Meld af",
+   "subBlockTitle": "Kanselleer eers jou intekening",
+   "subBlockText": "Jy het 'n Premium-intekening wat outomaties hernu. Om jou rekening uit te vee kanselleer dit nie: Google Play sal aanhou om jou te hef. Kanselleer die intekening in Google Play, dan kan jy jou rekening uitvee.",
+   "delWillTitle": "Sal vir altyd uitgevee word:",
+   "delBookmarks": "Boekmerke",
+   "delWords": "Gestoorde woorde",
+   "delProgress": "Leesvordering",
+   "delAiHistory": "KI-geskiedenis",
+   "delSubNote": "Jou Google Play-intekening word nie hierdeur gekanselleer nie.",
+   "subNextTitle": "Wat volgende gebeur:",
+   "subOpensPlay": "Google Play sal oopmaak",
+   "subWorksUntil": "Premium werk tot die tydperk eindig",
+   "subNoCharges": "Geen nuwe heffings nie"
+  },
+  "onboarding": {
+   "lang": "TAAL",
+   "syncTitle": "Meld aan en behou alles",
+   "syncText": "Boekmerke en woorde in die wolk, leesplek op elke toestel",
+   "premTitle": "Premium met KI",
+   "premText": "Beskikbaar ná aanmelding",
+   "google": "Meld aan met Google",
+   "skip": "Slaan oor",
+   "terms": "Deur voort te gaan aanvaar jy die Bepalings en die Privaatheidsbeleid",
+   "soon": "Aanmelding met Google kom binnekort",
+   "netError": "Geen internet nie. Die taal is nie afgelaai nie. Koppel en probeer weer",
+   "retry": "Probeer weer",
+   "loading": "Taal word gelaai…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Taallêer nie op GitHub gevind nie (404). Kontroleer die rekeningnaam, dat die bewaarplek publiek is en dat die lêers in sy wortel is",
+   "failed": "Aanmelding het misluk. Probeer weer"
+  },
+  "legal": {
+   "terms": "Bepalings",
+   "privacy": "Privaatheid",
+   "offline": "Kon nie laai nie. Kontroleer jou internetverbinding en probeer weer."
+  },
+  "recite": {
+   "mode_voice": "Dra voor",
+   "voiceTap": "Tik en dra voor",
+   "voiceListening": "Luister",
+   "voiceLoading": "Model word gelaai…",
+   "voiceNoStt": "Spraakherkenning is nie beskikbaar nie. Laai die model hieronder af.",
+   "voiceNoArabic": "Arabiese steminvoer is nie geïnstalleer nie. Laai die model hieronder af.",
+   "voiceMic": "Geen toegang tot die mikrofoon nie. Laat dit in die foon se instellings toe.",
+   "voiceLoad": "Kon nie herkenning begin nie. Probeer weer.",
+   "voiceUseSystem": "Gebruik stelselherkenning",
+   "voiceErr": "Fout",
+   "voiceDone": "Klaar",
+   "tileErr": "foute",
+   "tileTime": "tyd",
+   "tileHints": "wenke",
+   "repeat": "Hersien",
+   "asrLog": "Herkenningslog",
+   "asrCopy": "Kopieer",
+   "modelTitle": "Akkurate herkenning van voordrag",
+   "modelSub": "Koran-model, 60 MB. Werk vanlyn",
+   "modelDownload": "Laai af",
+   "modelCancel": "Kanselleer",
+   "modelDelete": "Vee uit",
+   "modelReady": "Model geïnstalleer",
+   "modelError": "Aflaai het misluk. Kontroleer jou verbinding",
+   "surahOf": "Soera {n} van {t}",
+   "pageOf": "Bladsy {p} van {n}",
+   "voiceNoNet": "Geen internet nie. Laai die Koran-model in Instellings af: dit werk vanlyn.",
+   "reciteClose": "Maak toe",
+   "hint_read": "Dra hardop voor",
+   "hint_readSub": "Die teks is versteek. Woorde verskyn soos jy hulle voordra.",
+   "hint_hint": "Tik op 'n versnommer",
+   "hint_hintSub": "'n Wenk: die volgende woord wys vir 'n oomblik.",
+   "hint_err": "Fout: die vers weer",
+   "hint_errSub": "Die vers word weer versteek. Dra dit van die begin af voor.",
+   "hint_start": "Begin"
+  },
+  "rate": {
+   "title": "Gradeer die 114-app",
+   "cancel": "Kanselleer"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

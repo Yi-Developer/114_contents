@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "am",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ቃል በቃል",
+   "search": "ሱራ ፈልግ…",
+   "prev": "‹  ቀዳሚ",
+   "next": "ቀጣይ  ›",
+   "surah": "ሱራ",
+   "meaning": "ትርጉም",
+   "ayahs": "አንቀጾች",
+   "ayah": "አንቀጽ",
+   "settings": "ቅንብሮች",
+   "display": "ማሳያ",
+   "showTranslation": "ትርጉም አሳይ",
+   "showTranslit": "የንባብ አጻጻፍ አሳይ",
+   "arFontSize": "የዓረብኛ ፊደል መጠን",
+   "trFontSize": "የትርጉም ፊደል መጠን",
+   "translitSize": "የንባብ አጻጻፍ መጠን",
+   "sidebarColor": "የሱራ ገጽ ቀለም",
+   "parchment": "ብራና",
+   "white": "ነጭ",
+   "dark": "ጨለማ",
+   "wordAlign": "የቃላት አሰላለፍ",
+   "center": "መሃል",
+   "rtlAlign": "ከቀኝ ወደ ግራ",
+   "appLang": "የመተግበሪያ ቋንቋ",
+   "langSoon": "በቅርቡ",
+   "arFont": "የሱራ ቅርጸ-ቁምፊ",
+   "trFont": "የትርጉም ቅርጸ-ቁምፊ",
+   "both": "ሁለቱም",
+   "fullMeaning": "ሙሉ ትርጉም",
+   "noTranslation": "የዚህ ቋንቋ ትርጉም በኋላ ይታከላል።",
+   "done": "ተከናውኗል",
+   "notes": "ማስታወሻዎች",
+   "noNotes": "እስካሁን ማስታወሻ የለም",
+   "offlineTitle": "ከመስመር ውጭ ትርጉሞች",
+   "offlineHint": "የቃላት ትርጉሞች ከበይነመረብ ይጫናሉ። ከመስመር ውጭ ለማንበብ ያውርዷቸው።",
+   "offlineDownload": "አውርድ",
+   "offlineReady": "ወርዷል · ከመስመር ውጭ ይገኛል",
+   "offlineDelete": "ሰርዝ",
+   "offlineUpdate": "አዘምን",
+   "offlineError": "ማውረድ አልተሳካም። የበይነመረብ ግንኙነትዎን ያረጋግጡ።",
+   "langLoading": "ቋንቋ በመጫን ላይ…",
+   "wordsLoading": "ትርጉም በመጫን ላይ…",
+   "wordsOffline": "በይነመረብ የለም፦ የቃላት ትርጉሞች አይገኙም። በቅንብሮች ውስጥ ያውርዷቸው።",
+   "ayahOne": "አንቀጽ",
+   "ayahFew": "አንቀጽ",
+   "ayahMany": "አንቀጽ",
+   "pluralRule": "none",
+   "contactDev": "ገንቢውን ያግኙ",
+   "emailCopied": "የኢሜይል አድራሻ ተቀድቷል",
+   "downloadSize": "የማውረጃ መጠን",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "መካ",
+   "Мединская": "መዲና"
+  },
+  "reader": {
+   "note": "ማስታወሻ",
+   "copy": "ቅዳ",
+   "audio": "ድምጽ",
+   "noteAdded": "ማስታወሻ ታክሏል",
+   "noteRemoved": "ማስታወሻ ተወግዷል",
+   "copied": "አንቀጹ ተቀድቷል",
+   "audioSoon": "ድምጽ በመጫወት ላይ",
+   "notReady": "ይህ ሱራ በመዘጋጀት ላይ ነው",
+   "savedWords": "የተቀመጡ ቃላት",
+   "ayahBg": "የአንቀጽ ዳራ",
+   "bg_white": "ነጭ",
+   "bg_sepia": "ሴፒያ",
+   "bg_grey": "ግራጫ",
+   "bg_night": "ሌሊት",
+   "bg_black": "ጥቁር",
+   "allSurahs": "ሁሉም ሱራዎች",
+   "bookmarks": "ዕልባቶች",
+   "wordSaved": "ቃሉ ተቀምጧል",
+   "saveWord": "ቃሉን አስቀምጥ",
+   "empty": "እስካሁን እዚህ ምንም የለም",
+   "theme": "ገጽታ",
+   "light": "ብሩህ",
+   "darkMode": "ጨለማ",
+   "auto": "ራስ-ሰር",
+   "close": "ዝጋ",
+   "bookmarkAdd": "አስቀምጥ",
+   "unsaveWord": "ቀልብስ",
+   "wordRemoved": "ቃሉ ከተቀመጡት ተወግዷል",
+   "readMode": "የንባብ ሁነታ",
+   "whole": "ቀጣይነት ያለው",
+   "byPages": "በገጾች",
+   "quranFull": "ሙሉ ቁርኣን",
+   "translationMode": "ትርጉም",
+   "mode": "ሁነታ",
+   "pages": "ገጾች",
+   "font": "ቅርጸ-ቁምፊ",
+   "reciter": "ቃሪእ",
+   "bismillahTr": "በአላህ ስም እጅግ በጣም ሩኅሩህ በጣም አዛኝ በኾነው",
+   "all": "ሁሉም",
+   "ready": "ዝግጁ",
+   "withNotes": "ማስታወሻ ያላቸው",
+   "juz": "ጁዝእ",
+   "continue": "ማንበብ ቀጥል",
+   "startReading": "ማንበብ ጀምር",
+   "bookmarksLow": "ዕልባቶች",
+   "wordsInList": "ቃላት",
+   "readOf": "ተነብቧል",
+   "preparing": "በዝግጅት ላይ",
+   "home": "መነሻ",
+   "words": "ቃላት",
+   "subtitle": "የቅዱስ ቁርኣን ቃላት ትርጉም",
+   "audioError": "ድምጹን መጫን አልተቻለም",
+   "aaDownloadQ": "የዚህን ቃሪእ የሁሉንም አንቀጾች ድምጽ ማውረድ ይፈልጋሉ? ብዙ ቦታ ይወስዳል።",
+   "aaDeleteQ": "የዚህን ቃሪእ የወረደ የአንቀጾች ድምጽ ይሰረዝ?",
+   "aaError": "ድምጹን ማውረድ አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
+   "aaOffline": "ከመስመር ውጭ",
+   "copyWord": "ቅዳ",
+   "copiedShort": "ተቀድቷል",
+   "showArExplain": "የዓረብኛ ማብራሪያ",
+   "hintWord": "ቃል ይንኩ",
+   "hintWordSub": "ትርጉም እና ማብራሪያ",
+   "hintAyah": "የአንቀጹን ቁጥር ይንኩ",
+   "hintAyahSub": "ዕልባት፣ ቅዳ፣ ድምጽ"
+  },
+  "ai_chat": {
+   "left": "ዛሬ {n} ጥያቄዎች ቀርተዋል",
+   "hint": "ጠይቅ",
+   "choose": "በዚህ አንቀጽ ውስጥ ምን ላብራራ?",
+   "c_tafsir": "ተፍሲር",
+   "c_tajwid": "ተጅዊድ",
+   "q_tajwid": "ይህን አንቀጽ በተጅዊድ ሕጎች መሠረት ተንትን፦ የትኞቹ ሕጎች እንዳሉ፣ በየትኞቹ ቃላት ውስጥ እና እንዴት በትክክል እንደሚነበቡ።",
+   "q_explain": "የዚህን አንቀጽ ትርጉም በታማኝ ተፍሲሮች ላይ ተመሥርተህ አብራራ እና የተመረኮዝክባቸውን ምንጮች ጥቀስ።",
+   "c_explain": "አንቀጹን አብራራ",
+   "c_words": "ቃል በቃል",
+   "c_context": "ዐውድ",
+   "c_surah": "ስለዚህ ሱራ",
+   "c_themes": "ዋና ጭብጦች",
+   "needPremium": "የAI ረዳት የPremium አካል ነው",
+   "subscribe": "ተመዝገብ",
+   "copy": "ቅዳ",
+   "copied": "ተቀድቷል",
+   "error": "መልስ ማግኘት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+   "leftShort": "ቀሪ፦ {n}",
+   "history": "ታሪክ",
+   "backToChat": "ውይይት",
+   "newChat": "አዲስ ውይይት",
+   "noChats": "እስካሁን የተቀመጡ ውይይቶች የሉም",
+   "expand": "ሙሉ ማያ ገጽ",
+   "collapse": "አሳንስ",
+   "ayahWord": "አንቀጽ"
+  },
+  "ai_history": {
+   "history": "ታሪክ",
+   "bills": "ደረሰኞች",
+   "deleteAll": "ሁሉንም ሰርዝ",
+   "deleteAllText": "ሙሉ የጥያቄዎች ታሪክ ይሰረዝ? ይህ ሊቀለበስ አይችልም።",
+   "emptyHistory": "እስካሁን የAI ጥያቄዎች የሉም",
+   "emptyBills": "እስካሁን ክፍያዎች የሉም",
+   "paid": "ተከፍሏል",
+   "managePlay": "በGoogle Play ውስጥ አስተዳድር"
+  },
+  "mp3": {
+   "reciters": "ቃሪኦች",
+   "all": "ሁሉም",
+   "listen": "ሱራዎችን ያዳምጡ",
+   "nowPlaying": "አሁን በመጫወት ላይ",
+   "tapToListen": "የሱራ MP3",
+   "pickSurah": "ከታች ሱራ ይምረጡ",
+   "notAvailable": "በዚህ ቃሪእ የለም",
+   "loading": "ቃሪኦች በመጫን ላይ…",
+   "loadError": "ቃሪኦችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
+   "playError": "ድምጹን ማጫወት አልተቻለም",
+   "retry": "እንደገና ሞክር",
+   "searchReciter": "ቃሪእ ፈልግ",
+   "variants": "ቂርኣቶች",
+   "shuffle": "በውዝ",
+   "repeat": "ሱራውን ድገም",
+   "download": "አውርድ",
+   "downloadError": "ሱራውን ማውረድ አልተቻለም",
+   "deleteDownload": "የወረደው ሱራ ከዚህ ስልክ ይወገድ?",
+   "delete": "አስወግድ",
+   "cancel": "ሰርዝ",
+   "surahsShort": "ሱራዎች",
+   "reciter": "ቃሪእ",
+   "surahs": "ሱራዎች",
+   "downloadAllQ": "የዚህን ቃሪእ ሁሉንም ሱራዎች ማውረድ ይፈልጋሉ? ብዙ ቦታ ይወስዳል።",
+   "deleteAllQ": "የዚህ ቃሪእ የወረዱ ሱራዎች ይሰረዙ?",
+   "size": "መጠን",
+   "allSurahsN": "ሁሉም ሱራዎች",
+   "left": "ለማውረድ የቀረ",
+   "sizeUnknown": "መጠኑን ማግኘት አልተቻለም",
+   "noNet": "የበይነመረብ ግንኙነት የለም",
+   "noNetHint": "ከመስመር ውጭ የወረዱ ሱራዎች ብቻ ይገኛሉ",
+   "more": "ተጨማሪ"
+  },
+  "premium": {
+   "title": "Premium ከAI ረዳት ጋር",
+   "perDay": "ጥያቄዎች በቀን",
+   "period": "ጊዜ",
+   "p_day": "ቀን",
+   "p_week": "ሳምንት",
+   "p_2weeks": "2 ሳምንት",
+   "p_month": "ወር",
+   "p_6months": "6 ወር",
+   "p_year": "ዓመት",
+   "per_week": "በሳምንት",
+   "per_month": "በወር",
+   "per_6months": "በ6 ወር",
+   "per_year": "በዓመት",
+   "total": "በአጠቃላይ {n} ጥያቄዎች · ለ100 ጥያቄ {p}",
+   "buy": "በ{p} ያግኙ",
+   "renew": "በራስ-ሰር ይታደሳል። በማንኛውም ጊዜ በGoogle Play ውስጥ ይሰርዙ።",
+   "pending": "ክፍያው በሂደት ላይ ነው። Premium በራስ-ሰር ይበራል።",
+   "notDone": "ግዢው አልተጠናቀቀም",
+   "forAccount": "Premium ከዚህ መለያ ጋር ይያያዛል፦",
+   "transferTitle": "ምዝገባው በሌላ መለያ ላይ ነው",
+   "transferText": "ይህ ምዝገባ ተከፍሏል፣ ነገር ግን ከሌላ የመተግበሪያ መለያ ጋር ተያይዟል። Premium ወደ አሁኑ መለያ ይዛወር? በሌላው መለያ ላይ የAI ረዳት ይጠፋል።",
+   "transferYes": "አዛውር",
+   "transferNo": "ተወው",
+   "linkHere": "ከዚህ መለያ ጋር አያይዝ",
+   "subscribed": "ተመዝግበዋል",
+   "alreadyOwned": "ይህ ዕቅድ አስቀድሞ አለዎት"
+  },
+  "profile": {
+   "signIn": "ግባ",
+   "profile": "መገለጫ",
+   "guestTitle": "አልገቡም",
+   "guestText": "ዕልባቶችንና ቃላትን በደመና ላይ ለማቆየት እና Premium ከAI ጋር ለመክፈት ይግቡ",
+   "localOnly": "ለጊዜው ሁሉም ነገር በዚህ ስልክ ላይ ብቻ ይቀመጣል",
+   "linked": "የGoogle መለያ ተገናኝቷል",
+   "ofAyahs": "ከቁርኣን {n} አንቀጾች ውስጥ",
+   "surahsDone": "ሙሉ ሱራዎች፦ {n}",
+   "ayahsRead": "የተነበቡ አንቀጾች",
+   "premText": "በቅርቡ ይመጣል",
+   "aiTitle": "የAI ረዳት",
+   "aiSub": "ስለ አንቀጾችና ቃላት ማብራሪያዎችና መልሶች",
+   "aiSoon": "በቅርቡ ይገኛል",
+   "cancelSub": "ምዝገባን ሰርዝ",
+   "deleteProfile": "መገለጫን ሰርዝ",
+   "deleteQ": "መገለጫው ይሰረዝ?",
+   "deleteText": "መለያዎ እና ሁሉም ውሂቡ (ዕልባቶች፣ የተቀመጡ ቃላት፣ የንባብ ሂደት እና የAI ታሪክ) ከአገልጋዩ እና ከዚህ ስልክ ይሰረዛሉ። ይህ ሊቀለበስ አይችልም።\n\nየGoogle Play ምዝገባዎ በዚህ አይሰረዝም።",
+   "cancelSubQ": "ምዝገባው ይሰረዝ?",
+   "cancelSubText": "Google Play ይከፈታል፣ እዚያ ምዝገባውን መሰረዝ ይችላሉ። Premium እና የAI ረዳት እስከ ተከፈለበት ጊዜ መጨረሻ ድረስ ይሠራሉ።",
+   "keepSub": "አቆይ",
+   "toCancel": "አዎ፣ ሰርዝ",
+   "cancel": "ተመለስ",
+   "delete": "ሰርዝ",
+   "signOut": "ውጣ",
+   "subBlockTitle": "መጀመሪያ ምዝገባዎን ይሰርዙ",
+   "subBlockText": "በራስ-ሰር የሚታደስ የPremium ምዝገባ አለዎት። መለያዎን መሰረዝ ምዝገባውን አይሰርዘውም፦ Google Play ማስከፈሉን ይቀጥላል። ምዝገባውን በGoogle Play ውስጥ ይሰርዙ፣ ከዚያ መለያዎን መሰረዝ ይችላሉ።",
+   "delWillTitle": "ለዘላለም ይሰረዛሉ፦",
+   "delBookmarks": "ዕልባቶች",
+   "delWords": "የተቀመጡ ቃላት",
+   "delProgress": "የንባብ ሂደት",
+   "delAiHistory": "የAI ታሪክ",
+   "delSubNote": "የGoogle Play ምዝገባዎ በዚህ አይሰረዝም።",
+   "subNextTitle": "ቀጥሎ የሚሆነው፦",
+   "subOpensPlay": "Google Play ይከፈታል",
+   "subWorksUntil": "Premium እስከ ጊዜው መጨረሻ ይሠራል",
+   "subNoCharges": "አዲስ ክፍያ የለም"
+  },
+  "onboarding": {
+   "lang": "ቋንቋ",
+   "syncTitle": "ይግቡ እና ሁሉንም ነገር ያቆዩ",
+   "syncText": "ዕልባቶችና ቃላት በደመና ላይ፣ የንባብ ቦታ በሁሉም መሣሪያ ላይ",
+   "premTitle": "Premium ከAI ጋር",
+   "premText": "ከገቡ በኋላ ይገኛል",
+   "google": "በGoogle ግባ",
+   "skip": "ዝለል",
+   "terms": "በመቀጠልዎ ውሎቹንና የግላዊነት መመሪያውን ይቀበላሉ",
+   "soon": "በGoogle መግባት በቅርቡ ይመጣል",
+   "netError": "በይነመረብ የለም። ቋንቋው አልወረደም። ይገናኙና እንደገና ይሞክሩ",
+   "retry": "እንደገና ሞክር",
+   "loading": "ቋንቋ በመጫን ላይ…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "የቋንቋ ፋይሉ በGitHub ላይ አልተገኘም (404)። የመለያውን ስም፣ ማከማቻው ይፋዊ መሆኑን እና ፋይሎቹ በሥሩ ውስጥ መኖራቸውን ያረጋግጡ",
+   "failed": "መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ"
+  },
+  "legal": {
+   "terms": "ውሎች",
+   "privacy": "ግላዊነት",
+   "offline": "መጫን አልተቻለም። የበይነመረብ ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።"
+  },
+  "recite": {
+   "mode_voice": "በቃል መቅራት",
+   "voiceTap": "ይንኩና ይቅሩ",
+   "voiceListening": "እያዳመጥኩ ነው",
+   "voiceLoading": "ሞዴል በመጫን ላይ…",
+   "voiceNoStt": "የንግግር መለያ አይገኝም። ሞዴሉን ከታች ያውርዱ።",
+   "voiceNoArabic": "የዓረብኛ የድምጽ ግቤት አልተጫነም። ሞዴሉን ከታች ያውርዱ።",
+   "voiceMic": "የማይክሮፎን ፈቃድ የለም። በስልኩ ቅንብሮች ውስጥ ይፍቀዱ።",
+   "voiceLoad": "መለየትን መጀመር አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+   "voiceUseSystem": "የሥርዓቱን መለያ ተጠቀም",
+   "voiceErr": "ስህተት",
+   "voiceDone": "ተከናውኗል",
+   "tileErr": "ስህተቶች",
+   "tileTime": "ጊዜ",
+   "tileHints": "ፍንጮች",
+   "repeat": "ክለሳ",
+   "asrLog": "የመለየት መዝገብ",
+   "asrCopy": "ቅዳ",
+   "modelTitle": "ትክክለኛ የቂርኣት መለያ",
+   "modelSub": "የቁርኣን ሞዴል፣ 60 MB። ከመስመር ውጭ ይሠራል",
+   "modelDownload": "አውርድ",
+   "modelCancel": "ተወው",
+   "modelDelete": "ሰርዝ",
+   "modelReady": "ሞዴሉ ተጭኗል",
+   "modelError": "ማውረድ አልተሳካም። ግንኙነትዎን ያረጋግጡ",
+   "surahOf": "ሱራ {n} ከ{t}",
+   "pageOf": "ገጽ {p} ከ{n}",
+   "voiceNoNet": "በይነመረብ የለም። የቁርኣን ሞዴሉን በቅንብሮች ውስጥ ያውርዱ፦ ከመስመር ውጭ ይሠራል።",
+   "reciteClose": "ዝጋ",
+   "hint_read": "ጮክ ብለው ይቅሩ",
+   "hint_readSub": "ጽሑፉ ተደብቋል። ቃላቱ ሲቀሯቸው ይታያሉ።",
+   "hint_hint": "የአንቀጽ ቁጥር ይንኩ",
+   "hint_hintSub": "ፍንጭ፦ ቀጣዩ ቃል ለአፍታ ይታያል።",
+   "hint_err": "ስህተት፦ አንቀጹን እንደገና",
+   "hint_errSub": "አንቀጹ እንደገና ይደበቃል። ከመጀመሪያው ይቅሩት።",
+   "hint_start": "ጀምር"
+  },
+  "rate": {
+   "title": "የ114 መተግበሪያን ደረጃ ይስጡ",
+   "cancel": "ተወው"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "hu",
+ "groups": {
+  "app": {
+   "subtitle": "114 · SZÓRÓL SZÓRA",
+   "search": "Szúra keresése…",
+   "prev": "‹  Előző",
+   "next": "Következő  ›",
+   "surah": "SZÚRA",
+   "meaning": "Jelentés",
+   "ayahs": "Versek",
+   "ayah": "Vers",
+   "settings": "Beállítások",
+   "display": "Megjelenítés",
+   "showTranslation": "Fordítás megjelenítése",
+   "showTranslit": "Átírás megjelenítése",
+   "arFontSize": "Arab betűméret",
+   "trFontSize": "A fordítás betűmérete",
+   "translitSize": "Az átírás mérete",
+   "sidebarColor": "A szúra oldalának színe",
+   "parchment": "Pergamen",
+   "white": "Fehér",
+   "dark": "Sötét",
+   "wordAlign": "Szavak igazítása",
+   "center": "Középre",
+   "rtlAlign": "Jobbról balra",
+   "appLang": "Az alkalmazás nyelve",
+   "langSoon": "Hamarosan",
+   "arFont": "A szúra betűtípusa",
+   "trFont": "A fordítás betűtípusa",
+   "both": "Mindkettő",
+   "fullMeaning": "TELJES JELENTÉS",
+   "noTranslation": "Ennek a nyelvnek a fordítása később kerül hozzáadásra.",
+   "done": "Kész",
+   "notes": "Jegyzetek",
+   "noNotes": "Még nincsenek jegyzetek",
+   "offlineTitle": "Offline fordítások",
+   "offlineHint": "A szavak fordításai az internetről töltődnek be. Töltse le őket, hogy internet nélkül is olvashasson.",
+   "offlineDownload": "Letöltés",
+   "offlineReady": "Letöltve · internet nélkül is elérhető",
+   "offlineDelete": "Törlés",
+   "offlineUpdate": "Frissítés",
+   "offlineError": "A letöltés nem sikerült. Ellenőrizze az internetkapcsolatot.",
+   "langLoading": "Nyelv betöltése…",
+   "wordsLoading": "Fordítás betöltése…",
+   "wordsOffline": "Nincs internet: a szavak fordításai nem érhetők el. Töltse le őket a Beállításokban.",
+   "ayahOne": "vers",
+   "ayahFew": "vers",
+   "ayahMany": "vers",
+   "pluralRule": "none",
+   "contactDev": "Kapcsolat a fejlesztővel",
+   "emailCopied": "Az e-mail-cím kimásolva",
+   "downloadSize": "Letöltés mérete",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Jegyzet",
+   "copy": "Másolás",
+   "audio": "Hang",
+   "noteAdded": "Jegyzet hozzáadva",
+   "noteRemoved": "Jegyzet eltávolítva",
+   "copied": "A vers kimásolva",
+   "audioSoon": "Hang lejátszása",
+   "notReady": "Ez a szúra előkészítés alatt áll",
+   "savedWords": "Mentett szavak",
+   "ayahBg": "A vers háttere",
+   "bg_white": "Fehér",
+   "bg_sepia": "Szépia",
+   "bg_grey": "Szürke",
+   "bg_night": "Éjszaka",
+   "bg_black": "Fekete",
+   "allSurahs": "Minden szúra",
+   "bookmarks": "Könyvjelzők",
+   "wordSaved": "A szó elmentve",
+   "saveWord": "Szó mentése",
+   "empty": "Itt még nincs semmi",
+   "theme": "Téma",
+   "light": "Világos",
+   "darkMode": "Sötét",
+   "auto": "Automatikus",
+   "close": "Bezárás",
+   "bookmarkAdd": "Mentés",
+   "unsaveWord": "Visszavonás",
+   "wordRemoved": "A szó eltávolítva a mentettek közül",
+   "readMode": "Olvasási mód",
+   "whole": "Folyamatos",
+   "byPages": "Oldalanként",
+   "quranFull": "A teljes Korán",
+   "translationMode": "Fordítás",
+   "mode": "Mód",
+   "pages": "Oldalak",
+   "font": "Betűtípus",
+   "reciter": "Recitáló",
+   "bismillahTr": "Allah, a Könyörületes, az Irgalmas nevében",
+   "all": "Mind",
+   "ready": "Kész",
+   "withNotes": "Jegyzetekkel",
+   "juz": "Dzsuz",
+   "continue": "Olvasás folytatása",
+   "startReading": "Olvasás megkezdése",
+   "bookmarksLow": "Könyvjelzők",
+   "wordsInList": "Szavak",
+   "readOf": "Elolvasva",
+   "preparing": "Előkészítés alatt",
+   "home": "Kezdőlap",
+   "words": "Szavak",
+   "subtitle": "A Szent Korán szavainak jelentései",
+   "audioError": "A hangot nem sikerült betölteni",
+   "aaDownloadQ": "Letölti ennek a recitálónak az összes versét hanggal? Ez sok helyet foglal.",
+   "aaDeleteQ": "Törli ennek a recitálónak a letöltött vershangjait?",
+   "aaError": "A hangot nem sikerült letölteni. Ellenőrizze a kapcsolatot.",
+   "aaOffline": "offline",
+   "copyWord": "Másolás",
+   "copiedShort": "Kimásolva",
+   "showArExplain": "Arab magyarázat",
+   "hintWord": "Koppintson egy szóra",
+   "hintWordSub": "Fordítás és magyarázat",
+   "hintAyah": "Koppintson a vers számára",
+   "hintAyahSub": "Könyvjelző, másolás, hang"
+  },
+  "ai_chat": {
+   "left": "Ma még {n} kérdés maradt",
+   "hint": "Kérdezzen",
+   "choose": "Mit magyarázzak el ebben a versben?",
+   "c_tafsir": "Tafszír",
+   "c_tajwid": "Tadzsvíd",
+   "q_tajwid": "Elemezd ezt a verset a tadzsvíd szabályai szerint: mely szabályok fordulnak elő, mely szavakban, és hogyan kell őket helyesen olvasni.",
+   "q_explain": "Magyarázd el ennek a versnek a jelentését megbízható tafszírok alapján, és nevezd meg a forrásokat, amelyekre támaszkodsz.",
+   "c_explain": "A vers magyarázata",
+   "c_words": "Szóról szóra",
+   "c_context": "Szövegkörnyezet",
+   "c_surah": "Erről a szúráról",
+   "c_themes": "Fő témák",
+   "needPremium": "Az MI-asszisztens a Premium része",
+   "subscribe": "Előfizetés",
+   "copy": "Másolás",
+   "copied": "Kimásolva",
+   "error": "Nem sikerült választ kapni. Próbálja újra.",
+   "leftShort": "Maradt: {n}",
+   "history": "Előzmények",
+   "backToChat": "Csevegés",
+   "newChat": "Új csevegés",
+   "noChats": "Még nincsenek mentett csevegések",
+   "expand": "Teljes képernyő",
+   "collapse": "Összecsukás",
+   "ayahWord": "vers"
+  },
+  "ai_history": {
+   "history": "Előzmények",
+   "bills": "Nyugták",
+   "deleteAll": "Összes törlése",
+   "deleteAllText": "Törli a kérések teljes előzményét? Ez nem vonható vissza.",
+   "emptyHistory": "Még nincsenek MI-kérések",
+   "emptyBills": "Még nincsenek fizetések",
+   "paid": "Kifizetve",
+   "managePlay": "Kezelés a Google Playben"
+  },
+  "mp3": {
+   "reciters": "Recitálók",
+   "all": "Mind",
+   "listen": "Szúrák hallgatása",
+   "nowPlaying": "Most szól",
+   "tapToListen": "A szúra MP3-a",
+   "pickSurah": "Válasszon lent egy szúrát",
+   "notAvailable": "Ennél a recitálónál nincs meg",
+   "loading": "Recitálók betöltése…",
+   "loadError": "A recitálókat nem sikerült betölteni. Ellenőrizze a kapcsolatot.",
+   "playError": "A hangot nem sikerült lejátszani",
+   "retry": "Újra",
+   "searchReciter": "Recitáló keresése",
+   "variants": "recitáció",
+   "shuffle": "Véletlenszerű",
+   "repeat": "Szúra ismétlése",
+   "download": "Letöltés",
+   "downloadError": "A szúrát nem sikerült letölteni",
+   "deleteDownload": "Eltávolítja a letöltött szúrát erről a telefonról?",
+   "delete": "Eltávolítás",
+   "cancel": "Mégse",
+   "surahsShort": "szúra",
+   "reciter": "Recitáló",
+   "surahs": "Szúrák",
+   "downloadAllQ": "Letölti ennek a recitálónak az összes szúráját? Ez sok helyet foglal.",
+   "deleteAllQ": "Törli ennek a recitálónak a letöltött szúráit?",
+   "size": "Méret",
+   "allSurahsN": "Minden szúra",
+   "left": "Még letöltendő",
+   "sizeUnknown": "A méretet nem sikerült lekérni",
+   "noNet": "Nincs internetkapcsolat",
+   "noNetHint": "Internet nélkül csak a letöltött szúrák érhetők el",
+   "more": "Több"
+  },
+  "premium": {
+   "title": "Premium MI-asszisztenssel",
+   "perDay": "Kérdés naponta",
+   "period": "IDŐSZAK",
+   "p_day": "Nap",
+   "p_week": "Hét",
+   "p_2weeks": "2 hét",
+   "p_month": "Hónap",
+   "p_6months": "6 hónap",
+   "p_year": "Év",
+   "per_week": "hetente",
+   "per_month": "havonta",
+   "per_6months": "6 hónapra",
+   "per_year": "évente",
+   "total": "Összesen {n} kérdés · {p} 100 kérdésenként",
+   "buy": "Megszerzés {p} áron",
+   "renew": "Automatikusan megújul. Bármikor lemondható a Google Playben.",
+   "pending": "A fizetés feldolgozása folyamatban van. A Premium automatikusan bekapcsol.",
+   "notDone": "A vásárlás nem fejeződött be",
+   "forAccount": "A Premium ehhez a fiókhoz lesz kapcsolva:",
+   "transferTitle": "Az előfizetés egy másik fiókon van",
+   "transferText": "Ez az előfizetés ki van fizetve, de az alkalmazás egy másik fiókjához van kapcsolva. Áthelyezi a Premiumot a jelenlegi fiókra? A másik fiókon az MI-asszisztens kikapcsol.",
+   "transferYes": "Áthelyezés",
+   "transferNo": "Mégse",
+   "linkHere": "Kapcsolás ehhez a fiókhoz",
+   "subscribed": "Előfizetve",
+   "alreadyOwned": "Ez a csomag már megvan Önnek"
+  },
+  "profile": {
+   "signIn": "Bejelentkezés",
+   "profile": "Profil",
+   "guestTitle": "Nincs bejelentkezve",
+   "guestText": "Jelentkezzen be, hogy a könyvjelzők és a szavak a felhőben legyenek, és elérhető legyen a Premium MI-vel",
+   "localOnly": "Egyelőre minden csak ezen a telefonon tárolódik",
+   "linked": "Google-fiók csatlakoztatva",
+   "ofAyahs": "a Korán {n} verséből",
+   "surahsDone": "Teljes szúrák: {n}",
+   "ayahsRead": "vers elolvasva",
+   "premText": "Hamarosan",
+   "aiTitle": "MI-asszisztens",
+   "aiSub": "Magyarázatok és válaszok versekről és szavakról",
+   "aiSoon": "Hamarosan elérhető",
+   "cancelSub": "Előfizetés lemondása",
+   "deleteProfile": "Profil törlése",
+   "deleteQ": "Törli a profilt?",
+   "deleteText": "A fiókja és minden adata (könyvjelzők, mentett szavak, olvasási előrehaladás és MI-előzmények) törlődik a szerverről és erről a telefonról. Ez nem vonható vissza.\n\nA Google Play-előfizetését ez nem mondja le.",
+   "cancelSubQ": "Lemondja az előfizetést?",
+   "cancelSubText": "Megnyílik a Google Play, ahol lemondhatja az előfizetést. A Premium és az MI-asszisztens a kifizetett időszak végéig működik.",
+   "keepSub": "Megtartás",
+   "toCancel": "Igen, lemondom",
+   "cancel": "Vissza",
+   "delete": "Törlés",
+   "signOut": "Kijelentkezés",
+   "subBlockTitle": "Előbb mondja le az előfizetést",
+   "subBlockText": "Önnek automatikusan megújuló Premium-előfizetése van. A fiók törlése ezt nem mondja le: a Google Play tovább terhelné Önt. Mondja le az előfizetést a Google Playben, utána törölheti a fiókot.",
+   "delWillTitle": "Véglegesen törlődik:",
+   "delBookmarks": "Könyvjelzők",
+   "delWords": "Mentett szavak",
+   "delProgress": "Olvasási előrehaladás",
+   "delAiHistory": "MI-előzmények",
+   "delSubNote": "A Google Play-előfizetését ez nem mondja le.",
+   "subNextTitle": "Mi történik ezután:",
+   "subOpensPlay": "Megnyílik a Google Play",
+   "subWorksUntil": "A Premium az időszak végéig működik",
+   "subNoCharges": "Nincs újabb terhelés"
+  },
+  "onboarding": {
+   "lang": "NYELV",
+   "syncTitle": "Jelentkezzen be, és semmi sem vész el",
+   "syncText": "Könyvjelzők és szavak a felhőben, olvasási hely minden eszközön",
+   "premTitle": "Premium MI-vel",
+   "premText": "Bejelentkezés után érhető el",
+   "google": "Bejelentkezés Google-fiókkal",
+   "skip": "Kihagyás",
+   "terms": "A folytatással elfogadja a Feltételeket és az Adatvédelmi szabályzatot",
+   "soon": "A Google-bejelentkezés hamarosan elérhető lesz",
+   "netError": "Nincs internet. A nyelv nem töltődött le. Csatlakozzon, és próbálja újra",
+   "retry": "Újra",
+   "loading": "Nyelv betöltése…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "A nyelvi fájl nem található a GitHubon (404). Ellenőrizze a fiók nevét, hogy a tároló nyilvános-e, és hogy a fájlok a gyökerében vannak-e",
+   "failed": "A bejelentkezés nem sikerült. Próbálja újra"
+  },
+  "legal": {
+   "terms": "Feltételek",
+   "privacy": "Adatvédelem",
+   "offline": "A betöltés nem sikerült. Ellenőrizze az internetkapcsolatot, és próbálja újra."
+  },
+  "recite": {
+   "mode_voice": "Fejből",
+   "voiceTap": "Koppintson, és recitáljon",
+   "voiceListening": "Hallgatom",
+   "voiceLoading": "Modell betöltése…",
+   "voiceNoStt": "A beszédfelismerés nem érhető el. Töltse le lent a modellt.",
+   "voiceNoArabic": "Az arab hangbevitel nincs telepítve. Töltse le lent a modellt.",
+   "voiceMic": "Nincs hozzáférés a mikrofonhoz. Engedélyezze a telefon beállításaiban.",
+   "voiceLoad": "A felismerést nem sikerült elindítani. Próbálja újra.",
+   "voiceUseSystem": "Rendszerfelismerés használata",
+   "voiceErr": "Hiba",
+   "voiceDone": "Kész",
+   "tileErr": "hibák",
+   "tileTime": "idő",
+   "tileHints": "segítségek",
+   "repeat": "Ismétlés",
+   "asrLog": "Felismerési napló",
+   "asrCopy": "Másolás",
+   "modelTitle": "A recitálás pontos felismerése",
+   "modelSub": "Korán-modell, 60 MB. Internet nélkül is működik",
+   "modelDownload": "Letöltés",
+   "modelCancel": "Mégse",
+   "modelDelete": "Törlés",
+   "modelReady": "A modell telepítve",
+   "modelError": "A letöltés nem sikerült. Ellenőrizze a kapcsolatot",
+   "surahOf": "{n}. szúra a {t}-ből",
+   "pageOf": "{p}. oldal a {n}-ből",
+   "voiceNoNet": "Nincs internet. Töltse le a Korán-modellt a Beállításokban: internet nélkül is működik.",
+   "reciteClose": "Bezárás",
+   "hint_read": "Recitáljon hangosan",
+   "hint_readSub": "A szöveg rejtve van. A szavak akkor jelennek meg, amikor recitálja őket.",
+   "hint_hint": "Koppintson egy vers számára",
+   "hint_hintSub": "Segítség: a következő szó egy pillanatra megjelenik.",
+   "hint_err": "Hiba: a vers újra",
+   "hint_errSub": "A vers újra elrejtődik. Recitálja az elejétől.",
+   "hint_start": "Indítás"
+  },
+  "rate": {
+   "title": "Értékelje a 114 alkalmazást",
+   "cancel": "Mégse"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}
