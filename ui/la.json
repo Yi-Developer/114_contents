@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "la",
+ "groups": {
+  "app": {
+   "subtitle": "114 · VERBUM E VERBO",
+   "search": "Suram quaerere…",
+   "prev": "‹  Prior",
+   "next": "Sequens  ›",
+   "surah": "SURA",
+   "meaning": "Significatio",
+   "ayahs": "Versus",
+   "ayah": "Versus",
+   "settings": "Optiones",
+   "display": "Aspectus",
+   "showTranslation": "Translationem ostendere",
+   "showTranslit": "Transcriptionem ostendere",
+   "arFontSize": "Magnitudo litterarum Arabicarum",
+   "trFontSize": "Magnitudo litterarum translationis",
+   "translitSize": "Magnitudo transcriptionis",
+   "sidebarColor": "Color paginae surae",
+   "parchment": "Membrana",
+   "white": "Albus",
+   "dark": "Obscurus",
+   "wordAlign": "Verborum dispositio",
+   "center": "In medio",
+   "rtlAlign": "A dextra ad sinistram",
+   "appLang": "Lingua applicationis",
+   "langSoon": "Mox",
+   "arFont": "Typus litterarum surae",
+   "trFont": "Typus litterarum translationis",
+   "both": "Uterque",
+   "fullMeaning": "SIGNIFICATIO PLENA",
+   "noTranslation": "Translatio huius linguae postea addetur.",
+   "done": "Factum",
+   "notes": "Notae",
+   "noNotes": "Nullae adhuc notae",
+   "offlineTitle": "Translationes sine interreti",
+   "offlineHint": "Translationes verborum ex interreti onerantur. Eas deprome, ut sine interreti legas.",
+   "offlineDownload": "Depromere",
+   "offlineReady": "Depromptum · sine interreti praesto est",
+   "offlineDelete": "Delere",
+   "offlineUpdate": "Renovare",
+   "offlineError": "Depromptio non successit. Conexionem interretialem inspice.",
+   "langLoading": "Lingua oneratur…",
+   "wordsLoading": "Translatio oneratur…",
+   "wordsOffline": "Interrete deest: translationes verborum praesto non sunt. Eas in Optionibus deprome.",
+   "ayahOne": "versus",
+   "ayahFew": "versus",
+   "ayahMany": "versus",
+   "pluralRule": "none",
+   "contactDev": "Auctorem applicationis adire",
+   "emailCopied": "Inscriptio electronica exscripta est",
+   "downloadSize": "Magnitudo depromptionis",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mecca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Exscribere",
+   "audio": "Sonus",
+   "noteAdded": "Nota addita est",
+   "noteRemoved": "Nota remota est",
+   "copied": "Versus exscriptus est",
+   "audioSoon": "Sonus redditur",
+   "notReady": "Haec sura paratur",
+   "savedWords": "Verba servata",
+   "ayahBg": "Fundus versus",
+   "bg_white": "Albus",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Cinereus",
+   "bg_night": "Nox",
+   "bg_black": "Niger",
+   "allSurahs": "Omnes surae",
+   "bookmarks": "Signacula",
+   "wordSaved": "Verbum servatum est",
+   "saveWord": "Verbum servare",
+   "empty": "Nihil adhuc hic est",
+   "theme": "Thema",
+   "light": "Clarum",
+   "darkMode": "Obscurum",
+   "auto": "Sua sponte",
+   "close": "Claudere",
+   "bookmarkAdd": "Servare",
+   "unsaveWord": "Revocare",
+   "wordRemoved": "Verbum e servatis remotum est",
+   "readMode": "Modus legendi",
+   "whole": "Continuus",
+   "byPages": "Per paginas",
+   "quranFull": "Alcoranus totus",
+   "translationMode": "Translatio",
+   "mode": "Modus",
+   "pages": "Paginae",
+   "font": "Typus litterarum",
+   "reciter": "Recitator",
+   "bismillahTr": "In nomine Dei, Miseratoris, Misericordis",
+   "all": "Omnia",
+   "ready": "Paratae",
+   "withNotes": "Cum notis",
+   "juz": "Juz",
+   "continue": "Legere pergere",
+   "startReading": "Legere incipere",
+   "bookmarksLow": "Signacula",
+   "wordsInList": "Verba",
+   "readOf": "Lectum",
+   "preparing": "Paratur",
+   "home": "Domus",
+   "words": "Verba",
+   "subtitle": "Significationes verborum Sacri Alcorani",
+   "audioError": "Sonus onerari non potuit",
+   "aaDownloadQ": "Visne sonum omnium versuum huius recitatoris depromere? Multum spatii occupat.",
+   "aaDeleteQ": "Visne sonum versuum depromptum huius recitatoris delere?",
+   "aaError": "Sonus depromi non potuit. Conexionem inspice.",
+   "aaOffline": "sine interreti",
+   "copyWord": "Exscribere",
+   "copiedShort": "Exscriptum",
+   "showArExplain": "Explicatio Arabica",
+   "hintWord": "Verbum tange",
+   "hintWordSub": "Translatio et explicatio",
+   "hintAyah": "Numerum versus tange",
+   "hintAyahSub": "Signaculum, exscribere, sonus"
+  },
+  "ai_chat": {
+   "left": "Hodie {n} quaestiones restant",
+   "hint": "Rogare",
+   "choose": "Quid in hoc versu explicem?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Hunc versum secundum regulas tajwid examina: quae regulae occurrant, in quibus verbis, et quomodo recte legantur.",
+   "q_explain": "Significationem huius versus ex tafsir fide dignis explica et fontes nomina, quibus niteris.",
+   "c_explain": "Versum explicare",
+   "c_words": "Verbum e verbo",
+   "c_context": "Contextus",
+   "c_surah": "De hac sura",
+   "c_themes": "Argumenta praecipua",
+   "needPremium": "Adiutor IA pars Premium est",
+   "subscribe": "Subnotare",
+   "copy": "Exscribere",
+   "copied": "Exscriptum",
+   "error": "Responsum accipi non potuit. Quaeso iterum conare.",
+   "leftShort": "Restant: {n}",
+   "history": "Historia",
+   "backToChat": "Colloquium",
+   "newChat": "Colloquium novum",
+   "noChats": "Nulla adhuc colloquia servata",
+   "expand": "Tota quadra",
+   "collapse": "Contrahere",
+   "ayahWord": "versus"
+  },
+  "ai_history": {
+   "history": "Historia",
+   "bills": "Apochae",
+   "deleteAll": "Omnia delere",
+   "deleteAllText": "Visne totam rogationum historiam delere? Hoc revocari non potest.",
+   "emptyHistory": "Nullae adhuc rogationes IA",
+   "emptyBills": "Nullae adhuc solutiones",
+   "paid": "Solutum",
+   "managePlay": "In Google Play administrare"
+  },
+  "mp3": {
+   "reciters": "Recitatores",
+   "all": "Omnes",
+   "listen": "Suras audire",
+   "nowPlaying": "Nunc redditur",
+   "tapToListen": "MP3 surae",
+   "pickSurah": "Suram infra elige",
+   "notAvailable": "Apud hunc recitatorem deest",
+   "loading": "Recitatores onerantur…",
+   "loadError": "Recitatores onerari non potuerunt. Conexionem inspice.",
+   "playError": "Sonus reddi non potuit",
+   "retry": "Iterum conari",
+   "searchReciter": "Recitatorem quaerere",
+   "variants": "recitationes",
+   "shuffle": "Fortuito",
+   "repeat": "Suram iterare",
+   "download": "Depromere",
+   "downloadError": "Sura depromi non potuit",
+   "deleteDownload": "Visne suram depromptam ex hoc telephono removere?",
+   "delete": "Removere",
+   "cancel": "Rescindere",
+   "surahsShort": "surae",
+   "reciter": "Recitator",
+   "surahs": "Surae",
+   "downloadAllQ": "Visne omnes suras huius recitatoris depromere? Multum spatii occupant.",
+   "deleteAllQ": "Visne suras depromptas huius recitatoris delere?",
+   "size": "Magnitudo",
+   "allSurahsN": "Omnes surae",
+   "left": "Depromenda restant",
+   "sizeUnknown": "Magnitudo cognosci non potuit",
+   "noNet": "Conexio interretialis deest",
+   "noNetHint": "Sine interreti solae surae depromptae praesto sunt",
+   "more": "Plura"
+  },
+  "premium": {
+   "title": "Premium cum adiutore IA",
+   "perDay": "Quaestiones in diem",
+   "period": "TEMPUS",
+   "p_day": "Dies",
+   "p_week": "Hebdomas",
+   "p_2weeks": "2 hebdomades",
+   "p_month": "Mensis",
+   "p_6months": "6 menses",
+   "p_year": "Annus",
+   "per_week": "in hebdomadem",
+   "per_month": "in mensem",
+   "per_6months": "in 6 menses",
+   "per_year": "in annum",
+   "total": "Quaestiones universae {n} · {p} pro 100 quaestionibus",
+   "buy": "Pro {p} accipere",
+   "renew": "Sua sponte renovatur. Quolibet tempore in Google Play rescinde.",
+   "pending": "Solutio tractatur. Premium sua sponte accendetur.",
+   "notDone": "Emptio non perfecta est",
+   "forAccount": "Premium cum hac ratione coniungetur:",
+   "transferTitle": "Subnotatio in alia ratione est",
+   "transferText": "Haec subnotatio soluta est, sed cum alia ratione applicationis coniuncta. Visne Premium in rationem praesentem transferre? Adiutor IA in altera ratione exstinguetur.",
+   "transferYes": "Transferre",
+   "transferNo": "Rescindere",
+   "linkHere": "Cum hac ratione coniungere",
+   "subscribed": "Subnotatum",
+   "alreadyOwned": "Hoc consilium iam habes"
+  },
+  "profile": {
+   "signIn": "Inire",
+   "profile": "Persona",
+   "guestTitle": "Nondum inisti",
+   "guestText": "Ini, ut signacula et verba in nube serves et Premium cum IA reseres",
+   "localOnly": "Interim omnia in hoc telephono tantum servantur",
+   "linked": "Ratio Google coniuncta est",
+   "ofAyahs": "ex {n} versibus Alcorani",
+   "surahsDone": "Surae plenae: {n}",
+   "ayahsRead": "versus lecti",
+   "premText": "Mox veniet",
+   "aiTitle": "Adiutor IA",
+   "aiSub": "Explicationes et responsa de versibus et verbis",
+   "aiSoon": "Mox praesto erit",
+   "cancelSub": "Subnotationem rescindere",
+   "deleteProfile": "Personam delere",
+   "deleteQ": "Visne personam delere?",
+   "deleteText": "Ratio tua et omnia eius data (signacula, verba servata, progressus legendi et historia IA) ex servitro et ex hoc telephono delebuntur. Hoc revocari non potest.\n\nSubnotatio tua Google Play hoc modo non rescinditur.",
+   "cancelSubQ": "Visne subnotationem rescindere?",
+   "cancelSubText": "Google Play aperietur, ubi subnotationem rescindere potes. Premium et adiutor IA usque ad finem temporis soluti operabuntur.",
+   "keepSub": "Retinere",
+   "toCancel": "Ita, rescinde",
+   "cancel": "Retro",
+   "delete": "Delere",
+   "signOut": "Exire",
+   "subBlockTitle": "Primum subnotationem tuam rescinde",
+   "subBlockText": "Subnotationem Premium habes, quae sua sponte renovatur. Ratione deleta ea non rescinditur: Google Play pecuniam a te exigere perget. Subnotationem in Google Play rescinde, deinde rationem tuam delere poteris.",
+   "delWillTitle": "In perpetuum delebuntur:",
+   "delBookmarks": "Signacula",
+   "delWords": "Verba servata",
+   "delProgress": "Progressus legendi",
+   "delAiHistory": "Historia IA",
+   "delSubNote": "Subnotatio tua Google Play hoc modo non rescinditur.",
+   "subNextTitle": "Quid deinde fiet:",
+   "subOpensPlay": "Google Play aperietur",
+   "subWorksUntil": "Premium usque ad finem temporis operatur",
+   "subNoCharges": "Nullae novae exactiones"
+  },
+  "onboarding": {
+   "lang": "LINGUA",
+   "syncTitle": "Ini et omnia serva",
+   "syncText": "Signacula et verba in nube, locus legendi in omni instrumento",
+   "premTitle": "Premium cum IA",
+   "premText": "Post initum praesto est",
+   "google": "Per Google inire",
+   "skip": "Praeterire",
+   "terms": "Pergendo Condiciones et Normas de Secreto accipis",
+   "soon": "Initus per Google mox veniet",
+   "netError": "Interrete deest. Lingua deprompta non est. Conecte et iterum conare",
+   "retry": "Iterum conari",
+   "loading": "Lingua oneratur…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Plica linguae in GitHub non inventa est (404). Inspice nomen rationis, num repositorium publicum sit et num plicae in radice eius sint",
+   "failed": "Initus non successit. Quaeso iterum conare"
+  },
+  "legal": {
+   "terms": "Condiciones",
+   "privacy": "Secretum",
+   "offline": "Onerari non potuit. Conexionem interretialem inspice et iterum conare."
+  },
+  "recite": {
+   "mode_voice": "Memoriter recitare",
+   "voiceTap": "Tange et recita",
+   "voiceListening": "Ausculto",
+   "voiceLoading": "Exemplar oneratur…",
+   "voiceNoStt": "Agnitio sermonis praesto non est. Exemplar infra deprome.",
+   "voiceNoArabic": "Vox Arabica inserenda instructa non est. Exemplar infra deprome.",
+   "voiceMic": "Aditus ad microphonum deest. Eum in optionibus telephoni permitte.",
+   "voiceLoad": "Agnitio incipi non potuit. Quaeso iterum conare.",
+   "voiceUseSystem": "Agnitione systematis uti",
+   "voiceErr": "Error",
+   "voiceDone": "Factum",
+   "tileErr": "errores",
+   "tileTime": "tempus",
+   "tileHints": "indicia",
+   "repeat": "Repetitio",
+   "asrLog": "Acta agnitionis",
+   "asrCopy": "Exscribere",
+   "modelTitle": "Agnitio recitationis accurata",
+   "modelSub": "Exemplar Alcorani, 60 MB. Sine interreti operatur",
+   "modelDownload": "Depromere",
+   "modelCancel": "Rescindere",
+   "modelDelete": "Delere",
+   "modelReady": "Exemplar instructum est",
+   "modelError": "Depromptio non successit. Conexionem inspice",
+   "surahOf": "Sura {n} ex {t}",
+   "pageOf": "Pagina {p} ex {n}",
+   "voiceNoNet": "Interrete deest. Exemplar Alcorani in Optionibus deprome: sine interreti operatur.",
+   "reciteClose": "Claudere",
+   "hint_read": "Clara voce recita",
+   "hint_readSub": "Textus occultus est. Verba apparent, dum ea recitas.",
+   "hint_hint": "Numerum alicuius versus tange",
+   "hint_hintSub": "Indicium: verbum sequens ad momentum ostenditur.",
+   "hint_err": "Error: versus iterum",
+   "hint_errSub": "Versus iterum occultatur. Eum ab initio recita.",
+   "hint_start": "Incipere"
+  },
+  "rate": {
+   "title": "Applicationem 114 aestima",
+   "cancel": "Rescindere"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

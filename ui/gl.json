@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "gl",
+ "groups": {
+  "app": {
+   "subtitle": "114 · PALABRA POR PALABRA",
+   "search": "Buscar sura…",
+   "prev": "‹  Anterior",
+   "next": "Seguinte  ›",
+   "surah": "SURA",
+   "meaning": "Significado",
+   "ayahs": "Versículos",
+   "ayah": "Versículo",
+   "settings": "Axustes",
+   "display": "Visualización",
+   "showTranslation": "Amosar a tradución",
+   "showTranslit": "Amosar a transcrición",
+   "arFontSize": "Tamaño da letra árabe",
+   "trFontSize": "Tamaño da letra da tradución",
+   "translitSize": "Tamaño da transcrición",
+   "sidebarColor": "Cor da páxina da sura",
+   "parchment": "Pergamiño",
+   "white": "Branco",
+   "dark": "Escuro",
+   "wordAlign": "Aliñamento das palabras",
+   "center": "Centro",
+   "rtlAlign": "Da dereita á esquerda",
+   "appLang": "Idioma da aplicación",
+   "langSoon": "Proximamente",
+   "arFont": "Tipo de letra da sura",
+   "trFont": "Tipo de letra da tradución",
+   "both": "Ambos",
+   "fullMeaning": "SIGNIFICADO COMPLETO",
+   "noTranslation": "A tradución para este idioma engadirase máis adiante.",
+   "done": "Feito",
+   "notes": "Notas",
+   "noNotes": "Aínda non hai notas",
+   "offlineTitle": "Traducións sen conexión",
+   "offlineHint": "As traducións das palabras cárganse desde internet. Descárgaas para ler sen conexión.",
+   "offlineDownload": "Descargar",
+   "offlineReady": "Descargado · dispoñible sen conexión",
+   "offlineDelete": "Eliminar",
+   "offlineUpdate": "Actualizar",
+   "offlineError": "A descarga fallou. Comproba a túa conexión a internet.",
+   "langLoading": "Cargando o idioma…",
+   "wordsLoading": "Cargando a tradución…",
+   "wordsOffline": "Sen internet: as traducións das palabras non están dispoñibles. Descárgaas nos Axustes.",
+   "ayahOne": "versículo",
+   "ayahFew": "versículos",
+   "ayahMany": "versículos",
+   "pluralRule": "en",
+   "contactDev": "Contactar co desenvolvedor",
+   "emailCopied": "Enderezo de correo copiado",
+   "downloadSize": "Tamaño da descarga",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "A Meca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Copiar",
+   "audio": "Audio",
+   "noteAdded": "Nota engadida",
+   "noteRemoved": "Nota eliminada",
+   "copied": "Versículo copiado",
+   "audioSoon": "Reproducindo o audio",
+   "notReady": "Esta sura estase a preparar",
+   "savedWords": "Palabras gardadas",
+   "ayahBg": "Fondo do versículo",
+   "bg_white": "Branco",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Gris",
+   "bg_night": "Noite",
+   "bg_black": "Negro",
+   "allSurahs": "Todas as suras",
+   "bookmarks": "Marcadores",
+   "wordSaved": "Palabra gardada",
+   "saveWord": "Gardar a palabra",
+   "empty": "Aínda non hai nada aquí",
+   "theme": "Tema",
+   "light": "Claro",
+   "darkMode": "Escuro",
+   "auto": "Automático",
+   "close": "Pechar",
+   "bookmarkAdd": "Gardar",
+   "unsaveWord": "Desfacer",
+   "wordRemoved": "Palabra eliminada das gardadas",
+   "readMode": "Modo de lectura",
+   "whole": "Continuo",
+   "byPages": "Por páxinas",
+   "quranFull": "Corán completo",
+   "translationMode": "Tradución",
+   "mode": "Modo",
+   "pages": "Páxinas",
+   "font": "Tipo de letra",
+   "reciter": "Recitador",
+   "bismillahTr": "No nome de Deus, o Clemente, o Misericordioso",
+   "all": "Todas",
+   "ready": "Listas",
+   "withNotes": "Con notas",
+   "juz": "Juz",
+   "continue": "Seguir lendo",
+   "startReading": "Comezar a ler",
+   "bookmarksLow": "Marcadores",
+   "wordsInList": "Palabras",
+   "readOf": "Lido",
+   "preparing": "En preparación",
+   "home": "Inicio",
+   "words": "Palabras",
+   "subtitle": "Significados das palabras do Sagrado Corán",
+   "audioError": "Non se puido cargar o audio",
+   "aaDownloadQ": "Descargar o audio de todos os versículos deste recitador? Ocupa moito espazo.",
+   "aaDeleteQ": "Eliminar o audio dos versículos descargado deste recitador?",
+   "aaError": "Non se puido descargar o audio. Comproba a túa conexión.",
+   "aaOffline": "sen conexión",
+   "copyWord": "Copiar",
+   "copiedShort": "Copiado",
+   "showArExplain": "Explicación en árabe",
+   "hintWord": "Toca unha palabra",
+   "hintWordSub": "Tradución e explicación",
+   "hintAyah": "Toca o número do versículo",
+   "hintAyahSub": "Marcador, copiar, audio"
+  },
+  "ai_chat": {
+   "left": "Quedan {n} preguntas hoxe",
+   "hint": "Preguntar",
+   "choose": "Que debo explicar neste versículo?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analiza este versículo segundo as regras do tajwid: que regras aparecen, en que palabras e como se len correctamente.",
+   "q_explain": "Explica o significado deste versículo baseándote en tafsires fiables e indica as fontes nas que te apoias.",
+   "c_explain": "Explicar o versículo",
+   "c_words": "Palabra por palabra",
+   "c_context": "Contexto",
+   "c_surah": "Sobre esta sura",
+   "c_themes": "Temas principais",
+   "needPremium": "O asistente de IA forma parte de Premium",
+   "subscribe": "Subscribirse",
+   "copy": "Copiar",
+   "copied": "Copiado",
+   "error": "Non se puido obter resposta. Téntao de novo.",
+   "leftShort": "Quedan: {n}",
+   "history": "Historial",
+   "backToChat": "Conversa",
+   "newChat": "Nova conversa",
+   "noChats": "Aínda non hai conversas gardadas",
+   "expand": "Pantalla completa",
+   "collapse": "Contraer",
+   "ayahWord": "versículo"
+  },
+  "ai_history": {
+   "history": "Historial",
+   "bills": "Recibos",
+   "deleteAll": "Eliminar todo",
+   "deleteAllText": "Eliminar todo o historial de consultas? Isto non se pode desfacer.",
+   "emptyHistory": "Aínda non hai consultas á IA",
+   "emptyBills": "Aínda non hai pagamentos",
+   "paid": "Pagado",
+   "managePlay": "Xestionar en Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitadores",
+   "all": "Todos",
+   "listen": "Escoitar suras",
+   "nowPlaying": "Soando agora",
+   "tapToListen": "MP3 da sura",
+   "pickSurah": "Escolle unha sura abaixo",
+   "notAvailable": "Este recitador non a ten",
+   "loading": "Cargando os recitadores…",
+   "loadError": "Non se puideron cargar os recitadores. Comproba a túa conexión.",
+   "playError": "Non se puido reproducir o audio",
+   "retry": "Tentar de novo",
+   "searchReciter": "Buscar recitador",
+   "variants": "recitacións",
+   "shuffle": "Aleatorio",
+   "repeat": "Repetir a sura",
+   "download": "Descargar",
+   "downloadError": "Non se puido descargar a sura",
+   "deleteDownload": "Quitar deste teléfono a sura descargada?",
+   "delete": "Quitar",
+   "cancel": "Cancelar",
+   "surahsShort": "suras",
+   "reciter": "Recitador",
+   "surahs": "Suras",
+   "downloadAllQ": "Descargar todas as suras deste recitador? Ocupa moito espazo.",
+   "deleteAllQ": "Eliminar as suras descargadas deste recitador?",
+   "size": "Tamaño",
+   "allSurahsN": "Todas as suras",
+   "left": "Queda por descargar",
+   "sizeUnknown": "Non se puido obter o tamaño",
+   "noNet": "Sen conexión a internet",
+   "noNetHint": "Sen conexión só están dispoñibles as suras descargadas",
+   "more": "Máis"
+  },
+  "premium": {
+   "title": "Premium con asistente de IA",
+   "perDay": "Preguntas ao día",
+   "period": "PERÍODO",
+   "p_day": "Día",
+   "p_week": "Semana",
+   "p_2weeks": "2 semanas",
+   "p_month": "Mes",
+   "p_6months": "6 meses",
+   "p_year": "Ano",
+   "per_week": "á semana",
+   "per_month": "ao mes",
+   "per_6months": "cada 6 meses",
+   "per_year": "ao ano",
+   "total": "{n} preguntas en total · {p} por 100 preguntas",
+   "buy": "Conseguir por {p}",
+   "renew": "Renóvase automaticamente. Cancela cando queiras en Google Play.",
+   "pending": "O pagamento estase a procesar. Premium activarase automaticamente.",
+   "notDone": "Compra non completada",
+   "forAccount": "Premium vincularase á conta:",
+   "transferTitle": "A subscrición está noutra conta",
+   "transferText": "Esta subscrición está pagada, pero vinculada a outra conta da aplicación. Pasar Premium á conta actual? Na outra conta desactivarase o asistente de IA.",
+   "transferYes": "Pasar",
+   "transferNo": "Cancelar",
+   "linkHere": "Vincular a esta conta",
+   "subscribed": "Subscrito",
+   "alreadyOwned": "Xa tes este plan"
+  },
+  "profile": {
+   "signIn": "Iniciar sesión",
+   "profile": "Perfil",
+   "guestTitle": "Non iniciaches sesión",
+   "guestText": "Inicia sesión para gardar marcadores e palabras na nube e desbloquear Premium con IA",
+   "localOnly": "Polo de agora todo se garda só neste teléfono",
+   "linked": "Conta de Google conectada",
+   "ofAyahs": "de {n} versículos do Corán",
+   "surahsDone": "Suras completas: {n}",
+   "ayahsRead": "versículos lidos",
+   "premText": "Proximamente",
+   "aiTitle": "Asistente de IA",
+   "aiSub": "Explicacións e respostas sobre versículos e palabras",
+   "aiSoon": "Dispoñible proximamente",
+   "cancelSub": "Cancelar a subscrición",
+   "deleteProfile": "Eliminar o perfil",
+   "deleteQ": "Eliminar o perfil?",
+   "deleteText": "A túa conta e todos os seus datos (marcadores, palabras gardadas, progreso de lectura e historial de IA) eliminaranse do servidor e deste teléfono. Isto non se pode desfacer.\n\nA túa subscrición de Google Play non se cancela con isto.",
+   "cancelSubQ": "Cancelar a subscrición?",
+   "cancelSubText": "Abrirase Google Play, onde podes cancelar a subscrición. Premium e o asistente de IA funcionarán ata o final do período pagado.",
+   "keepSub": "Manter",
+   "toCancel": "Si, cancelar",
+   "cancel": "Volver",
+   "delete": "Eliminar",
+   "signOut": "Pechar sesión",
+   "subBlockTitle": "Cancela primeiro a túa subscrición",
+   "subBlockText": "Tes unha subscrición Premium que se renova automaticamente. Eliminar a conta non a cancela: Google Play seguiría cobrándoche. Cancela a subscrición en Google Play e despois poderás eliminar a túa conta.",
+   "delWillTitle": "Eliminarase para sempre:",
+   "delBookmarks": "Marcadores",
+   "delWords": "Palabras gardadas",
+   "delProgress": "Progreso de lectura",
+   "delAiHistory": "Historial de IA",
+   "delSubNote": "A túa subscrición de Google Play non se cancela con isto.",
+   "subNextTitle": "Que pasa despois:",
+   "subOpensPlay": "Abrirase Google Play",
+   "subWorksUntil": "Premium funciona ata o final do período",
+   "subNoCharges": "Sen novos cargos"
+  },
+  "onboarding": {
+   "lang": "IDIOMA",
+   "syncTitle": "Inicia sesión e non perdas nada",
+   "syncText": "Marcadores e palabras na nube, punto de lectura en todos os dispositivos",
+   "premTitle": "Premium con IA",
+   "premText": "Dispoñible despois de iniciar sesión",
+   "google": "Iniciar sesión con Google",
+   "skip": "Omitir",
+   "terms": "Ao continuar aceptas os Termos e a Política de privacidade",
+   "soon": "O inicio de sesión con Google chegará proximamente",
+   "netError": "Sen internet. O idioma non se descargou. Conéctate e téntao de novo",
+   "retry": "Tentar de novo",
+   "loading": "Cargando o idioma…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Non se atopou o ficheiro do idioma en GitHub (404). Comproba o nome da conta, que o repositorio sexa público e que os ficheiros estean na súa raíz",
+   "failed": "Fallou o inicio de sesión. Téntao de novo"
+  },
+  "legal": {
+   "terms": "Termos",
+   "privacy": "Privacidade",
+   "offline": "Non se puido cargar. Comproba a túa conexión a internet e téntao de novo."
+  },
+  "recite": {
+   "mode_voice": "De memoria",
+   "voiceTap": "Toca e recita",
+   "voiceListening": "Escoitando",
+   "voiceLoading": "Cargando o modelo…",
+   "voiceNoStt": "O recoñecemento de voz non está dispoñible. Descarga o modelo abaixo.",
+   "voiceNoArabic": "A entrada de voz en árabe non está instalada. Descarga o modelo abaixo.",
+   "voiceMic": "Sen acceso ao micrófono. Permíteo nos axustes do teléfono.",
+   "voiceLoad": "Non se puido iniciar o recoñecemento. Téntao de novo.",
+   "voiceUseSystem": "Usar o recoñecemento do sistema",
+   "voiceErr": "Erro",
+   "voiceDone": "Feito",
+   "tileErr": "erros",
+   "tileTime": "tempo",
+   "tileHints": "pistas",
+   "repeat": "Repasar",
+   "asrLog": "Rexistro do recoñecemento",
+   "asrCopy": "Copiar",
+   "modelTitle": "Recoñecemento preciso da recitación",
+   "modelSub": "Modelo do Corán, 60 MB. Funciona sen conexión",
+   "modelDownload": "Descargar",
+   "modelCancel": "Cancelar",
+   "modelDelete": "Eliminar",
+   "modelReady": "Modelo instalado",
+   "modelError": "A descarga fallou. Comproba a túa conexión",
+   "surahOf": "Sura {n} de {t}",
+   "pageOf": "Páxina {p} de {n}",
+   "voiceNoNet": "Sen internet. Descarga o modelo do Corán nos Axustes: funciona sen conexión.",
+   "reciteClose": "Pechar",
+   "hint_read": "Recita en voz alta",
+   "hint_readSub": "O texto está oculto. As palabras aparecen a medida que as recitas.",
+   "hint_hint": "Toca o número dun versículo",
+   "hint_hintSub": "Unha pista: a palabra seguinte amósase un instante.",
+   "hint_err": "Erro: o versículo outra vez",
+   "hint_errSub": "O versículo ocúltase de novo. Recítao desde o principio.",
+   "hint_start": "Comezar"
+  },
+  "rate": {
+   "title": "Valora a aplicación 114",
+   "cancel": "Cancelar"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

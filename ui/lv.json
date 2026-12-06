@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "lv",
+ "groups": {
+  "app": {
+   "subtitle": "114 · VĀRDU PA VĀRDAM",
+   "search": "Meklēt sūru…",
+   "prev": "‹  Iepriekšējā",
+   "next": "Nākamā  ›",
+   "surah": "SŪRA",
+   "meaning": "Nozīme",
+   "ayahs": "Panti",
+   "ayah": "Pants",
+   "settings": "Iestatījumi",
+   "display": "Attēlojums",
+   "showTranslation": "Rādīt tulkojumu",
+   "showTranslit": "Rādīt transkripciju",
+   "arFontSize": "Arābu fonta lielums",
+   "trFontSize": "Tulkojuma fonta lielums",
+   "translitSize": "Transkripcijas lielums",
+   "sidebarColor": "Sūras lapas krāsa",
+   "parchment": "Pergaments",
+   "white": "Balta",
+   "dark": "Tumša",
+   "wordAlign": "Vārdu līdzināšana",
+   "center": "Centrā",
+   "rtlAlign": "No labās uz kreiso",
+   "appLang": "Lietotnes valoda",
+   "langSoon": "Drīzumā",
+   "arFont": "Sūras fonts",
+   "trFont": "Tulkojuma fonts",
+   "both": "Abi",
+   "fullMeaning": "PILNA NOZĪME",
+   "noTranslation": "Tulkojums šai valodai tiks pievienots vēlāk.",
+   "done": "Gatavs",
+   "notes": "Piezīmes",
+   "noNotes": "Piezīmju vēl nav",
+   "offlineTitle": "Bezsaistes tulkojumi",
+   "offlineHint": "Vārdu tulkojumi tiek ielādēti no interneta. Lejupielādējiet tos, lai lasītu bez interneta.",
+   "offlineDownload": "Lejupielādēt",
+   "offlineReady": "Lejupielādēts · pieejams bez interneta",
+   "offlineDelete": "Dzēst",
+   "offlineUpdate": "Atjaunināt",
+   "offlineError": "Lejupielāde neizdevās. Pārbaudiet interneta savienojumu.",
+   "langLoading": "Ielādē valodu…",
+   "wordsLoading": "Ielādē tulkojumu…",
+   "wordsOffline": "Nav interneta: vārdu tulkojumi nav pieejami. Lejupielādējiet tos Iestatījumos.",
+   "ayahOne": "pants",
+   "ayahFew": "panti",
+   "ayahMany": "pantu",
+   "pluralRule": "lt",
+   "contactDev": "Sazināties ar izstrādātāju",
+   "emailCopied": "E-pasta adrese nokopēta",
+   "downloadSize": "Lejupielādes lielums",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medīna"
+  },
+  "reader": {
+   "note": "Piezīme",
+   "copy": "Kopēt",
+   "audio": "Audio",
+   "noteAdded": "Piezīme pievienota",
+   "noteRemoved": "Piezīme noņemta",
+   "copied": "Pants nokopēts",
+   "audioSoon": "Tiek atskaņots audio",
+   "notReady": "Šī sūra tiek gatavota",
+   "savedWords": "Saglabātie vārdi",
+   "ayahBg": "Panta fons",
+   "bg_white": "Balts",
+   "bg_sepia": "Sēpija",
+   "bg_grey": "Pelēks",
+   "bg_night": "Nakts",
+   "bg_black": "Melns",
+   "allSurahs": "Visas sūras",
+   "bookmarks": "Grāmatzīmes",
+   "wordSaved": "Vārds saglabāts",
+   "saveWord": "Saglabāt vārdu",
+   "empty": "Šeit vēl nekā nav",
+   "theme": "Motīvs",
+   "light": "Gaišs",
+   "darkMode": "Tumšs",
+   "auto": "Automātiski",
+   "close": "Aizvērt",
+   "bookmarkAdd": "Saglabāt",
+   "unsaveWord": "Atsaukt",
+   "wordRemoved": "Vārds noņemts no saglabātajiem",
+   "readMode": "Lasīšanas režīms",
+   "whole": "Nepārtraukti",
+   "byPages": "Pa lappusēm",
+   "quranFull": "Viss Korāns",
+   "translationMode": "Tulkojums",
+   "mode": "Režīms",
+   "pages": "Lappuses",
+   "font": "Fonts",
+   "reciter": "Recitētājs",
+   "bismillahTr": "Dieva, Žēlsirdīgā, Žēlīgā vārdā",
+   "all": "Visas",
+   "ready": "Gatavas",
+   "withNotes": "Ar piezīmēm",
+   "juz": "Džuz",
+   "continue": "Turpināt lasīt",
+   "startReading": "Sākt lasīt",
+   "bookmarksLow": "Grāmatzīmes",
+   "wordsInList": "Vārdi",
+   "readOf": "Izlasīts",
+   "preparing": "Tiek gatavots",
+   "home": "Sākums",
+   "words": "Vārdi",
+   "subtitle": "Svētā Korāna vārdu nozīmes",
+   "audioError": "Neizdevās ielādēt audio",
+   "aaDownloadQ": "Vai lejupielādēt šī recitētāja visu pantu audio? Tas aizņem daudz vietas.",
+   "aaDeleteQ": "Vai dzēst šī recitētāja lejupielādēto pantu audio?",
+   "aaError": "Neizdevās lejupielādēt audio. Pārbaudiet savienojumu.",
+   "aaOffline": "bezsaistē",
+   "copyWord": "Kopēt",
+   "copiedShort": "Nokopēts",
+   "showArExplain": "Skaidrojums arābu valodā",
+   "hintWord": "Pieskarieties vārdam",
+   "hintWordSub": "Tulkojums un skaidrojums",
+   "hintAyah": "Pieskarieties panta numuram",
+   "hintAyahSub": "Grāmatzīme, kopēšana, audio"
+  },
+  "ai_chat": {
+   "left": "Šodien atlikuši jautājumi: {n}",
+   "hint": "Jautāt",
+   "choose": "Ko izskaidrot šajā pantā?",
+   "c_tafsir": "Tafsīrs",
+   "c_tajwid": "Tadžvīds",
+   "q_tajwid": "Analizē šo pantu pēc tadžvīda noteikumiem: kādi noteikumi sastopami, kuros vārdos un kā tos pareizi lasīt.",
+   "q_explain": "Izskaidro šī panta nozīmi, balstoties uz uzticamiem tafsīriem, un nosauc avotus, uz kuriem atsaucies.",
+   "c_explain": "Izskaidrot pantu",
+   "c_words": "Vārdu pa vārdam",
+   "c_context": "Konteksts",
+   "c_surah": "Par šo sūru",
+   "c_themes": "Galvenās tēmas",
+   "needPremium": "MI palīgs ietilpst Premium",
+   "subscribe": "Abonēt",
+   "copy": "Kopēt",
+   "copied": "Nokopēts",
+   "error": "Neizdevās saņemt atbildi. Mēģiniet vēlreiz.",
+   "leftShort": "Atlikuši: {n}",
+   "history": "Vēsture",
+   "backToChat": "Tērzēšana",
+   "newChat": "Jauna tērzēšana",
+   "noChats": "Saglabātu tērzēšanu vēl nav",
+   "expand": "Pilnekrāns",
+   "collapse": "Sakļaut",
+   "ayahWord": "pants"
+  },
+  "ai_history": {
+   "history": "Vēsture",
+   "bills": "Čeki",
+   "deleteAll": "Dzēst visu",
+   "deleteAllText": "Vai dzēst visu pieprasījumu vēsturi? To nevar atsaukt.",
+   "emptyHistory": "MI pieprasījumu vēl nav",
+   "emptyBills": "Maksājumu vēl nav",
+   "paid": "Apmaksāts",
+   "managePlay": "Pārvaldīt Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitētāji",
+   "all": "Visi",
+   "listen": "Klausīties sūras",
+   "nowPlaying": "Pašlaik atskaņo",
+   "tapToListen": "Sūras MP3",
+   "pickSurah": "Izvēlieties sūru zemāk",
+   "notAvailable": "Šim recitētājam nav",
+   "loading": "Ielādē recitētājus…",
+   "loadError": "Neizdevās ielādēt recitētājus. Pārbaudiet savienojumu.",
+   "playError": "Neizdevās atskaņot audio",
+   "retry": "Mēģināt vēlreiz",
+   "searchReciter": "Meklēt recitētāju",
+   "variants": "recitācijas",
+   "shuffle": "Jauktā secībā",
+   "repeat": "Atkārtot sūru",
+   "download": "Lejupielādēt",
+   "downloadError": "Neizdevās lejupielādēt sūru",
+   "deleteDownload": "Vai noņemt lejupielādēto sūru no šī tālruņa?",
+   "delete": "Noņemt",
+   "cancel": "Atcelt",
+   "surahsShort": "sūras",
+   "reciter": "Recitētājs",
+   "surahs": "Sūras",
+   "downloadAllQ": "Vai lejupielādēt visas šī recitētāja sūras? Tas aizņem daudz vietas.",
+   "deleteAllQ": "Vai dzēst šī recitētāja lejupielādētās sūras?",
+   "size": "Lielums",
+   "allSurahsN": "Visas sūras",
+   "left": "Atlicis lejupielādēt",
+   "sizeUnknown": "Neizdevās noteikt lielumu",
+   "noNet": "Nav interneta savienojuma",
+   "noNetHint": "Bez interneta pieejamas tikai lejupielādētās sūras",
+   "more": "Vairāk"
+  },
+  "premium": {
+   "title": "Premium ar MI palīgu",
+   "perDay": "Jautājumi dienā",
+   "period": "PERIODS",
+   "p_day": "Diena",
+   "p_week": "Nedēļa",
+   "p_2weeks": "2 nedēļas",
+   "p_month": "Mēnesis",
+   "p_6months": "6 mēneši",
+   "p_year": "Gads",
+   "per_week": "nedēļā",
+   "per_month": "mēnesī",
+   "per_6months": "6 mēnešos",
+   "per_year": "gadā",
+   "total": "Kopā jautājumu: {n} · {p} par 100 jautājumiem",
+   "buy": "Iegūt par {p}",
+   "renew": "Atjaunojas automātiski. Atcelt var jebkurā laikā Google Play.",
+   "pending": "Maksājums tiek apstrādāts. Premium ieslēgsies automātiski.",
+   "notDone": "Pirkums nav pabeigts",
+   "forAccount": "Premium tiks piesaistīts kontam:",
+   "transferTitle": "Abonements ir citā kontā",
+   "transferText": "Šis abonements ir apmaksāts, taču piesaistīts citam lietotnes kontam. Vai pārcelt Premium uz pašreizējo kontu? Otrā kontā MI palīgs tiks izslēgts.",
+   "transferYes": "Pārcelt",
+   "transferNo": "Atcelt",
+   "linkHere": "Piesaistīt šim kontam",
+   "subscribed": "Abonēts",
+   "alreadyOwned": "Jums jau ir šis plāns"
+  },
+  "profile": {
+   "signIn": "Pierakstīties",
+   "profile": "Profils",
+   "guestTitle": "Jūs neesat pierakstījies",
+   "guestText": "Pierakstieties, lai glabātu grāmatzīmes un vārdus mākonī un atbloķētu Premium ar MI",
+   "localOnly": "Pagaidām viss tiek glabāts tikai šajā tālrunī",
+   "linked": "Google konts pievienots",
+   "ofAyahs": "no {n} Korāna pantiem",
+   "surahsDone": "Pilnas sūras: {n}",
+   "ayahsRead": "panti izlasīti",
+   "premText": "Drīzumā",
+   "aiTitle": "MI palīgs",
+   "aiSub": "Skaidrojumi un atbildes par pantiem un vārdiem",
+   "aiSoon": "Drīz būs pieejams",
+   "cancelSub": "Atcelt abonementu",
+   "deleteProfile": "Dzēst profilu",
+   "deleteQ": "Vai dzēst profilu?",
+   "deleteText": "Jūsu konts un visi tā dati (grāmatzīmes, saglabātie vārdi, lasīšanas progress un MI vēsture) tiks dzēsti no servera un no šī tālruņa. To nevar atsaukt.\n\nJūsu Google Play abonements ar to netiek atcelts.",
+   "cancelSubQ": "Vai atcelt abonementu?",
+   "cancelSubText": "Atvērsies Google Play, kur varēsiet atcelt abonementu. Premium un MI palīgs darbosies līdz apmaksātā perioda beigām.",
+   "keepSub": "Paturēt",
+   "toCancel": "Jā, atcelt",
+   "cancel": "Atpakaļ",
+   "delete": "Dzēst",
+   "signOut": "Izrakstīties",
+   "subBlockTitle": "Vispirms atceliet abonementu",
+   "subBlockText": "Jums ir Premium abonements, kas atjaunojas automātiski. Konta dzēšana to neatceļ: Google Play turpinātu iekasēt maksu. Atceliet abonementu Google Play, pēc tam varēsiet dzēst kontu.",
+   "delWillTitle": "Tiks dzēsts uz visiem laikiem:",
+   "delBookmarks": "Grāmatzīmes",
+   "delWords": "Saglabātie vārdi",
+   "delProgress": "Lasīšanas progress",
+   "delAiHistory": "MI vēsture",
+   "delSubNote": "Jūsu Google Play abonements ar to netiek atcelts.",
+   "subNextTitle": "Kas notiks tālāk:",
+   "subOpensPlay": "Atvērsies Google Play",
+   "subWorksUntil": "Premium darbojas līdz perioda beigām",
+   "subNoCharges": "Jaunu maksājumu nebūs"
+  },
+  "onboarding": {
+   "lang": "VALODA",
+   "syncTitle": "Pierakstieties, un nekas nepazudīs",
+   "syncText": "Grāmatzīmes un vārdi mākonī, lasīšanas vieta visās ierīcēs",
+   "premTitle": "Premium ar MI",
+   "premText": "Pieejams pēc pierakstīšanās",
+   "google": "Pierakstīties ar Google",
+   "skip": "Izlaist",
+   "terms": "Turpinot jūs piekrītat Noteikumiem un Privātuma politikai",
+   "soon": "Pierakstīšanās ar Google drīz būs pieejama",
+   "netError": "Nav interneta. Valoda nav lejupielādēta. Izveidojiet savienojumu un mēģiniet vēlreiz",
+   "retry": "Mēģināt vēlreiz",
+   "loading": "Ielādē valodu…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Valodas fails nav atrasts vietnē GitHub (404). Pārbaudiet konta nosaukumu, vai repozitorijs ir publisks un vai faili atrodas tā saknē",
+   "failed": "Neizdevās pierakstīties. Mēģiniet vēlreiz"
+  },
+  "legal": {
+   "terms": "Noteikumi",
+   "privacy": "Privātums",
+   "offline": "Neizdevās ielādēt. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz."
+  },
+  "recite": {
+   "mode_voice": "No galvas",
+   "voiceTap": "Pieskarieties un recitējiet",
+   "voiceListening": "Klausos",
+   "voiceLoading": "Ielādē modeli…",
+   "voiceNoStt": "Runas atpazīšana nav pieejama. Lejupielādējiet modeli zemāk.",
+   "voiceNoArabic": "Arābu balss ievade nav instalēta. Lejupielādējiet modeli zemāk.",
+   "voiceMic": "Nav piekļuves mikrofonam. Atļaujiet to tālruņa iestatījumos.",
+   "voiceLoad": "Neizdevās palaist atpazīšanu. Mēģiniet vēlreiz.",
+   "voiceUseSystem": "Izmantot sistēmas atpazīšanu",
+   "voiceErr": "Kļūda",
+   "voiceDone": "Izlasīts",
+   "tileErr": "kļūdas",
+   "tileTime": "laiks",
+   "tileHints": "padomi",
+   "repeat": "Atkārtot",
+   "asrLog": "Atpazīšanas žurnāls",
+   "asrCopy": "Kopēt",
+   "modelTitle": "Precīza recitācijas atpazīšana",
+   "modelSub": "Korāna modelis, 60 MB. Darbojas bez interneta",
+   "modelDownload": "Lejupielādēt",
+   "modelCancel": "Atcelt",
+   "modelDelete": "Dzēst",
+   "modelReady": "Modelis instalēts",
+   "modelError": "Lejupielāde neizdevās. Pārbaudiet savienojumu",
+   "surahOf": "Sūra {n} no {t}",
+   "pageOf": "Lappuse {p} no {n}",
+   "voiceNoNet": "Nav interneta. Lejupielādējiet Korāna modeli Iestatījumos: tas darbojas bez interneta.",
+   "reciteClose": "Aizvērt",
+   "hint_read": "Recitējiet skaļi",
+   "hint_readSub": "Teksts ir paslēpts. Vārdi parādās, kad tos recitējat.",
+   "hint_hint": "Pieskarieties panta numuram",
+   "hint_hintSub": "Padoms: nākamais vārds uz mirkli tiek parādīts.",
+   "hint_err": "Kļūda: pants no sākuma",
+   "hint_errSub": "Pants atkal tiek paslēpts. Recitējiet to no sākuma.",
+   "hint_start": "Sākt"
+  },
+  "rate": {
+   "title": "Novērtējiet lietotni 114",
+   "cancel": "Atcelt"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

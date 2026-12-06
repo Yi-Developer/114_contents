@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ko",
+ "groups": {
+  "app": {
+   "subtitle": "114 · 단어별 해설",
+   "search": "수라 검색…",
+   "prev": "‹  이전",
+   "next": "다음  ›",
+   "surah": "수라",
+   "meaning": "의미",
+   "ayahs": "절 수",
+   "ayah": "절",
+   "settings": "설정",
+   "display": "표시",
+   "showTranslation": "번역 표시",
+   "showTranslit": "발음 표기 표시",
+   "arFontSize": "아랍어 글자 크기",
+   "trFontSize": "번역 글자 크기",
+   "translitSize": "발음 표기 크기",
+   "sidebarColor": "수라 페이지 색상",
+   "parchment": "양피지",
+   "white": "흰색",
+   "dark": "어둡게",
+   "wordAlign": "단어 정렬",
+   "center": "가운데",
+   "rtlAlign": "오른쪽에서 왼쪽",
+   "appLang": "앱 언어",
+   "langSoon": "출시 예정",
+   "arFont": "수라 글꼴",
+   "trFont": "번역 글꼴",
+   "both": "둘 다",
+   "fullMeaning": "전체 의미",
+   "noTranslation": "이 언어의 번역은 나중에 추가됩니다.",
+   "done": "완료",
+   "notes": "메모",
+   "noNotes": "아직 메모가 없습니다",
+   "offlineTitle": "오프라인 번역",
+   "offlineHint": "단어 번역은 인터넷에서 불러옵니다. 다운로드하면 오프라인으로 읽을 수 있습니다.",
+   "offlineDownload": "다운로드",
+   "offlineReady": "다운로드됨 · 오프라인 사용 가능",
+   "offlineDelete": "삭제",
+   "offlineUpdate": "업데이트",
+   "offlineError": "다운로드하지 못했습니다. 인터넷 연결을 확인하세요.",
+   "langLoading": "언어 불러오는 중…",
+   "wordsLoading": "번역 불러오는 중…",
+   "wordsOffline": "인터넷 없음: 단어 번역을 사용할 수 없습니다. 설정에서 다운로드하세요.",
+   "ayahOne": "절",
+   "ayahFew": "절",
+   "ayahMany": "절",
+   "pluralRule": "none",
+   "contactDev": "개발자에게 문의",
+   "emailCopied": "이메일을 복사했습니다",
+   "downloadSize": "다운로드 크기",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "메카",
+   "Мединская": "메디나"
+  },
+  "reader": {
+   "note": "메모",
+   "copy": "복사",
+   "audio": "오디오",
+   "noteAdded": "메모를 추가했습니다",
+   "noteRemoved": "메모를 삭제했습니다",
+   "copied": "절을 복사했습니다",
+   "audioSoon": "오디오 재생 중",
+   "notReady": "이 수라는 준비 중입니다",
+   "savedWords": "저장한 단어",
+   "ayahBg": "절 배경",
+   "bg_white": "흰색",
+   "bg_sepia": "세피아",
+   "bg_grey": "회색",
+   "bg_night": "밤",
+   "bg_black": "검정",
+   "allSurahs": "모든 수라",
+   "bookmarks": "북마크",
+   "wordSaved": "단어를 저장했습니다",
+   "saveWord": "단어 저장",
+   "empty": "아직 아무것도 없습니다",
+   "theme": "테마",
+   "light": "밝게",
+   "darkMode": "어둡게",
+   "auto": "자동",
+   "close": "닫기",
+   "bookmarkAdd": "저장",
+   "unsaveWord": "실행 취소",
+   "wordRemoved": "저장한 단어에서 삭제했습니다",
+   "readMode": "읽기 모드",
+   "whole": "이어서",
+   "byPages": "페이지별",
+   "quranFull": "꾸란 전체",
+   "translationMode": "번역",
+   "mode": "모드",
+   "pages": "페이지",
+   "font": "글꼴",
+   "reciter": "낭송자",
+   "bismillahTr": "자비로우시고 자애로우신 알라의 이름으로",
+   "all": "전체",
+   "ready": "준비됨",
+   "withNotes": "메모 있음",
+   "juz": "주즈",
+   "continue": "이어서 읽기",
+   "startReading": "읽기 시작",
+   "bookmarksLow": "북마크",
+   "wordsInList": "단어",
+   "readOf": "읽음",
+   "preparing": "준비 중",
+   "home": "홈",
+   "words": "단어",
+   "subtitle": "성 꾸란 단어의 의미",
+   "audioError": "오디오를 불러오지 못했습니다",
+   "aaDownloadQ": "이 낭송자의 모든 절 오디오를 다운로드할까요? 저장 공간을 많이 차지합니다.",
+   "aaDeleteQ": "이 낭송자의 다운로드한 절 오디오를 삭제할까요?",
+   "aaError": "오디오를 다운로드하지 못했습니다. 연결을 확인하세요.",
+   "aaOffline": "오프라인",
+   "copyWord": "복사",
+   "copiedShort": "복사됨",
+   "showArExplain": "아랍어 해설",
+   "hintWord": "단어를 누르세요",
+   "hintWordSub": "번역과 해설",
+   "hintAyah": "절 번호를 누르세요",
+   "hintAyahSub": "북마크, 복사, 오디오"
+  },
+  "ai_chat": {
+   "left": "오늘 남은 질문: {n}",
+   "hint": "질문하기",
+   "choose": "이 절에서 무엇을 설명할까요?",
+   "c_tafsir": "타프시르",
+   "c_tajwid": "타즈위드",
+   "q_tajwid": "이 절을 타즈위드 규칙에 따라 분석해 주세요. 어떤 규칙이 어느 단어에 나타나는지, 어떻게 올바르게 읽는지 알려 주세요.",
+   "q_explain": "신뢰할 수 있는 타프시르를 바탕으로 이 절의 의미를 설명하고, 근거로 삼은 출처를 밝혀 주세요.",
+   "c_explain": "절 설명",
+   "c_words": "단어별",
+   "c_context": "맥락",
+   "c_surah": "이 수라에 대해",
+   "c_themes": "주요 주제",
+   "needPremium": "AI 도우미는 프리미엄에 포함됩니다",
+   "subscribe": "구독",
+   "copy": "복사",
+   "copied": "복사됨",
+   "error": "답변을 받지 못했습니다. 다시 시도하세요.",
+   "leftShort": "남음: {n}",
+   "history": "기록",
+   "backToChat": "채팅",
+   "newChat": "새 채팅",
+   "noChats": "아직 저장된 채팅이 없습니다",
+   "expand": "전체 화면",
+   "collapse": "접기",
+   "ayahWord": "절"
+  },
+  "ai_history": {
+   "history": "기록",
+   "bills": "영수증",
+   "deleteAll": "모두 삭제",
+   "deleteAllText": "질문 기록을 모두 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
+   "emptyHistory": "아직 AI 질문이 없습니다",
+   "emptyBills": "아직 결제 내역이 없습니다",
+   "paid": "결제됨",
+   "managePlay": "Google Play에서 관리"
+  },
+  "mp3": {
+   "reciters": "낭송자",
+   "all": "전체",
+   "listen": "수라 듣기",
+   "nowPlaying": "지금 재생 중",
+   "tapToListen": "수라 MP3",
+   "pickSurah": "아래에서 수라를 선택하세요",
+   "notAvailable": "이 낭송자에게는 없습니다",
+   "loading": "낭송자 불러오는 중…",
+   "loadError": "낭송자를 불러오지 못했습니다. 연결을 확인하세요.",
+   "playError": "오디오를 재생하지 못했습니다",
+   "retry": "다시 시도",
+   "searchReciter": "낭송자 검색",
+   "variants": "가지 낭송",
+   "shuffle": "셔플",
+   "repeat": "수라 반복",
+   "download": "다운로드",
+   "downloadError": "수라를 다운로드하지 못했습니다",
+   "deleteDownload": "다운로드한 수라를 이 휴대전화에서 삭제할까요?",
+   "delete": "삭제",
+   "cancel": "취소",
+   "surahsShort": "수라",
+   "reciter": "낭송자",
+   "surahs": "수라",
+   "downloadAllQ": "이 낭송자의 모든 수라를 다운로드할까요? 저장 공간을 많이 차지합니다.",
+   "deleteAllQ": "이 낭송자의 다운로드한 수라를 삭제할까요?",
+   "size": "크기",
+   "allSurahsN": "모든 수라",
+   "left": "남은 다운로드",
+   "sizeUnknown": "크기를 확인하지 못했습니다",
+   "noNet": "인터넷에 연결되어 있지 않습니다",
+   "noNetHint": "오프라인에서는 다운로드한 수라만 사용할 수 있습니다",
+   "more": "더 보기"
+  },
+  "premium": {
+   "title": "AI 도우미가 포함된 프리미엄",
+   "perDay": "하루 질문 수",
+   "period": "기간",
+   "p_day": "1일",
+   "p_week": "1주",
+   "p_2weeks": "2주",
+   "p_month": "1개월",
+   "p_6months": "6개월",
+   "p_year": "1년",
+   "per_week": "주당",
+   "per_month": "월",
+   "per_6months": "6개월당",
+   "per_year": "연",
+   "total": "총 질문 {n}개 · 질문 100개당 {p}",
+   "buy": "{p}에 이용하기",
+   "renew": "자동으로 갱신됩니다. Google Play에서 언제든지 해지할 수 있습니다.",
+   "pending": "결제를 처리하고 있습니다. 프리미엄이 자동으로 켜집니다.",
+   "notDone": "구매가 완료되지 않았습니다",
+   "forAccount": "프리미엄이 다음 계정에 연결됩니다:",
+   "transferTitle": "구독이 다른 계정에 있습니다",
+   "transferText": "이 구독은 결제되었지만 앱의 다른 계정에 연결되어 있습니다. 프리미엄을 현재 계정으로 옮길까요? 다른 계정에서는 AI 도우미가 꺼집니다.",
+   "transferYes": "옮기기",
+   "transferNo": "취소",
+   "linkHere": "이 계정에 연결",
+   "subscribed": "구독 중",
+   "alreadyOwned": "이미 이 요금제를 사용 중입니다"
+  },
+  "profile": {
+   "signIn": "로그인",
+   "profile": "프로필",
+   "guestTitle": "로그인하지 않았습니다",
+   "guestText": "로그인하면 북마크와 단어를 클라우드에 보관하고 AI가 포함된 프리미엄을 이용할 수 있습니다",
+   "localOnly": "지금은 모든 것이 이 휴대전화에만 저장됩니다",
+   "linked": "Google 계정이 연결되었습니다",
+   "ofAyahs": "꾸란 전체 {n}절 중",
+   "surahsDone": "다 읽은 수라: {n}",
+   "ayahsRead": "절 읽음",
+   "premText": "출시 예정",
+   "aiTitle": "AI 도우미",
+   "aiSub": "절과 단어에 대한 설명과 답변",
+   "aiSoon": "곧 이용 가능",
+   "cancelSub": "구독 해지",
+   "deleteProfile": "프로필 삭제",
+   "deleteQ": "프로필을 삭제할까요?",
+   "deleteText": "계정과 모든 데이터(북마크, 저장한 단어, 읽기 진행 상황, AI 기록)가 서버와 이 휴대전화에서 삭제됩니다. 이 작업은 되돌릴 수 없습니다.\n\nGoogle Play 구독은 이것으로 해지되지 않습니다.",
+   "cancelSubQ": "구독을 해지할까요?",
+   "cancelSubText": "Google Play가 열리며, 그곳에서 구독을 해지할 수 있습니다. 프리미엄과 AI 도우미는 결제한 기간이 끝날 때까지 작동합니다.",
+   "keepSub": "유지",
+   "toCancel": "예, 해지합니다",
+   "cancel": "뒤로",
+   "delete": "삭제",
+   "signOut": "로그아웃",
+   "subBlockTitle": "먼저 구독을 해지하세요",
+   "subBlockText": "자동으로 갱신되는 프리미엄 구독이 있습니다. 계정을 삭제해도 구독은 해지되지 않으며 Google Play에서 계속 요금이 청구됩니다. Google Play에서 구독을 해지한 뒤 계정을 삭제할 수 있습니다.",
+   "delWillTitle": "영구적으로 삭제되는 항목:",
+   "delBookmarks": "북마크",
+   "delWords": "저장한 단어",
+   "delProgress": "읽기 진행 상황",
+   "delAiHistory": "AI 기록",
+   "delSubNote": "Google Play 구독은 이것으로 해지되지 않습니다.",
+   "subNextTitle": "다음에 일어나는 일:",
+   "subOpensPlay": "Google Play가 열립니다",
+   "subWorksUntil": "프리미엄은 기간이 끝날 때까지 작동합니다",
+   "subNoCharges": "새로운 청구는 없습니다"
+  },
+  "onboarding": {
+   "lang": "언어",
+   "syncTitle": "로그인하면 아무것도 잃지 않습니다",
+   "syncText": "북마크와 단어는 클라우드에, 읽던 위치는 모든 기기에",
+   "premTitle": "AI가 포함된 프리미엄",
+   "premText": "로그인 후 이용 가능",
+   "google": "Google로 로그인",
+   "skip": "건너뛰기",
+   "terms": "계속하면 이용약관과 개인정보처리방침에 동의하게 됩니다",
+   "soon": "Google 로그인은 곧 제공됩니다",
+   "netError": "인터넷 없음. 언어를 다운로드하지 못했습니다. 연결한 뒤 다시 시도하세요",
+   "retry": "다시 시도",
+   "loading": "언어 불러오는 중…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "GitHub에서 언어 파일을 찾을 수 없습니다(404). 계정 이름, 저장소가 공개 상태인지, 파일이 루트에 있는지 확인하세요",
+   "failed": "로그인하지 못했습니다. 다시 시도하세요"
+  },
+  "legal": {
+   "terms": "이용약관",
+   "privacy": "개인정보",
+   "offline": "불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요."
+  },
+  "recite": {
+   "mode_voice": "암송",
+   "voiceTap": "누르고 낭송하세요",
+   "voiceListening": "듣는 중",
+   "voiceLoading": "모델 불러오는 중…",
+   "voiceNoStt": "음성 인식을 사용할 수 없습니다. 아래에서 모델을 다운로드하세요.",
+   "voiceNoArabic": "아랍어 음성 입력이 설치되어 있지 않습니다. 아래에서 모델을 다운로드하세요.",
+   "voiceMic": "마이크 권한이 없습니다. 휴대전화 설정에서 허용하세요.",
+   "voiceLoad": "인식을 시작하지 못했습니다. 다시 시도하세요.",
+   "voiceUseSystem": "시스템 인식 사용",
+   "voiceErr": "실수",
+   "voiceDone": "완료",
+   "tileErr": "실수",
+   "tileTime": "시간",
+   "tileHints": "힌트",
+   "repeat": "복습",
+   "asrLog": "인식 기록",
+   "asrCopy": "복사",
+   "modelTitle": "정확한 낭송 인식",
+   "modelSub": "꾸란 모델, 60 MB. 오프라인에서 작동합니다",
+   "modelDownload": "다운로드",
+   "modelCancel": "취소",
+   "modelDelete": "삭제",
+   "modelReady": "모델이 설치되었습니다",
+   "modelError": "다운로드하지 못했습니다. 연결을 확인하세요",
+   "surahOf": "수라 {n} / {t}",
+   "pageOf": "페이지 {p} / {n}",
+   "voiceNoNet": "인터넷 없음. 설정에서 꾸란 모델을 다운로드하세요. 오프라인에서 작동합니다.",
+   "reciteClose": "닫기",
+   "hint_read": "소리 내어 낭송하세요",
+   "hint_readSub": "본문이 숨겨져 있습니다. 낭송하면 단어가 나타납니다.",
+   "hint_hint": "절 번호를 누르세요",
+   "hint_hintSub": "힌트: 다음 단어가 잠깐 표시됩니다.",
+   "hint_err": "실수: 그 절을 다시",
+   "hint_errSub": "절이 다시 숨겨집니다. 처음부터 낭송하세요.",
+   "hint_start": "시작"
+  },
+  "rate": {
+   "title": "114 앱을 평가해 주세요",
+   "cancel": "취소"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

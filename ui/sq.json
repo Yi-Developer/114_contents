@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "sq",
+ "groups": {
+  "app": {
+   "subtitle": "114 · FJALË PËR FJALË",
+   "search": "Kërko suren…",
+   "prev": "‹  E mëparshmja",
+   "next": "Tjetra  ›",
+   "surah": "SURJA",
+   "meaning": "Kuptimi",
+   "ayahs": "Ajete",
+   "ayah": "Ajeti",
+   "settings": "Cilësimet",
+   "display": "Pamja",
+   "showTranslation": "Shfaq përkthimin",
+   "showTranslit": "Shfaq transkriptimin",
+   "arFontSize": "Madhësia e shkrimit arab",
+   "trFontSize": "Madhësia e shkrimit të përkthimit",
+   "translitSize": "Madhësia e transkriptimit",
+   "sidebarColor": "Ngjyra e faqes së sures",
+   "parchment": "Pergamenë",
+   "white": "E bardhë",
+   "dark": "E errët",
+   "wordAlign": "Rreshtimi i fjalëve",
+   "center": "Në qendër",
+   "rtlAlign": "Nga e djathta në të majtë",
+   "appLang": "Gjuha e aplikacionit",
+   "langSoon": "Së shpejti",
+   "arFont": "Shkrimi i sures",
+   "trFont": "Shkrimi i përkthimit",
+   "both": "Të dyja",
+   "fullMeaning": "KUPTIMI I PLOTË",
+   "noTranslation": "Përkthimi për këtë gjuhë do të shtohet më vonë.",
+   "done": "U krye",
+   "notes": "Shënime",
+   "noNotes": "Ende nuk ka shënime",
+   "offlineTitle": "Përkthime jashtë linje",
+   "offlineHint": "Përkthimet e fjalëve ngarkohen nga interneti. Shkarkojini për të lexuar pa internet.",
+   "offlineDownload": "Shkarko",
+   "offlineReady": "U shkarkua · i disponueshëm pa internet",
+   "offlineDelete": "Fshi",
+   "offlineUpdate": "Përditëso",
+   "offlineError": "Shkarkimi dështoi. Kontrolloni lidhjen me internetin.",
+   "langLoading": "Po ngarkohet gjuha…",
+   "wordsLoading": "Po ngarkohet përkthimi…",
+   "wordsOffline": "Nuk ka internet: përkthimet e fjalëve nuk janë të disponueshme. Shkarkojini te Cilësimet.",
+   "ayahOne": "ajet",
+   "ayahFew": "ajete",
+   "ayahMany": "ajete",
+   "pluralRule": "en",
+   "contactDev": "Kontaktoni zhvilluesin",
+   "emailCopied": "Email-i u kopjua",
+   "downloadSize": "Madhësia e shkarkimit",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekë",
+   "Мединская": "Medinë"
+  },
+  "reader": {
+   "note": "Shënim",
+   "copy": "Kopjo",
+   "audio": "Audio",
+   "noteAdded": "Shënimi u shtua",
+   "noteRemoved": "Shënimi u hoq",
+   "copied": "Ajeti u kopjua",
+   "audioSoon": "Po luhet audio",
+   "notReady": "Kjo sure është në përgatitje",
+   "savedWords": "Fjalë të ruajtura",
+   "ayahBg": "Sfondi i ajetit",
+   "bg_white": "E bardhë",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Gri",
+   "bg_night": "Natë",
+   "bg_black": "E zezë",
+   "allSurahs": "Të gjitha suret",
+   "bookmarks": "Faqeruajtës",
+   "wordSaved": "Fjala u ruajt",
+   "saveWord": "Ruaj fjalën",
+   "empty": "Këtu ende nuk ka asgjë",
+   "theme": "Tema",
+   "light": "E çelët",
+   "darkMode": "E errët",
+   "auto": "Automatike",
+   "close": "Mbyll",
+   "bookmarkAdd": "Ruaj",
+   "unsaveWord": "Zhbëj",
+   "wordRemoved": "Fjala u hoq nga të ruajturat",
+   "readMode": "Mënyra e leximit",
+   "whole": "I vazhdueshëm",
+   "byPages": "Sipas faqeve",
+   "quranFull": "Kurani i plotë",
+   "translationMode": "Përkthimi",
+   "mode": "Mënyra",
+   "pages": "Faqe",
+   "font": "Shkrimi",
+   "reciter": "Recituesi",
+   "bismillahTr": "Me emrin e Allahut, të Gjithëmëshirshmit, Mëshirëplotit",
+   "all": "Të gjitha",
+   "ready": "Gati",
+   "withNotes": "Me shënime",
+   "juz": "Xhuz",
+   "continue": "Vazhdo leximin",
+   "startReading": "Fillo leximin",
+   "bookmarksLow": "Faqeruajtës",
+   "wordsInList": "Fjalë",
+   "readOf": "Lexuar",
+   "preparing": "Në përgatitje",
+   "home": "Kreu",
+   "words": "Fjalë",
+   "subtitle": "Kuptimet e fjalëve të Kuranit të Shenjtë",
+   "audioError": "Audio nuk u ngarkua dot",
+   "aaDownloadQ": "Të shkarkohet audio e të gjitha ajeteve të këtij recituesi? Zë shumë hapësirë.",
+   "aaDeleteQ": "Të fshihet audio e shkarkuar e ajeteve të këtij recituesi?",
+   "aaError": "Audio nuk u shkarkua dot. Kontrolloni lidhjen.",
+   "aaOffline": "jashtë linje",
+   "copyWord": "Kopjo",
+   "copiedShort": "U kopjua",
+   "showArExplain": "Shpjegimi në arabisht",
+   "hintWord": "Prekni një fjalë",
+   "hintWordSub": "Përkthimi dhe shpjegimi",
+   "hintAyah": "Prekni numrin e ajetit",
+   "hintAyahSub": "Faqeruajtës, kopjim, audio"
+  },
+  "ai_chat": {
+   "left": "Sot kanë mbetur {n} pyetje",
+   "hint": "Pyet",
+   "choose": "Çfarë të shpjegoj në këtë ajet?",
+   "c_tafsir": "Tefsir",
+   "c_tajwid": "Texhvid",
+   "q_tajwid": "Analizoje këtë ajet sipas rregullave të texhvidit: cilat rregulla shfaqen, në cilat fjalë dhe si lexohen saktë.",
+   "q_explain": "Shpjego kuptimin e këtij ajeti bazuar në tefsire të besueshme dhe përmend burimet ku mbështetesh.",
+   "c_explain": "Shpjego ajetin",
+   "c_words": "Fjalë për fjalë",
+   "c_context": "Konteksti",
+   "c_surah": "Rreth kësaj sureje",
+   "c_themes": "Temat kryesore",
+   "needPremium": "Asistenti IA është pjesë e Premium",
+   "subscribe": "Abonohu",
+   "copy": "Kopjo",
+   "copied": "U kopjua",
+   "error": "Nuk u mor dot përgjigje. Provoni përsëri.",
+   "leftShort": "Mbetur: {n}",
+   "history": "Historiku",
+   "backToChat": "Biseda",
+   "newChat": "Bisedë e re",
+   "noChats": "Ende nuk ka biseda të ruajtura",
+   "expand": "Ekran i plotë",
+   "collapse": "Palos",
+   "ayahWord": "ajet"
+  },
+  "ai_history": {
+   "history": "Historiku",
+   "bills": "Faturat",
+   "deleteAll": "Fshi të gjitha",
+   "deleteAllText": "Të fshihet i gjithë historiku i kërkesave? Kjo nuk mund të zhbëhet.",
+   "emptyHistory": "Ende nuk ka kërkesa për IA",
+   "emptyBills": "Ende nuk ka pagesa",
+   "paid": "Paguar",
+   "managePlay": "Menaxho në Google Play"
+  },
+  "mp3": {
+   "reciters": "Recituesit",
+   "all": "Të gjithë",
+   "listen": "Dëgjo suret",
+   "nowPlaying": "Po luhet tani",
+   "tapToListen": "MP3 e sures",
+   "pickSurah": "Zgjidhni një sure më poshtë",
+   "notAvailable": "Nuk gjendet te ky recitues",
+   "loading": "Po ngarkohen recituesit…",
+   "loadError": "Recituesit nuk u ngarkuan dot. Kontrolloni lidhjen.",
+   "playError": "Audio nuk u luajt dot",
+   "retry": "Provo përsëri",
+   "searchReciter": "Kërko recitues",
+   "variants": "recitime",
+   "shuffle": "Përzier",
+   "repeat": "Përsërit suren",
+   "download": "Shkarko",
+   "downloadError": "Surja nuk u shkarkua dot",
+   "deleteDownload": "Të hiqet surja e shkarkuar nga ky telefon?",
+   "delete": "Hiq",
+   "cancel": "Anulo",
+   "surahsShort": "sure",
+   "reciter": "Recituesi",
+   "surahs": "Suret",
+   "downloadAllQ": "Të shkarkohen të gjitha suret e këtij recituesi? Zë shumë hapësirë.",
+   "deleteAllQ": "Të fshihen suret e shkarkuara të këtij recituesi?",
+   "size": "Madhësia",
+   "allSurahsN": "Të gjitha suret",
+   "left": "Mbetur për t'u shkarkuar",
+   "sizeUnknown": "Madhësia nuk u mor dot",
+   "noNet": "Nuk ka lidhje me internetin",
+   "noNetHint": "Pa internet janë të disponueshme vetëm suret e shkarkuara",
+   "more": "Më shumë"
+  },
+  "premium": {
+   "title": "Premium me asistent IA",
+   "perDay": "Pyetje në ditë",
+   "period": "PERIUDHA",
+   "p_day": "Ditë",
+   "p_week": "Javë",
+   "p_2weeks": "2 javë",
+   "p_month": "Muaj",
+   "p_6months": "6 muaj",
+   "p_year": "Vit",
+   "per_week": "në javë",
+   "per_month": "në muaj",
+   "per_6months": "për 6 muaj",
+   "per_year": "në vit",
+   "total": "Gjithsej {n} pyetje · {p} për 100 pyetje",
+   "buy": "Merre për {p}",
+   "renew": "Rinovohet automatikisht. Anulojeni kurdo në Google Play.",
+   "pending": "Pagesa po përpunohet. Premium do të aktivizohet automatikisht.",
+   "notDone": "Blerja nuk u përfundua",
+   "forAccount": "Premium do të lidhet me llogarinë:",
+   "transferTitle": "Abonimi është në një llogari tjetër",
+   "transferText": "Ky abonim është paguar, por është i lidhur me një llogari tjetër të aplikacionit. Të kalohet Premium te llogaria aktuale? Në llogarinë tjetër asistenti IA do të çaktivizohet.",
+   "transferYes": "Kalo",
+   "transferNo": "Anulo",
+   "linkHere": "Lidhe me këtë llogari",
+   "subscribed": "I abonuar",
+   "alreadyOwned": "E keni tashmë këtë plan"
+  },
+  "profile": {
+   "signIn": "Hyr",
+   "profile": "Profili",
+   "guestTitle": "Nuk keni hyrë",
+   "guestText": "Hyni për të ruajtur faqeruajtësit dhe fjalët në re dhe për të hapur Premium me IA",
+   "localOnly": "Tani për tani gjithçka ruhet vetëm në këtë telefon",
+   "linked": "Llogaria Google u lidh",
+   "ofAyahs": "nga {n} ajete të Kuranit",
+   "surahsDone": "Sure të plota: {n}",
+   "ayahsRead": "ajete të lexuara",
+   "premText": "Së shpejti",
+   "aiTitle": "Asistenti IA",
+   "aiSub": "Shpjegime dhe përgjigje për ajetet dhe fjalët",
+   "aiSoon": "Së shpejti i disponueshëm",
+   "cancelSub": "Anulo abonimin",
+   "deleteProfile": "Fshi profilin",
+   "deleteQ": "Të fshihet profili?",
+   "deleteText": "Llogaria juaj dhe të gjitha të dhënat e saj (faqeruajtësit, fjalët e ruajtura, ecuria e leximit dhe historiku i IA) do të fshihen nga serveri dhe nga ky telefon. Kjo nuk mund të zhbëhet.\n\nAbonimi juaj në Google Play nuk anulohet me këtë.",
+   "cancelSubQ": "Të anulohet abonimi?",
+   "cancelSubText": "Do të hapet Google Play, ku mund ta anuloni abonimin. Premium dhe asistenti IA do të punojnë deri në fund të periudhës së paguar.",
+   "keepSub": "Mbaje",
+   "toCancel": "Po, anulo",
+   "cancel": "Kthehu",
+   "delete": "Fshi",
+   "signOut": "Dil",
+   "subBlockTitle": "Anuloni më parë abonimin",
+   "subBlockText": "Keni një abonim Premium që rinovohet automatikisht. Fshirja e llogarisë nuk e anulon: Google Play do të vazhdonte t'ju tarifonte. Anulojeni abonimin në Google Play, pastaj mund ta fshini llogarinë.",
+   "delWillTitle": "Do të fshihen përgjithmonë:",
+   "delBookmarks": "Faqeruajtësit",
+   "delWords": "Fjalët e ruajtura",
+   "delProgress": "Ecuria e leximit",
+   "delAiHistory": "Historiku i IA",
+   "delSubNote": "Abonimi juaj në Google Play nuk anulohet me këtë.",
+   "subNextTitle": "Çfarë ndodh më pas:",
+   "subOpensPlay": "Do të hapet Google Play",
+   "subWorksUntil": "Premium punon deri në fund të periudhës",
+   "subNoCharges": "Nuk ka tarifime të reja"
+  },
+  "onboarding": {
+   "lang": "GJUHA",
+   "syncTitle": "Hyni dhe asgjë nuk do të humbasë",
+   "syncText": "Faqeruajtës dhe fjalë në re, vendi i leximit në çdo pajisje",
+   "premTitle": "Premium me IA",
+   "premText": "I disponueshëm pas hyrjes",
+   "google": "Hyr me Google",
+   "skip": "Kapërce",
+   "terms": "Duke vazhduar, pranoni Kushtet dhe Politikën e privatësisë",
+   "soon": "Hyrja me Google vjen së shpejti",
+   "netError": "Nuk ka internet. Gjuha nuk u shkarkua. Lidhuni dhe provoni përsëri",
+   "retry": "Provo përsëri",
+   "loading": "Po ngarkohet gjuha…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Skedari i gjuhës nuk u gjet në GitHub (404). Kontrolloni emrin e llogarisë, nëse depoja është publike dhe nëse skedarët janë në rrënjën e saj",
+   "failed": "Hyrja dështoi. Provoni përsëri"
+  },
+  "legal": {
+   "terms": "Kushtet",
+   "privacy": "Privatësia",
+   "offline": "Ngarkimi dështoi. Kontrolloni lidhjen me internetin dhe provoni përsëri."
+  },
+  "recite": {
+   "mode_voice": "Përmendsh",
+   "voiceTap": "Prekni dhe recitoni",
+   "voiceListening": "Po dëgjoj",
+   "voiceLoading": "Po ngarkohet modeli…",
+   "voiceNoStt": "Njohja e të folurit nuk është e disponueshme. Shkarkoni modelin më poshtë.",
+   "voiceNoArabic": "Futja zanore në arabisht nuk është instaluar. Shkarkoni modelin më poshtë.",
+   "voiceMic": "Nuk ka qasje te mikrofoni. Lejojeni te cilësimet e telefonit.",
+   "voiceLoad": "Njohja nuk u nis dot. Provoni përsëri.",
+   "voiceUseSystem": "Përdor njohjen e sistemit",
+   "voiceErr": "Gabim",
+   "voiceDone": "U krye",
+   "tileErr": "gabime",
+   "tileTime": "koha",
+   "tileHints": "ndihma",
+   "repeat": "Përsërit",
+   "asrLog": "Regjistri i njohjes",
+   "asrCopy": "Kopjo",
+   "modelTitle": "Njohje e saktë e recitimit",
+   "modelSub": "Modeli i Kuranit, 60 MB. Punon pa internet",
+   "modelDownload": "Shkarko",
+   "modelCancel": "Anulo",
+   "modelDelete": "Fshi",
+   "modelReady": "Modeli u instalua",
+   "modelError": "Shkarkimi dështoi. Kontrolloni lidhjen",
+   "surahOf": "Surja {n} nga {t}",
+   "pageOf": "Faqja {p} nga {n}",
+   "voiceNoNet": "Nuk ka internet. Shkarkoni modelin e Kuranit te Cilësimet: punon pa internet.",
+   "reciteClose": "Mbyll",
+   "hint_read": "Recitoni me zë",
+   "hint_readSub": "Teksti është i fshehur. Fjalët shfaqen ndërsa i recitoni.",
+   "hint_hint": "Prekni numrin e një ajeti",
+   "hint_hintSub": "Ndihmë: fjala tjetër shfaqet për një çast.",
+   "hint_err": "Gabim: ajeti nga fillimi",
+   "hint_errSub": "Ajeti fshihet përsëri. Recitojeni nga fillimi.",
+   "hint_start": "Fillo"
+  },
+  "rate": {
+   "title": "Vlerësoni aplikacionin 114",
+   "cancel": "Anulo"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

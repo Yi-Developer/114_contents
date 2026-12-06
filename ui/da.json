@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "da",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ORD FOR ORD",
+   "search": "Søg efter sura…",
+   "prev": "‹  Forrige",
+   "next": "Næste  ›",
+   "surah": "SURA",
+   "meaning": "Betydning",
+   "ayahs": "Vers",
+   "ayah": "Vers",
+   "settings": "Indstillinger",
+   "display": "Visning",
+   "showTranslation": "Vis oversættelse",
+   "showTranslit": "Vis transskription",
+   "arFontSize": "Størrelse på arabisk skrift",
+   "trFontSize": "Størrelse på oversættelsen",
+   "translitSize": "Størrelse på transskriptionen",
+   "sidebarColor": "Farve på suraens side",
+   "parchment": "Pergament",
+   "white": "Hvid",
+   "dark": "Mørk",
+   "wordAlign": "Justering af ord",
+   "center": "Centreret",
+   "rtlAlign": "Højre mod venstre",
+   "appLang": "Appens sprog",
+   "langSoon": "Snart",
+   "arFont": "Suraens skrifttype",
+   "trFont": "Oversættelsens skrifttype",
+   "both": "Begge",
+   "fullMeaning": "FULD BETYDNING",
+   "noTranslation": "Oversættelsen til dette sprog tilføjes senere.",
+   "done": "Færdig",
+   "notes": "Noter",
+   "noNotes": "Ingen noter endnu",
+   "offlineTitle": "Offlineoversættelser",
+   "offlineHint": "Ordoversættelser hentes fra internettet. Download dem for at læse offline.",
+   "offlineDownload": "Download",
+   "offlineReady": "Downloadet · tilgængelig offline",
+   "offlineDelete": "Slet",
+   "offlineUpdate": "Opdater",
+   "offlineError": "Download mislykkedes. Tjek din internetforbindelse.",
+   "langLoading": "Indlæser sprog…",
+   "wordsLoading": "Indlæser oversættelse…",
+   "wordsOffline": "Intet internet: ordoversættelser er ikke tilgængelige. Download dem i Indstillinger.",
+   "ayahOne": "vers",
+   "ayahFew": "vers",
+   "ayahMany": "vers",
+   "pluralRule": "none",
+   "contactDev": "Kontakt udvikleren",
+   "emailCopied": "E-mailadressen er kopieret",
+   "downloadSize": "Downloadstørrelse",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Note",
+   "copy": "Kopiér",
+   "audio": "Lyd",
+   "noteAdded": "Note tilføjet",
+   "noteRemoved": "Note fjernet",
+   "copied": "Verset er kopieret",
+   "audioSoon": "Afspiller lyd",
+   "notReady": "Denne sura er under forberedelse",
+   "savedWords": "Gemte ord",
+   "ayahBg": "Versets baggrund",
+   "bg_white": "Hvid",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Grå",
+   "bg_night": "Nat",
+   "bg_black": "Sort",
+   "allSurahs": "Alle suraer",
+   "bookmarks": "Bogmærker",
+   "wordSaved": "Ordet er gemt",
+   "saveWord": "Gem ord",
+   "empty": "Her er ikke noget endnu",
+   "theme": "Tema",
+   "light": "Lyst",
+   "darkMode": "Mørkt",
+   "auto": "Automatisk",
+   "close": "Luk",
+   "bookmarkAdd": "Gem",
+   "unsaveWord": "Fortryd",
+   "wordRemoved": "Ordet er fjernet fra gemte",
+   "readMode": "Læsetilstand",
+   "whole": "Fortløbende",
+   "byPages": "Side for side",
+   "quranFull": "Hele Koranen",
+   "translationMode": "Oversættelse",
+   "mode": "Tilstand",
+   "pages": "Sider",
+   "font": "Skrifttype",
+   "reciter": "Recitator",
+   "bismillahTr": "I Guds, den Nådiges, den Barmhjertiges navn",
+   "all": "Alle",
+   "ready": "Klar",
+   "withNotes": "Med noter",
+   "juz": "Juz",
+   "continue": "Fortsæt læsningen",
+   "startReading": "Begynd at læse",
+   "bookmarksLow": "Bogmærker",
+   "wordsInList": "Ord",
+   "readOf": "Læst",
+   "preparing": "Under forberedelse",
+   "home": "Hjem",
+   "words": "Ord",
+   "subtitle": "Ordbetydninger i den hellige Koran",
+   "audioError": "Lyden kunne ikke indlæses",
+   "aaDownloadQ": "Download lyd til alle vers af denne recitator? Det fylder meget.",
+   "aaDeleteQ": "Slet den downloadede verslyd for denne recitator?",
+   "aaError": "Lyden kunne ikke downloades. Tjek din forbindelse.",
+   "aaOffline": "offline",
+   "copyWord": "Kopiér",
+   "copiedShort": "Kopieret",
+   "showArExplain": "Arabisk forklaring",
+   "hintWord": "Tryk på et ord",
+   "hintWordSub": "Oversættelse og forklaring",
+   "hintAyah": "Tryk på versets nummer",
+   "hintAyahSub": "Bogmærke, kopiér, lyd"
+  },
+  "ai_chat": {
+   "left": "{n} spørgsmål tilbage i dag",
+   "hint": "Spørg",
+   "choose": "Hvad skal jeg forklare i dette vers?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analysér dette vers efter tajwidreglerne: hvilke regler forekommer, i hvilke ord, og hvordan de læses korrekt.",
+   "q_explain": "Forklar betydningen af dette vers ud fra pålidelige tafsirer, og nævn de kilder, du støtter dig til.",
+   "c_explain": "Forklar verset",
+   "c_words": "Ord for ord",
+   "c_context": "Sammenhæng",
+   "c_surah": "Om denne sura",
+   "c_themes": "Hovedtemaer",
+   "needPremium": "AI-assistenten er en del af Premium",
+   "subscribe": "Abonner",
+   "copy": "Kopiér",
+   "copied": "Kopieret",
+   "error": "Der kunne ikke hentes et svar. Prøv igen.",
+   "leftShort": "Tilbage: {n}",
+   "history": "Historik",
+   "backToChat": "Chat",
+   "newChat": "Ny chat",
+   "noChats": "Ingen gemte chats endnu",
+   "expand": "Fuld skærm",
+   "collapse": "Skjul",
+   "ayahWord": "vers"
+  },
+  "ai_history": {
+   "history": "Historik",
+   "bills": "Kvitteringer",
+   "deleteAll": "Slet alt",
+   "deleteAllText": "Slet hele forespørgselshistorikken? Det kan ikke fortrydes.",
+   "emptyHistory": "Ingen AI-forespørgsler endnu",
+   "emptyBills": "Ingen betalinger endnu",
+   "paid": "Betalt",
+   "managePlay": "Administrer i Google Play"
+  },
+  "mp3": {
+   "reciters": "Recitatorer",
+   "all": "Alle",
+   "listen": "Lyt til suraer",
+   "nowPlaying": "Afspilles nu",
+   "tapToListen": "Suraens MP3",
+   "pickSurah": "Vælg en sura nedenfor",
+   "notAvailable": "Findes ikke hos denne recitator",
+   "loading": "Indlæser recitatorer…",
+   "loadError": "Recitatorerne kunne ikke indlæses. Tjek din forbindelse.",
+   "playError": "Lyden kunne ikke afspilles",
+   "retry": "Prøv igen",
+   "searchReciter": "Søg efter recitator",
+   "variants": "recitationer",
+   "shuffle": "Bland",
+   "repeat": "Gentag suraen",
+   "download": "Download",
+   "downloadError": "Suraen kunne ikke downloades",
+   "deleteDownload": "Fjern den downloadede sura fra denne telefon?",
+   "delete": "Fjern",
+   "cancel": "Annuller",
+   "surahsShort": "suraer",
+   "reciter": "Recitator",
+   "surahs": "Suraer",
+   "downloadAllQ": "Download alle suraer af denne recitator? Det fylder meget.",
+   "deleteAllQ": "Slet downloadede suraer af denne recitator?",
+   "size": "Størrelse",
+   "allSurahsN": "Alle suraer",
+   "left": "Mangler at blive downloadet",
+   "sizeUnknown": "Størrelsen kunne ikke hentes",
+   "noNet": "Ingen internetforbindelse",
+   "noNetHint": "Offline er kun downloadede suraer tilgængelige",
+   "more": "Mere"
+  },
+  "premium": {
+   "title": "Premium med AI-assistent",
+   "perDay": "Spørgsmål pr. dag",
+   "period": "PERIODE",
+   "p_day": "Dag",
+   "p_week": "Uge",
+   "p_2weeks": "2 uger",
+   "p_month": "Måned",
+   "p_6months": "6 måneder",
+   "p_year": "År",
+   "per_week": "pr. uge",
+   "per_month": "pr. måned",
+   "per_6months": "pr. 6 måneder",
+   "per_year": "pr. år",
+   "total": "{n} spørgsmål i alt · {p} pr. 100 spørgsmål",
+   "buy": "Få det for {p}",
+   "renew": "Fornyes automatisk. Opsig når som helst i Google Play.",
+   "pending": "Betalingen behandles. Premium slås automatisk til.",
+   "notDone": "Købet blev ikke gennemført",
+   "forAccount": "Premium knyttes til kontoen:",
+   "transferTitle": "Abonnementet er på en anden konto",
+   "transferText": "Dette abonnement er betalt, men knyttet til en anden konto i appen. Flyt Premium til den aktuelle konto? AI-assistenten slås fra på den anden konto.",
+   "transferYes": "Flyt",
+   "transferNo": "Annuller",
+   "linkHere": "Knyt til denne konto",
+   "subscribed": "Abonnerer",
+   "alreadyOwned": "Du har allerede denne plan"
+  },
+  "profile": {
+   "signIn": "Log ind",
+   "profile": "Profil",
+   "guestTitle": "Du er ikke logget ind",
+   "guestText": "Log ind for at gemme bogmærker og ord i skyen og låse op for Premium med AI",
+   "localOnly": "Indtil videre gemmes alt kun på denne telefon",
+   "linked": "Google-kontoen er tilsluttet",
+   "ofAyahs": "af Koranens {n} vers",
+   "surahsDone": "Hele suraer: {n}",
+   "ayahsRead": "vers læst",
+   "premText": "Kommer snart",
+   "aiTitle": "AI-assistent",
+   "aiSub": "Forklaringer og svar om vers og ord",
+   "aiSoon": "Snart tilgængelig",
+   "cancelSub": "Opsig abonnementet",
+   "deleteProfile": "Slet profil",
+   "deleteQ": "Slet profilen?",
+   "deleteText": "Din konto og alle dens data (bogmærker, gemte ord, læsefremskridt og AI-historik) slettes fra serveren og fra denne telefon. Det kan ikke fortrydes.\n\nDit Google Play-abonnement opsiges ikke af dette.",
+   "cancelSubQ": "Opsig abonnementet?",
+   "cancelSubText": "Google Play åbnes, og der kan du opsige abonnementet. Premium og AI-assistenten virker til udgangen af den betalte periode.",
+   "keepSub": "Behold",
+   "toCancel": "Ja, opsig",
+   "cancel": "Tilbage",
+   "delete": "Slet",
+   "signOut": "Log ud",
+   "subBlockTitle": "Opsig først dit abonnement",
+   "subBlockText": "Du har et Premium-abonnement, der fornyes automatisk. Det opsiges ikke ved at slette kontoen: Google Play ville fortsætte med at opkræve betaling. Opsig abonnementet i Google Play, derefter kan du slette kontoen.",
+   "delWillTitle": "Slettes for altid:",
+   "delBookmarks": "Bogmærker",
+   "delWords": "Gemte ord",
+   "delProgress": "Læsefremskridt",
+   "delAiHistory": "AI-historik",
+   "delSubNote": "Dit Google Play-abonnement opsiges ikke af dette.",
+   "subNextTitle": "Det sker der bagefter:",
+   "subOpensPlay": "Google Play åbnes",
+   "subWorksUntil": "Premium virker til periodens udløb",
+   "subNoCharges": "Ingen nye opkrævninger"
+  },
+  "onboarding": {
+   "lang": "SPROG",
+   "syncTitle": "Log ind, så går intet tabt",
+   "syncText": "Bogmærker og ord i skyen, læsested på alle enheder",
+   "premTitle": "Premium med AI",
+   "premText": "Tilgængelig efter login",
+   "google": "Log ind med Google",
+   "skip": "Spring over",
+   "terms": "Ved at fortsætte accepterer du Vilkårene og Privatlivspolitikken",
+   "soon": "Login med Google kommer snart",
+   "netError": "Intet internet. Sproget blev ikke downloadet. Opret forbindelse, og prøv igen",
+   "retry": "Prøv igen",
+   "loading": "Indlæser sprog…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Sprogfilen blev ikke fundet på GitHub (404). Tjek kontonavnet, at arkivet er offentligt, og at filerne ligger i dets rod",
+   "failed": "Login mislykkedes. Prøv igen"
+  },
+  "legal": {
+   "terms": "Vilkår",
+   "privacy": "Privatliv",
+   "offline": "Kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen."
+  },
+  "recite": {
+   "mode_voice": "Udenad",
+   "voiceTap": "Tryk og recitér",
+   "voiceListening": "Lytter",
+   "voiceLoading": "Indlæser model…",
+   "voiceNoStt": "Talegenkendelse er ikke tilgængelig. Download modellen nedenfor.",
+   "voiceNoArabic": "Arabisk stemmeinput er ikke installeret. Download modellen nedenfor.",
+   "voiceMic": "Ingen adgang til mikrofonen. Tillad den i telefonens indstillinger.",
+   "voiceLoad": "Genkendelsen kunne ikke startes. Prøv igen.",
+   "voiceUseSystem": "Brug systemets genkendelse",
+   "voiceErr": "Fejl",
+   "voiceDone": "Færdig",
+   "tileErr": "fejl",
+   "tileTime": "tid",
+   "tileHints": "hints",
+   "repeat": "Repetér",
+   "asrLog": "Genkendelseslog",
+   "asrCopy": "Kopiér",
+   "modelTitle": "Præcis genkendelse af recitationen",
+   "modelSub": "Koranmodel, 60 MB. Virker offline",
+   "modelDownload": "Download",
+   "modelCancel": "Annuller",
+   "modelDelete": "Slet",
+   "modelReady": "Modellen er installeret",
+   "modelError": "Download mislykkedes. Tjek din forbindelse",
+   "surahOf": "Sura {n} af {t}",
+   "pageOf": "Side {p} af {n}",
+   "voiceNoNet": "Intet internet. Download Koranmodellen i Indstillinger: den virker offline.",
+   "reciteClose": "Luk",
+   "hint_read": "Recitér højt",
+   "hint_readSub": "Teksten er skjult. Ordene vises, efterhånden som du reciterer dem.",
+   "hint_hint": "Tryk på et versnummer",
+   "hint_hintSub": "Hint: det næste ord vises et øjeblik.",
+   "hint_err": "Fejl: verset igen",
+   "hint_errSub": "Verset skjules igen. Recitér det fra begyndelsen.",
+   "hint_start": "Start"
+  },
+  "rate": {
+   "title": "Bedøm appen 114",
+   "cancel": "Annuller"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

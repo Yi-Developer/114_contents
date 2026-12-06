@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "lb",
+ "groups": {
+  "app": {
+   "subtitle": "114 · WUERT FIR WUERT",
+   "search": "Sura sichen…",
+   "prev": "‹  Virdrun",
+   "next": "Nächst  ›",
+   "surah": "SURA",
+   "meaning": "Bedeitung",
+   "ayahs": "Verser",
+   "ayah": "Vers",
+   "settings": "Astellungen",
+   "display": "Duerstellung",
+   "showTranslation": "Iwwersetzung weisen",
+   "showTranslit": "Transkriptioun weisen",
+   "arFontSize": "Gréisst vun der arabescher Schrëft",
+   "trFontSize": "Schrëftgréisst vun der Iwwersetzung",
+   "translitSize": "Gréisst vun der Transkriptioun",
+   "sidebarColor": "Faarf vun der Surasäit",
+   "parchment": "Pergament",
+   "white": "Wäiss",
+   "dark": "Däischter",
+   "wordAlign": "Ausriichtung vun de Wierder",
+   "center": "Zentréiert",
+   "rtlAlign": "Vu riets no lénks",
+   "appLang": "Sprooch vun der App",
+   "langSoon": "Geschwënn",
+   "arFont": "Schrëft vun der Sura",
+   "trFont": "Schrëft vun der Iwwersetzung",
+   "both": "Béid",
+   "fullMeaning": "VOLLSTÄNNEG BEDEITUNG",
+   "noTranslation": "D'Iwwersetzung fir dës Sprooch gëtt méi spéit derbäigesat.",
+   "done": "Fäerdeg",
+   "notes": "Notizen",
+   "noNotes": "Nach keng Notizen",
+   "offlineTitle": "Offline-Iwwersetzungen",
+   "offlineHint": "D'Iwwersetzunge vun de Wierder ginn aus dem Internet gelueden. Luet se erof, fir offline ze liesen.",
+   "offlineDownload": "Eroflueden",
+   "offlineReady": "Erofgelueden · offline disponibel",
+   "offlineDelete": "Läschen",
+   "offlineUpdate": "Aktualiséieren",
+   "offlineError": "Den Download huet net geklappt. Kontrolléiert Är Internetverbindung.",
+   "langLoading": "Sprooch gëtt gelueden…",
+   "wordsLoading": "Iwwersetzung gëtt gelueden…",
+   "wordsOffline": "Keen Internet: d'Iwwersetzunge vun de Wierder sinn net disponibel. Luet se an den Astellungen erof.",
+   "ayahOne": "Vers",
+   "ayahFew": "Verser",
+   "ayahMany": "Verser",
+   "pluralRule": "en",
+   "contactDev": "Den Entwéckler kontaktéieren",
+   "emailCopied": "E-Mail-Adress kopéiert",
+   "downloadSize": "Gréisst vum Download",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Notiz",
+   "copy": "Kopéieren",
+   "audio": "Audio",
+   "noteAdded": "Notiz derbäigesat",
+   "noteRemoved": "Notiz ewechgeholl",
+   "copied": "Vers kopéiert",
+   "audioSoon": "Audio gëtt ofgespillt",
+   "notReady": "Dës Sura gëtt virbereet",
+   "savedWords": "Gespäichert Wierder",
+   "ayahBg": "Hannergrond vum Vers",
+   "bg_white": "Wäiss",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Gro",
+   "bg_night": "Nuecht",
+   "bg_black": "Schwaarz",
+   "allSurahs": "All Suraen",
+   "bookmarks": "Lieszeechen",
+   "wordSaved": "Wuert gespäichert",
+   "saveWord": "Wuert späicheren",
+   "empty": "Hei ass nach näischt",
+   "theme": "Design",
+   "light": "Hell",
+   "darkMode": "Däischter",
+   "auto": "Automatesch",
+   "close": "Zoumaachen",
+   "bookmarkAdd": "Späicheren",
+   "unsaveWord": "Réckgängeg maachen",
+   "wordRemoved": "Wuert aus de gespäicherten ewechgeholl",
+   "readMode": "Liesmodus",
+   "whole": "Duerchgoend",
+   "byPages": "Säit fir Säit",
+   "quranFull": "Ganze Koran",
+   "translationMode": "Iwwersetzung",
+   "mode": "Modus",
+   "pages": "Säiten",
+   "font": "Schrëft",
+   "reciter": "Rezitator",
+   "bismillahTr": "Am Numm vu Gott, dem Barmhäerzegen, dem Gnädegen",
+   "all": "All",
+   "ready": "Prett",
+   "withNotes": "Mat Notizen",
+   "juz": "Juz",
+   "continue": "Weiderliesen",
+   "startReading": "Ufänke mat liesen",
+   "bookmarksLow": "Lieszeechen",
+   "wordsInList": "Wierder",
+   "readOf": "Gelies",
+   "preparing": "A Virbereedung",
+   "home": "Start",
+   "words": "Wierder",
+   "subtitle": "Bedeitunge vun de Wierder vum Hellege Koran",
+   "audioError": "Den Audio konnt net geluede ginn",
+   "aaDownloadQ": "Den Audio vun alle Verser vun dësem Rezitator eroflueden? Dat brauch vill Plaz.",
+   "aaDeleteQ": "Den erofgeluedenen Audio vun de Verser vun dësem Rezitator läschen?",
+   "aaError": "Den Audio konnt net erofgeluede ginn. Kontrolléiert Är Verbindung.",
+   "aaOffline": "offline",
+   "copyWord": "Kopéieren",
+   "copiedShort": "Kopéiert",
+   "showArExplain": "Arabesch Erklärung",
+   "hintWord": "Tippt op e Wuert",
+   "hintWordSub": "Iwwersetzung an Erklärung",
+   "hintAyah": "Tippt op d'Nummer vum Vers",
+   "hintAyahSub": "Lieszeechen, Kopéieren, Audio"
+  },
+  "ai_chat": {
+   "left": "Haut nach {n} Froen",
+   "hint": "Froen",
+   "choose": "Wat soll ech un dësem Vers erklären?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analyséier dëse Vers no den Tajwid-Reegelen: wéi eng Reegele virkommen, a wéi enge Wierder, a wéi een se richteg liest.",
+   "q_explain": "Erklär d'Bedeitung vun dësem Vers op Basis vun zouverléissegen Tafsiren a nenn d'Quellen, op déi s du dech stäips.",
+   "c_explain": "Vers erklären",
+   "c_words": "Wuert fir Wuert",
+   "c_context": "Kontext",
+   "c_surah": "Iwwer dës Sura",
+   "c_themes": "Haaptthemen",
+   "needPremium": "De KI-Assistent gehéiert zu Premium",
+   "subscribe": "Abonnéieren",
+   "copy": "Kopéieren",
+   "copied": "Kopéiert",
+   "error": "Et koum keng Äntwert. Probéiert nach eng Kéier.",
+   "leftShort": "Iwwreg: {n}",
+   "history": "Historique",
+   "backToChat": "Chat",
+   "newChat": "Neie Chat",
+   "noChats": "Nach keng gespäichert Chatten",
+   "expand": "Vollbild",
+   "collapse": "Zesummeklappen",
+   "ayahWord": "Vers"
+  },
+  "ai_history": {
+   "history": "Historique",
+   "bills": "Quittungen",
+   "deleteAll": "Alles läschen",
+   "deleteAllText": "De ganzen Historique vun den Ufroe läschen? Dat kann net réckgängeg gemaach ginn.",
+   "emptyHistory": "Nach keng KI-Ufroen",
+   "emptyBills": "Nach keng Bezuelungen",
+   "paid": "Bezuelt",
+   "managePlay": "A Google Play verwalten"
+  },
+  "mp3": {
+   "reciters": "Rezitatoren",
+   "all": "All",
+   "listen": "Suraen lauschteren",
+   "nowPlaying": "Leeft elo",
+   "tapToListen": "MP3 vun der Sura",
+   "pickSurah": "Wielt ënnen eng Sura",
+   "notAvailable": "Net bei dësem Rezitator",
+   "loading": "Rezitatore gi gelueden…",
+   "loadError": "D'Rezitatore konnten net geluede ginn. Kontrolléiert Är Verbindung.",
+   "playError": "Den Audio konnt net ofgespillt ginn",
+   "retry": "Nach eng Kéier",
+   "searchReciter": "Rezitator sichen",
+   "variants": "Rezitatiounen",
+   "shuffle": "Zoufälleg",
+   "repeat": "Sura widderhuelen",
+   "download": "Eroflueden",
+   "downloadError": "D'Sura konnt net erofgeluede ginn",
+   "deleteDownload": "Déi erofgeluede Sura vun dësem Telefon ewechhuelen?",
+   "delete": "Ewechhuelen",
+   "cancel": "Ofbriechen",
+   "surahsShort": "Suraen",
+   "reciter": "Rezitator",
+   "surahs": "Suraen",
+   "downloadAllQ": "All Suraen vun dësem Rezitator eroflueden? Dat brauch vill Plaz.",
+   "deleteAllQ": "Déi erofgeluede Suraen vun dësem Rezitator läschen?",
+   "size": "Gréisst",
+   "allSurahsN": "All Suraen",
+   "left": "Nach erofzelueden",
+   "sizeUnknown": "D'Gréisst konnt net ermëttelt ginn",
+   "noNet": "Keng Internetverbindung",
+   "noNetHint": "Offline sinn nëmmen erofgeluede Suraen disponibel",
+   "more": "Méi"
+  },
+  "premium": {
+   "title": "Premium mat KI-Assistent",
+   "perDay": "Froe pro Dag",
+   "period": "PERIOD",
+   "p_day": "Dag",
+   "p_week": "Woch",
+   "p_2weeks": "2 Wochen",
+   "p_month": "Mount",
+   "p_6months": "6 Méint",
+   "p_year": "Joer",
+   "per_week": "pro Woch",
+   "per_month": "pro Mount",
+   "per_6months": "pro 6 Méint",
+   "per_year": "pro Joer",
+   "total": "Am Ganzen {n} Froen · {p} pro 100 Froen",
+   "buy": "Fir {p} kréien",
+   "renew": "Gëtt automatesch verlängert. Jidderzäit a Google Play ze kënnegen.",
+   "pending": "D'Bezuelung gëtt verschafft. Premium gëtt automatesch ageschalt.",
+   "notDone": "De Kaf gouf net ofgeschloss",
+   "forAccount": "Premium gëtt mat dësem Kont verknäppt:",
+   "transferTitle": "Den Abonnement ass op engem anere Kont",
+   "transferText": "Dësen Abonnement ass bezuelt, awer mat engem anere Kont vun der App verknäppt. Premium op den aktuelle Kont iwwerdroen? Um anere Kont gëtt de KI-Assistent ausgeschalt.",
+   "transferYes": "Iwwerdroen",
+   "transferNo": "Ofbriechen",
+   "linkHere": "Mat dësem Kont verknäppen",
+   "subscribed": "Abonnéiert",
+   "alreadyOwned": "Dir hutt dëse Plang schonn"
+  },
+  "profile": {
+   "signIn": "Umellen",
+   "profile": "Profil",
+   "guestTitle": "Dir sidd net ugemellt",
+   "guestText": "Mellt Iech un, fir Lieszeechen a Wierder an der Cloud ze späicheren a Premium mat KI fräizeschalten",
+   "localOnly": "Fir de Moment gëtt alles nëmmen op dësem Telefon gespäichert",
+   "linked": "Google-Kont verbonnen",
+   "ofAyahs": "vun {n} Verser vum Koran",
+   "surahsDone": "Ganz Suraen: {n}",
+   "ayahsRead": "Verser gelies",
+   "premText": "Geschwënn",
+   "aiTitle": "KI-Assistent",
+   "aiSub": "Erklärungen an Äntwerten zu Verser a Wierder",
+   "aiSoon": "Geschwënn disponibel",
+   "cancelSub": "Abonnement kënnegen",
+   "deleteProfile": "Profil läschen",
+   "deleteQ": "Profil läschen?",
+   "deleteText": "Äre Kont an all seng Daten (Lieszeechen, gespäichert Wierder, Liesfortschrëtt a KI-Historique) gi vum Server a vun dësem Telefon geläscht. Dat kann net réckgängeg gemaach ginn.\n\nÄre Google-Play-Abonnement gëtt doduerch net gekënnegt.",
+   "cancelSubQ": "Abonnement kënnegen?",
+   "cancelSubText": "Google Play geet op, do kënnt Dir den Abonnement kënnegen. Premium an de KI-Assistent funktionéiere bis zum Enn vun der bezuelter Period.",
+   "keepSub": "Behalen",
+   "toCancel": "Jo, kënnegen",
+   "cancel": "Zréck",
+   "delete": "Läschen",
+   "signOut": "Ofmellen",
+   "subBlockTitle": "Kënnegt fir d'éischt Ären Abonnement",
+   "subBlockText": "Dir hutt e Premium-Abonnement, deen automatesch verlängert gëtt. D'Läsche vum Kont kënnegt en net: Google Play géif weider ofbuchen. Kënnegt den Abonnement a Google Play, duerno kënnt Dir Äre Kont läschen.",
+   "delWillTitle": "Gëtt fir ëmmer geläscht:",
+   "delBookmarks": "Lieszeechen",
+   "delWords": "Gespäichert Wierder",
+   "delProgress": "Liesfortschrëtt",
+   "delAiHistory": "KI-Historique",
+   "delSubNote": "Äre Google-Play-Abonnement gëtt doduerch net gekënnegt.",
+   "subNextTitle": "Wéi et weidergeet:",
+   "subOpensPlay": "Google Play geet op",
+   "subWorksUntil": "Premium leeft bis zum Enn vun der Period",
+   "subNoCharges": "Keng nei Ofbuchungen"
+  },
+  "onboarding": {
+   "lang": "SPROOCH",
+   "syncTitle": "Mellt Iech un an näischt geet verluer",
+   "syncText": "Lieszeechen a Wierder an der Cloud, Liesplaz op all Apparat",
+   "premTitle": "Premium mat KI",
+   "premText": "Disponibel no der Umeldung",
+   "google": "Mat Google umellen",
+   "skip": "Iwwersprangen",
+   "terms": "Wann Dir weidermaacht, akzeptéiert Dir d'Konditiounen an d'Dateschutzerklärung",
+   "soon": "D'Umeldung mat Google kënnt geschwënn",
+   "netError": "Keen Internet. D'Sprooch gouf net erofgelueden. Verbannt Iech a probéiert nach eng Kéier",
+   "retry": "Nach eng Kéier",
+   "loading": "Sprooch gëtt gelueden…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Sproochdatei op GitHub net fonnt (404). Kontrolléiert de Kontnumm, ob de Repository ëffentlech ass an ob d'Dateien am Haaptverzeechnes leien",
+   "failed": "D'Umeldung huet net geklappt. Probéiert nach eng Kéier"
+  },
+  "legal": {
+   "terms": "Konditiounen",
+   "privacy": "Dateschutz",
+   "offline": "D'Luede huet net geklappt. Kontrolléiert Är Internetverbindung a probéiert nach eng Kéier."
+  },
+  "recite": {
+   "mode_voice": "Auswenneg",
+   "voiceTap": "Tippen a rezitéieren",
+   "voiceListening": "Ech lauschteren",
+   "voiceLoading": "Modell gëtt gelueden…",
+   "voiceNoStt": "D'Sproocherkennung ass net disponibel. Luet de Modell hei ënnen erof.",
+   "voiceNoArabic": "Déi arabesch Sproochagab ass net installéiert. Luet de Modell hei ënnen erof.",
+   "voiceMic": "Keen Zougrëff op de Mikro. Erlaabt en an den Astellunge vum Telefon.",
+   "voiceLoad": "D'Erkennung konnt net gestart ginn. Probéiert nach eng Kéier.",
+   "voiceUseSystem": "Systemerkennung benotzen",
+   "voiceErr": "Feeler",
+   "voiceDone": "Fäerdeg",
+   "tileErr": "Feeler",
+   "tileTime": "Zäit",
+   "tileHints": "Hiweiser",
+   "repeat": "Widderhuelen",
+   "asrLog": "Erkennungsprotokoll",
+   "asrCopy": "Kopéieren",
+   "modelTitle": "Genee Erkennung vun der Rezitatioun",
+   "modelSub": "Koran-Modell, 60 MB. Funktionéiert offline",
+   "modelDownload": "Eroflueden",
+   "modelCancel": "Ofbriechen",
+   "modelDelete": "Läschen",
+   "modelReady": "Modell installéiert",
+   "modelError": "Den Download huet net geklappt. Kontrolléiert Är Verbindung",
+   "surahOf": "Sura {n} vu(n) {t}",
+   "pageOf": "Säit {p} vu(n) {n}",
+   "voiceNoNet": "Keen Internet. Luet de Koran-Modell an den Astellungen erof: e funktionéiert offline.",
+   "reciteClose": "Zoumaachen",
+   "hint_read": "Rezitéiert haart",
+   "hint_readSub": "Den Text ass verstoppt. D'Wierder erschéngen, wann Dir se rezitéiert.",
+   "hint_hint": "Tippt op eng Versnummer",
+   "hint_hintSub": "Hiweis: dat nächst Wuert gëtt kuerz gewisen.",
+   "hint_err": "Feeler: de Vers nach eng Kéier",
+   "hint_errSub": "De Vers gëtt erëm verstoppt. Rezitéiert e vun Ufank un.",
+   "hint_start": "Start"
+  },
+  "rate": {
+   "title": "Bewäert d'App 114",
+   "cancel": "Ofbriechen"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

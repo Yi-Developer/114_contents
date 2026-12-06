@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "wo",
+ "groups": {
+  "app": {
+   "subtitle": "114 · BAAT AK BAAT",
+   "search": "Seet saar…",
+   "prev": "‹  Bi jiitu",
+   "next": "Bi ci topp  ›",
+   "surah": "SAAR",
+   "meaning": "Tekki",
+   "ayahs": "Aaya yi",
+   "ayah": "Aaya",
+   "settings": "Kocc-koccal",
+   "display": "Wone",
+   "showTranslation": "Wone tekki bi",
+   "showTranslit": "Wone mbindum waxin wi",
+   "arFontSize": "Dayo mbindum araab",
+   "trFontSize": "Dayo mbindum tekki bi",
+   "translitSize": "Dayo mbindum waxin wi",
+   "sidebarColor": "Melo xëtu saar wi",
+   "parchment": "Der bu ñuy bind",
+   "white": "Weex",
+   "dark": "Lëndëm",
+   "wordAlign": "Toftale baat yi",
+   "center": "Ci digg bi",
+   "rtlAlign": "Ndeyjoor jëm càmmoñ",
+   "appLang": "Làkku jëfekaay bi",
+   "langSoon": "Léegi",
+   "arFont": "Mbindinu saar wi",
+   "trFont": "Mbindinu tekki bi",
+   "both": "Ñaar yépp",
+   "fullMeaning": "TEKKI BU MAT",
+   "noTranslation": "Tekki làkk wii dees na ko yokk ci kanam.",
+   "done": "Jeex na",
+   "notes": "Bind yu gàtt",
+   "noNotes": "Amul bind bu gàtt ba léegi",
+   "offlineTitle": "Tekki yu amul internet",
+   "offlineHint": "Tekki baat yi ci internet lay jóge. Yebbi leen ngir jàng te amul internet.",
+   "offlineDownload": "Yebbi",
+   "offlineReady": "Yebbi nañu ko · am na te amul internet",
+   "offlineDelete": "Far",
+   "offlineUpdate": "Yeesal",
+   "offlineError": "Yebbi bi antuwul. Xoolal sa lëkkaloo internet.",
+   "langLoading": "Làkk wi mu ngi yegsi…",
+   "wordsLoading": "Tekki bi mu ngi yegsi…",
+   "wordsOffline": "Amul internet: tekki baat yi amul. Yebbi leen ci Kocc-koccal.",
+   "ayahOne": "aaya",
+   "ayahFew": "aaya",
+   "ayahMany": "aaya",
+   "pluralRule": "none",
+   "contactDev": "Jokkool ak ki defar jëfekaay bi",
+   "emailCopied": "Màkkaanu imeel bi duppi nañu ko",
+   "downloadSize": "Dayo yebbi bi",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Màkka",
+   "Мединская": "Madiina"
+  },
+  "reader": {
+   "note": "Bind bu gàtt",
+   "copy": "Duppi",
+   "audio": "Kàddu",
+   "noteAdded": "Yokk nañu bind bu gàtt",
+   "noteRemoved": "Dindi nañu bind bu gàtt",
+   "copied": "Aaya bi duppi nañu ko",
+   "audioSoon": "Kàddu gi mu ngi daw",
+   "notReady": "Saar wii ñu ngi koy waajal",
+   "savedWords": "Baat yi ñu denc",
+   "ayahBg": "Ginnaaw aaya bi",
+   "bg_white": "Weex",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Wurus-wurus",
+   "bg_night": "Guddi",
+   "bg_black": "Ñuul",
+   "allSurahs": "Saar yépp",
+   "bookmarks": "Màndargay xët",
+   "wordSaved": "Baat bi denc nañu ko",
+   "saveWord": "Denc baat bi",
+   "empty": "Amul dara fii ba léegi",
+   "theme": "Melokaan",
+   "light": "Leer",
+   "darkMode": "Lëndëm",
+   "auto": "Moom ci boppam",
+   "close": "Tëj",
+   "bookmarkAdd": "Denc",
+   "unsaveWord": "Delloo",
+   "wordRemoved": "Baat bi dindi nañu ko ci yi ñu denc",
+   "readMode": "Anam bi ñuy jànge",
+   "whole": "Toftaloo",
+   "byPages": "Xët ak xët",
+   "quranFull": "Alxuraan bi yépp",
+   "translationMode": "Tekki",
+   "mode": "Anam",
+   "pages": "Xët yi",
+   "font": "Mbindin",
+   "reciter": "Jàngkat",
+   "bismillahTr": "Ci turu Yàlla, Yërëmaakoon bi, Jaglewaakoon bi",
+   "all": "Yépp",
+   "ready": "Pare na",
+   "withNotes": "Am bind yu gàtt",
+   "juz": "Juz",
+   "continue": "Kontine jàng",
+   "startReading": "Tàmbali jàng",
+   "bookmarksLow": "Màndargay xët",
+   "wordsInList": "Baat yi",
+   "readOf": "Jàng nañu ko",
+   "preparing": "Ñu ngi koy waajal",
+   "home": "Dalal",
+   "words": "Baat yi",
+   "subtitle": "Tekki baati Alxuraan ju Sell ji",
+   "audioError": "Kàddu gi manul yegsi",
+   "aaDownloadQ": "Yebbi kàddu aaya yépp yu jàngkat bii? Dafay jël palaas bu bare.",
+   "aaDeleteQ": "Far kàddu aaya yi ñu yebbi yu jàngkat bii?",
+   "aaError": "Kàddu gi manul yebbiku. Xoolal sa lëkkaloo.",
+   "aaOffline": "amul internet",
+   "copyWord": "Duppi",
+   "copiedShort": "Duppi nañu ko",
+   "showArExplain": "Leeral ci araab",
+   "hintWord": "Bësal ci benn baat",
+   "hintWordSub": "Tekki ak leeral",
+   "hintAyah": "Bësal ci limu aaya bi",
+   "hintAyahSub": "Màndarga, duppi, kàddu"
+  },
+  "ai_chat": {
+   "left": "{n} laaj ñoo des tey",
+   "hint": "Laaj",
+   "choose": "Lan laa wara leeral ci aaya bii?",
+   "c_tafsir": "Tafsiir",
+   "c_tajwid": "Tajwiid",
+   "q_tajwid": "Saytul aaya bii ci sàrti tajwiid: yan sàrt ñoo ci nekk, ci yan baat, ak nan lañu leen di jànge bu baax.",
+   "q_explain": "Leeralal tekki aaya bii ci tafsiir yu wóor, te wax ban gongikuwaay nga sukkandiku.",
+   "c_explain": "Leeral aaya bi",
+   "c_words": "Baat ak baat",
+   "c_context": "Li ko wër",
+   "c_surah": "Ci saar wii",
+   "c_themes": "Ponk yu mag yi",
+   "needPremium": "Ndimbalu IA bi ci Premium la bokk",
+   "subscribe": "Bindu",
+   "copy": "Duppi",
+   "copied": "Duppi nañu ko",
+   "error": "Tontu amul. Jéemaatal.",
+   "leftShort": "Li des: {n}",
+   "history": "Jaar-jaar",
+   "backToChat": "Waxtaan",
+   "newChat": "Waxtaan bu bees",
+   "noChats": "Amul waxtaan yu ñu denc ba léegi",
+   "expand": "Ekraŋ bu mat",
+   "collapse": "Wàññi",
+   "ayahWord": "aaya"
+  },
+  "ai_history": {
+   "history": "Jaar-jaar",
+   "bills": "Këyiti fey",
+   "deleteAll": "Far lépp",
+   "deleteAllText": "Far jaar-jaaru ñaan yépp? Lii manul dellusi.",
+   "emptyHistory": "Amul ñaanu IA ba léegi",
+   "emptyBills": "Amul fey ba léegi",
+   "paid": "Fey nañu",
+   "managePlay": "Saytu ci Google Play"
+  },
+  "mp3": {
+   "reciters": "Jàngkat yi",
+   "all": "Ñépp",
+   "listen": "Déglu saar yi",
+   "nowPlaying": "Mu ngi daw léegi",
+   "tapToListen": "MP3 bu saar wi",
+   "pickSurah": "Tànnal benn saar ci suuf",
+   "notAvailable": "Jàngkat bii amu ko",
+   "loading": "Jàngkat yi ñu ngi yegsi…",
+   "loadError": "Jàngkat yi manuñu yegsi. Xoolal sa lëkkaloo.",
+   "playError": "Kàddu gi manul daw",
+   "retry": "Jéemaat",
+   "searchReciter": "Seet jàngkat",
+   "variants": "njàng",
+   "shuffle": "Jaxase",
+   "repeat": "Baamtu saar wi",
+   "download": "Yebbi",
+   "downloadError": "Saar wi manul yebbiku",
+   "deleteDownload": "Dindi saar wi ñu yebbi ci telefon bii?",
+   "delete": "Dindi",
+   "cancel": "Neenal",
+   "surahsShort": "saar",
+   "reciter": "Jàngkat",
+   "surahs": "Saar yi",
+   "downloadAllQ": "Yebbi saar yépp yu jàngkat bii? Dafay jël palaas bu bare.",
+   "deleteAllQ": "Far saar yi ñu yebbi yu jàngkat bii?",
+   "size": "Dayo",
+   "allSurahsN": "Saar yépp",
+   "left": "Li des ngir yebbi",
+   "sizeUnknown": "Dayo bi manul xamu",
+   "noNet": "Amul lëkkaloo internet",
+   "noNetHint": "Bu internet amul, saar yi ñu yebbi rekk ñoo am",
+   "more": "Yeneen"
+  },
+  "premium": {
+   "title": "Premium ak ndimbalu IA",
+   "perDay": "Laaj ci bés bu nekk",
+   "period": "DIIR",
+   "p_day": "Bés",
+   "p_week": "Ayu-bés",
+   "p_2weeks": "2 ayu-bés",
+   "p_month": "Weer",
+   "p_6months": "6 weer",
+   "p_year": "At",
+   "per_week": "ci ayu-bés",
+   "per_month": "ci weer",
+   "per_6months": "ci 6 weer",
+   "per_year": "ci at",
+   "total": "{n} laaj ci lépp · {p} ci 100 laaj",
+   "buy": "Jël ko ci {p}",
+   "renew": "Dafay yeesalu moom ci boppam. Man nga ko neenal saa su nekk ci Google Play.",
+   "pending": "Fey bi ñu ngi koy liggéey. Premium dina taal moom ci boppam.",
+   "notDone": "Jënd bi mujjul",
+   "forAccount": "Premium dees na ko lëkkale ak sàq bi:",
+   "transferTitle": "Abonmaa bi ci beneen sàq la nekk",
+   "transferText": "Abonmaa bii fey nañu ko, waaye ak beneen sàqu jëfekaay bi la lëkkaloo. Toxal Premium ci sàq bi fi nekk? Ndimbalu IA bi dees na ko fey ci beneen sàq bi.",
+   "transferYes": "Toxal",
+   "transferNo": "Neenal",
+   "linkHere": "Lëkkale ak sàq bii",
+   "subscribed": "Bindu nga",
+   "alreadyOwned": "Am nga palaŋ bii ba noppi"
+  },
+  "profile": {
+   "signIn": "Dugg",
+   "profile": "Xëtu boroom",
+   "guestTitle": "Duggoo",
+   "guestText": "Duggal ngir denc màndarga yi ak baat yi ci niir bi te ubbi Premium ak IA",
+   "localOnly": "Léegi lépp ci telefon bii rekk lañu koy denc",
+   "linked": "Sàqu Google lëkkaloo na",
+   "ofAyahs": "ci {n} aaya yu Alxuraan",
+   "surahsDone": "Saar yu mat: {n}",
+   "ayahsRead": "aaya yi ñu jàng",
+   "premText": "Dina ñëw léegi",
+   "aiTitle": "Ndimbalu IA",
+   "aiSub": "Leeral ak tontu ci aaya yi ak baat yi",
+   "aiSoon": "Dina am léegi",
+   "cancelSub": "Neenal abonmaa bi",
+   "deleteProfile": "Far xëtu boroom",
+   "deleteQ": "Far xëtu boroom?",
+   "deleteText": "Sa sàq ak lépp lu ci nekk (màndarga yi, baat yi ñu denc, yokkute njàng mi ak jaar-jaaru IA) dees na leen far ci serwëër bi ak ci telefon bii. Lii manul dellusi.\n\nLii neenalul sa abonmaa Google Play.",
+   "cancelSubQ": "Neenal abonmaa bi?",
+   "cancelSubText": "Google Play dina ubbiku, foofu nga mana neenale abonmaa bi. Premium ak ndimbalu IA bi dinañu liggéey ba diir bi ñu fey jeex.",
+   "keepSub": "Téye",
+   "toCancel": "Waaw, neenal",
+   "cancel": "Dellu",
+   "delete": "Far",
+   "signOut": "Génn",
+   "subBlockTitle": "Jëkkal neenal sa abonmaa",
+   "subBlockText": "Am nga abonmaa Premium buy yeesalu moom ci boppam. Far sa sàq du ko neenal: Google Play dina kontine di la feyloo. Neenalal abonmaa bi ci Google Play, ginnaaw ga nga mana far sa sàq.",
+   "delWillTitle": "Dees na leen far ba fàww:",
+   "delBookmarks": "Màndargay xët",
+   "delWords": "Baat yi ñu denc",
+   "delProgress": "Yokkute njàng mi",
+   "delAiHistory": "Jaar-jaaru IA",
+   "delSubNote": "Lii neenalul sa abonmaa Google Play.",
+   "subNextTitle": "Li ci topp:",
+   "subOpensPlay": "Google Play dina ubbiku",
+   "subWorksUntil": "Premium day liggéey ba diir bi jeex",
+   "subNoCharges": "Amul fey bu bees"
+  },
+  "onboarding": {
+   "lang": "LÀKK",
+   "syncTitle": "Duggal te denc lépp",
+   "syncText": "Màndarga yi ak baat yi ci niir bi, fi nga tollu ci njàng mi ci jumtukaay bu nekk",
+   "premTitle": "Premium ak IA",
+   "premText": "Am na bu nga duggee",
+   "google": "Dugg ak Google",
+   "skip": "Tëb",
+   "terms": "Boo kontinee, nangu nga Sàrt yi ak Politigu Sutura bi",
+   "soon": "Dugg ak Google dina ñëw léegi",
+   "netError": "Amul internet. Làkk wi yebbiwuñu ko. Lëkkalool te jéemaat",
+   "retry": "Jéemaat",
+   "loading": "Làkk wi mu ngi yegsi…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Dencukaayu làkk wi giseesu ko ci GitHub (404). Xoolal turu sàq bi, ndax dencukaay bi ñépp la ubbil te ndax dencukaay yi ci reen bi lañu nekk",
+   "failed": "Dugg bi antuwul. Jéemaatal"
+  },
+  "legal": {
+   "terms": "Sàrt yi",
+   "privacy": "Sutura",
+   "offline": "Manul yegsi. Xoolal sa lëkkaloo internet te jéemaat."
+  },
+  "recite": {
+   "mode_voice": "Tari",
+   "voiceTap": "Bësal te tari",
+   "voiceListening": "Maa ngi déglu",
+   "voiceLoading": "Royukaay bi mu ngi yegsi…",
+   "voiceNoStt": "Xàmmee wax amul. Yebbil royukaay bi ci suuf.",
+   "voiceNoArabic": "Dugal baat ci araab samp-eesu ko. Yebbil royukaay bi ci suuf.",
+   "voiceMic": "Amul ndigalu mikro. Mayal ko ci kocc-koccalu telefon bi.",
+   "voiceLoad": "Xàmmee bi manul tàmbali. Jéemaatal.",
+   "voiceUseSystem": "Jëfandikul xàmmee bu sistem bi",
+   "voiceErr": "Njuumte",
+   "voiceDone": "Jeex na",
+   "tileErr": "njuumte",
+   "tileTime": "waxtu",
+   "tileHints": "ndimbal yu ndaw",
+   "repeat": "Baamtu",
+   "asrLog": "Bindu xàmmee",
+   "asrCopy": "Duppi",
+   "modelTitle": "Xàmmee tari bu wér",
+   "modelSub": "Royukaayu Alxuraan, 60 MB. Day liggéey te amul internet",
+   "modelDownload": "Yebbi",
+   "modelCancel": "Neenal",
+   "modelDelete": "Far",
+   "modelReady": "Royukaay bi samp nañu ko",
+   "modelError": "Yebbi bi antuwul. Xoolal sa lëkkaloo",
+   "surahOf": "Saar {n} ci {t}",
+   "pageOf": "Xët {p} ci {n}",
+   "voiceNoNet": "Amul internet. Yebbil royukaayu Alxuraan ci Kocc-koccal: day liggéey te amul internet.",
+   "reciteClose": "Tëj",
+   "hint_read": "Taril ak baat bu kawe",
+   "hint_readSub": "Mbind mi dañu ko nëbb. Baat yi dañuy feeñ boo leen di tari.",
+   "hint_hint": "Bësal ci limu benn aaya",
+   "hint_hintSub": "Ndimbal bu ndaw: baat bi ci topp day feeñ ab diir bu gàtt.",
+   "hint_err": "Njuumte: aaya bi waat",
+   "hint_errSub": "Aaya bi day nëbbuwaat. Tari ko ci ndoorte li.",
+   "hint_start": "Tàmbali"
+  },
+  "rate": {
+   "title": "Joxal jëfekaay 114 ay poñ",
+   "cancel": "Neenal"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

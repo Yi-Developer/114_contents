@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "el",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ΛΕΞΗ ΠΡΟΣ ΛΕΞΗ",
+   "search": "Αναζήτηση σούρας…",
+   "prev": "‹  Προηγούμενη",
+   "next": "Επόμενη  ›",
+   "surah": "ΣΟΥΡΑ",
+   "meaning": "Σημασία",
+   "ayahs": "Εδάφια",
+   "ayah": "Εδάφιο",
+   "settings": "Ρυθμίσεις",
+   "display": "Εμφάνιση",
+   "showTranslation": "Εμφάνιση μετάφρασης",
+   "showTranslit": "Εμφάνιση μεταγραφής",
+   "arFontSize": "Μέγεθος αραβικής γραμματοσειράς",
+   "trFontSize": "Μέγεθος γραμματοσειράς μετάφρασης",
+   "translitSize": "Μέγεθος μεταγραφής",
+   "sidebarColor": "Χρώμα σελίδας σούρας",
+   "parchment": "Περγαμηνή",
+   "white": "Λευκό",
+   "dark": "Σκούρο",
+   "wordAlign": "Στοίχιση λέξεων",
+   "center": "Κέντρο",
+   "rtlAlign": "Από δεξιά προς τα αριστερά",
+   "appLang": "Γλώσσα εφαρμογής",
+   "langSoon": "Σύντομα",
+   "arFont": "Γραμματοσειρά σούρας",
+   "trFont": "Γραμματοσειρά μετάφρασης",
+   "both": "Και τα δύο",
+   "fullMeaning": "ΠΛΗΡΗΣ ΣΗΜΑΣΙΑ",
+   "noTranslation": "Η μετάφραση για αυτή τη γλώσσα θα προστεθεί αργότερα.",
+   "done": "Τέλος",
+   "notes": "Σημειώσεις",
+   "noNotes": "Δεν υπάρχουν ακόμη σημειώσεις",
+   "offlineTitle": "Μεταφράσεις εκτός σύνδεσης",
+   "offlineHint": "Οι μεταφράσεις των λέξεων φορτώνονται από το διαδίκτυο. Κατεβάστε τες για να διαβάζετε εκτός σύνδεσης.",
+   "offlineDownload": "Λήψη",
+   "offlineReady": "Έγινε λήψη · διαθέσιμο εκτός σύνδεσης",
+   "offlineDelete": "Διαγραφή",
+   "offlineUpdate": "Ενημέρωση",
+   "offlineError": "Η λήψη απέτυχε. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο.",
+   "langLoading": "Φόρτωση γλώσσας…",
+   "wordsLoading": "Φόρτωση μετάφρασης…",
+   "wordsOffline": "Χωρίς διαδίκτυο: οι μεταφράσεις των λέξεων δεν είναι διαθέσιμες. Κατεβάστε τες στις Ρυθμίσεις.",
+   "ayahOne": "εδάφιο",
+   "ayahFew": "εδάφια",
+   "ayahMany": "εδάφια",
+   "pluralRule": "en",
+   "contactDev": "Επικοινωνία με τον προγραμματιστή",
+   "emailCopied": "Το email αντιγράφηκε",
+   "downloadSize": "Μέγεθος λήψης",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Μέκκα",
+   "Мединская": "Μεδίνα"
+  },
+  "reader": {
+   "note": "Σημείωση",
+   "copy": "Αντιγραφή",
+   "audio": "Ήχος",
+   "noteAdded": "Η σημείωση προστέθηκε",
+   "noteRemoved": "Η σημείωση αφαιρέθηκε",
+   "copied": "Το εδάφιο αντιγράφηκε",
+   "audioSoon": "Αναπαραγωγή ήχου",
+   "notReady": "Αυτή η σούρα είναι υπό προετοιμασία",
+   "savedWords": "Αποθηκευμένες λέξεις",
+   "ayahBg": "Φόντο εδαφίου",
+   "bg_white": "Λευκό",
+   "bg_sepia": "Σέπια",
+   "bg_grey": "Γκρι",
+   "bg_night": "Νύχτα",
+   "bg_black": "Μαύρο",
+   "allSurahs": "Όλες οι σούρες",
+   "bookmarks": "Σελιδοδείκτες",
+   "wordSaved": "Η λέξη αποθηκεύτηκε",
+   "saveWord": "Αποθήκευση λέξης",
+   "empty": "Δεν υπάρχει τίποτα εδώ ακόμη",
+   "theme": "Θέμα",
+   "light": "Φωτεινό",
+   "darkMode": "Σκούρο",
+   "auto": "Αυτόματο",
+   "close": "Κλείσιμο",
+   "bookmarkAdd": "Αποθήκευση",
+   "unsaveWord": "Αναίρεση",
+   "wordRemoved": "Η λέξη αφαιρέθηκε από τις αποθηκευμένες",
+   "readMode": "Λειτουργία ανάγνωσης",
+   "whole": "Συνεχής",
+   "byPages": "Ανά σελίδα",
+   "quranFull": "Ολόκληρο το Κοράνι",
+   "translationMode": "Μετάφραση",
+   "mode": "Λειτουργία",
+   "pages": "Σελίδες",
+   "font": "Γραμματοσειρά",
+   "reciter": "Απαγγέλλων",
+   "bismillahTr": "Στο όνομα του Αλλάχ, του Παντελεήμονα, του Πολυεύσπλαχνου",
+   "all": "Όλες",
+   "ready": "Έτοιμες",
+   "withNotes": "Με σημειώσεις",
+   "juz": "Τζουζ",
+   "continue": "Συνέχεια ανάγνωσης",
+   "startReading": "Έναρξη ανάγνωσης",
+   "bookmarksLow": "Σελιδοδείκτες",
+   "wordsInList": "Λέξεις",
+   "readOf": "Διαβάστηκε",
+   "preparing": "Υπό προετοιμασία",
+   "home": "Αρχική",
+   "words": "Λέξεις",
+   "subtitle": "Σημασίες των λέξεων του Ιερού Κορανίου",
+   "audioError": "Δεν ήταν δυνατή η φόρτωση του ήχου",
+   "aaDownloadQ": "Λήψη του ήχου όλων των εδαφίων αυτού του απαγγέλλοντος; Καταλαμβάνει πολύ χώρο.",
+   "aaDeleteQ": "Διαγραφή του ληφθέντος ήχου των εδαφίων αυτού του απαγγέλλοντος;",
+   "aaError": "Δεν ήταν δυνατή η λήψη του ήχου. Ελέγξτε τη σύνδεσή σας.",
+   "aaOffline": "εκτός σύνδεσης",
+   "copyWord": "Αντιγραφή",
+   "copiedShort": "Αντιγράφηκε",
+   "showArExplain": "Αραβική εξήγηση",
+   "hintWord": "Πατήστε μια λέξη",
+   "hintWordSub": "Μετάφραση και εξήγηση",
+   "hintAyah": "Πατήστε τον αριθμό του εδαφίου",
+   "hintAyahSub": "Σελιδοδείκτης, αντιγραφή, ήχος"
+  },
+  "ai_chat": {
+   "left": "Απομένουν {n} ερωτήσεις σήμερα",
+   "hint": "Ρωτήστε",
+   "choose": "Τι να εξηγήσω σε αυτό το εδάφιο;",
+   "c_tafsir": "Ταφσίρ",
+   "c_tajwid": "Τατζουίντ",
+   "q_tajwid": "Ανάλυσε αυτό το εδάφιο σύμφωνα με τους κανόνες του τατζουίντ: ποιοι κανόνες εμφανίζονται, σε ποιες λέξεις και πώς διαβάζονται σωστά.",
+   "q_explain": "Εξήγησε τη σημασία αυτού του εδαφίου με βάση αξιόπιστα ταφσίρ και ανάφερε τις πηγές στις οποίες στηρίζεσαι.",
+   "c_explain": "Εξήγηση εδαφίου",
+   "c_words": "Λέξη προς λέξη",
+   "c_context": "Συμφραζόμενα",
+   "c_surah": "Σχετικά με αυτή τη σούρα",
+   "c_themes": "Κύρια θέματα",
+   "needPremium": "Ο βοηθός ΤΝ ανήκει στο Premium",
+   "subscribe": "Εγγραφή",
+   "copy": "Αντιγραφή",
+   "copied": "Αντιγράφηκε",
+   "error": "Δεν ήταν δυνατή η λήψη απάντησης. Δοκιμάστε ξανά.",
+   "leftShort": "Απομένουν: {n}",
+   "history": "Ιστορικό",
+   "backToChat": "Συνομιλία",
+   "newChat": "Νέα συνομιλία",
+   "noChats": "Δεν υπάρχουν ακόμη αποθηκευμένες συνομιλίες",
+   "expand": "Πλήρης οθόνη",
+   "collapse": "Σύμπτυξη",
+   "ayahWord": "εδάφιο"
+  },
+  "ai_history": {
+   "history": "Ιστορικό",
+   "bills": "Αποδείξεις",
+   "deleteAll": "Διαγραφή όλων",
+   "deleteAllText": "Διαγραφή όλου του ιστορικού αιτημάτων; Η ενέργεια δεν αναιρείται.",
+   "emptyHistory": "Δεν υπάρχουν ακόμη αιτήματα ΤΝ",
+   "emptyBills": "Δεν υπάρχουν ακόμη πληρωμές",
+   "paid": "Πληρώθηκε",
+   "managePlay": "Διαχείριση στο Google Play"
+  },
+  "mp3": {
+   "reciters": "Απαγγέλλοντες",
+   "all": "Όλοι",
+   "listen": "Ακρόαση σουρών",
+   "nowPlaying": "Αναπαράγεται τώρα",
+   "tapToListen": "MP3 της σούρας",
+   "pickSurah": "Επιλέξτε μια σούρα παρακάτω",
+   "notAvailable": "Δεν υπάρχει από αυτόν τον απαγγέλλοντα",
+   "loading": "Φόρτωση απαγγελλόντων…",
+   "loadError": "Δεν ήταν δυνατή η φόρτωση των απαγγελλόντων. Ελέγξτε τη σύνδεσή σας.",
+   "playError": "Δεν ήταν δυνατή η αναπαραγωγή του ήχου",
+   "retry": "Επανάληψη",
+   "searchReciter": "Αναζήτηση απαγγέλλοντος",
+   "variants": "απαγγελίες",
+   "shuffle": "Τυχαία σειρά",
+   "repeat": "Επανάληψη σούρας",
+   "download": "Λήψη",
+   "downloadError": "Δεν ήταν δυνατή η λήψη της σούρας",
+   "deleteDownload": "Αφαίρεση της ληφθείσας σούρας από αυτό το τηλέφωνο;",
+   "delete": "Αφαίρεση",
+   "cancel": "Ακύρωση",
+   "surahsShort": "σούρες",
+   "reciter": "Απαγγέλλων",
+   "surahs": "Σούρες",
+   "downloadAllQ": "Λήψη όλων των σουρών αυτού του απαγγέλλοντος; Καταλαμβάνει πολύ χώρο.",
+   "deleteAllQ": "Διαγραφή των ληφθεισών σουρών αυτού του απαγγέλλοντος;",
+   "size": "Μέγεθος",
+   "allSurahsN": "Όλες οι σούρες",
+   "left": "Απομένει για λήψη",
+   "sizeUnknown": "Δεν ήταν δυνατή η εύρεση του μεγέθους",
+   "noNet": "Δεν υπάρχει σύνδεση στο διαδίκτυο",
+   "noNetHint": "Εκτός σύνδεσης είναι διαθέσιμες μόνο οι ληφθείσες σούρες",
+   "more": "Περισσότερα"
+  },
+  "premium": {
+   "title": "Premium με βοηθό ΤΝ",
+   "perDay": "Ερωτήσεις ανά ημέρα",
+   "period": "ΠΕΡΙΟΔΟΣ",
+   "p_day": "Ημέρα",
+   "p_week": "Εβδομάδα",
+   "p_2weeks": "2 εβδομάδες",
+   "p_month": "Μήνας",
+   "p_6months": "6 μήνες",
+   "p_year": "Έτος",
+   "per_week": "ανά εβδομάδα",
+   "per_month": "ανά μήνα",
+   "per_6months": "ανά 6 μήνες",
+   "per_year": "ανά έτος",
+   "total": "{n} ερωτήσεις συνολικά · {p} ανά 100 ερωτήσεις",
+   "buy": "Απόκτηση με {p}",
+   "renew": "Ανανεώνεται αυτόματα. Ακυρώστε οποτεδήποτε στο Google Play.",
+   "pending": "Η πληρωμή είναι υπό επεξεργασία. Το Premium θα ενεργοποιηθεί αυτόματα.",
+   "notDone": "Η αγορά δεν ολοκληρώθηκε",
+   "forAccount": "Το Premium θα συνδεθεί με τον λογαριασμό:",
+   "transferTitle": "Η συνδρομή βρίσκεται σε άλλον λογαριασμό",
+   "transferText": "Αυτή η συνδρομή έχει πληρωθεί, αλλά είναι συνδεδεμένη με άλλον λογαριασμό της εφαρμογής. Μεταφορά του Premium στον τρέχοντα λογαριασμό; Στον άλλον λογαριασμό ο βοηθός ΤΝ θα απενεργοποιηθεί.",
+   "transferYes": "Μεταφορά",
+   "transferNo": "Ακύρωση",
+   "linkHere": "Σύνδεση με αυτόν τον λογαριασμό",
+   "subscribed": "Έγινε εγγραφή",
+   "alreadyOwned": "Έχετε ήδη αυτό το πρόγραμμα"
+  },
+  "profile": {
+   "signIn": "Σύνδεση",
+   "profile": "Προφίλ",
+   "guestTitle": "Δεν έχετε συνδεθεί",
+   "guestText": "Συνδεθείτε για να κρατάτε σελιδοδείκτες και λέξεις στο cloud και να ξεκλειδώσετε το Premium με ΤΝ",
+   "localOnly": "Προς το παρόν όλα αποθηκεύονται μόνο σε αυτό το τηλέφωνο",
+   "linked": "Ο λογαριασμός Google συνδέθηκε",
+   "ofAyahs": "από τα {n} εδάφια του Κορανίου",
+   "surahsDone": "Ολόκληρες σούρες: {n}",
+   "ayahsRead": "εδάφια διαβάστηκαν",
+   "premText": "Έρχεται σύντομα",
+   "aiTitle": "Βοηθός ΤΝ",
+   "aiSub": "Εξηγήσεις και απαντήσεις για εδάφια και λέξεις",
+   "aiSoon": "Διαθέσιμο σύντομα",
+   "cancelSub": "Ακύρωση συνδρομής",
+   "deleteProfile": "Διαγραφή προφίλ",
+   "deleteQ": "Διαγραφή προφίλ;",
+   "deleteText": "Ο λογαριασμός σας και όλα τα δεδομένα του (σελιδοδείκτες, αποθηκευμένες λέξεις, πρόοδος ανάγνωσης και ιστορικό ΤΝ) θα διαγραφούν από τον διακομιστή και από αυτό το τηλέφωνο. Η ενέργεια δεν αναιρείται.\n\nΗ συνδρομή σας στο Google Play δεν ακυρώνεται με αυτό.",
+   "cancelSubQ": "Ακύρωση συνδρομής;",
+   "cancelSubText": "Θα ανοίξει το Google Play, όπου μπορείτε να ακυρώσετε τη συνδρομή. Το Premium και ο βοηθός ΤΝ θα λειτουργούν έως το τέλος της πληρωμένης περιόδου.",
+   "keepSub": "Διατήρηση",
+   "toCancel": "Ναι, ακύρωση",
+   "cancel": "Πίσω",
+   "delete": "Διαγραφή",
+   "signOut": "Αποσύνδεση",
+   "subBlockTitle": "Ακυρώστε πρώτα τη συνδρομή σας",
+   "subBlockText": "Έχετε συνδρομή Premium που ανανεώνεται αυτόματα. Η διαγραφή του λογαριασμού δεν την ακυρώνει: το Google Play θα συνέχιζε να σας χρεώνει. Ακυρώστε τη συνδρομή στο Google Play και μετά μπορείτε να διαγράψετε τον λογαριασμό.",
+   "delWillTitle": "Θα διαγραφούν οριστικά:",
+   "delBookmarks": "Σελιδοδείκτες",
+   "delWords": "Αποθηκευμένες λέξεις",
+   "delProgress": "Πρόοδος ανάγνωσης",
+   "delAiHistory": "Ιστορικό ΤΝ",
+   "delSubNote": "Η συνδρομή σας στο Google Play δεν ακυρώνεται με αυτό.",
+   "subNextTitle": "Τι θα γίνει στη συνέχεια:",
+   "subOpensPlay": "Θα ανοίξει το Google Play",
+   "subWorksUntil": "Το Premium λειτουργεί έως το τέλος της περιόδου",
+   "subNoCharges": "Καμία νέα χρέωση"
+  },
+  "onboarding": {
+   "lang": "ΓΛΩΣΣΑ",
+   "syncTitle": "Συνδεθείτε και δεν θα χαθεί τίποτα",
+   "syncText": "Σελιδοδείκτες και λέξεις στο cloud, σημείο ανάγνωσης σε κάθε συσκευή",
+   "premTitle": "Premium με ΤΝ",
+   "premText": "Διαθέσιμο μετά τη σύνδεση",
+   "google": "Σύνδεση με Google",
+   "skip": "Παράλειψη",
+   "terms": "Συνεχίζοντας, αποδέχεστε τους Όρους και την Πολιτική απορρήτου",
+   "soon": "Η σύνδεση με Google έρχεται σύντομα",
+   "netError": "Χωρίς διαδίκτυο. Η γλώσσα δεν κατέβηκε. Συνδεθείτε και δοκιμάστε ξανά",
+   "retry": "Επανάληψη",
+   "loading": "Φόρτωση γλώσσας…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Το αρχείο γλώσσας δεν βρέθηκε στο GitHub (404). Ελέγξτε το όνομα του λογαριασμού, αν το αποθετήριο είναι δημόσιο και αν τα αρχεία βρίσκονται στη ρίζα του",
+   "failed": "Η σύνδεση απέτυχε. Δοκιμάστε ξανά"
+  },
+  "legal": {
+   "terms": "Όροι",
+   "privacy": "Απόρρητο",
+   "offline": "Η φόρτωση απέτυχε. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά."
+  },
+  "recite": {
+   "mode_voice": "Από μνήμης",
+   "voiceTap": "Πατήστε και απαγγείλετε",
+   "voiceListening": "Ακούω",
+   "voiceLoading": "Φόρτωση μοντέλου…",
+   "voiceNoStt": "Η αναγνώριση ομιλίας δεν είναι διαθέσιμη. Κατεβάστε το μοντέλο παρακάτω.",
+   "voiceNoArabic": "Η αραβική φωνητική εισαγωγή δεν είναι εγκατεστημένη. Κατεβάστε το μοντέλο παρακάτω.",
+   "voiceMic": "Δεν υπάρχει πρόσβαση στο μικρόφωνο. Επιτρέψτε την στις ρυθμίσεις του τηλεφώνου.",
+   "voiceLoad": "Δεν ήταν δυνατή η εκκίνηση της αναγνώρισης. Δοκιμάστε ξανά.",
+   "voiceUseSystem": "Χρήση της αναγνώρισης του συστήματος",
+   "voiceErr": "Λάθος",
+   "voiceDone": "Τέλος",
+   "tileErr": "λάθη",
+   "tileTime": "χρόνος",
+   "tileHints": "υποδείξεις",
+   "repeat": "Επανάληψη",
+   "asrLog": "Αρχείο καταγραφής αναγνώρισης",
+   "asrCopy": "Αντιγραφή",
+   "modelTitle": "Ακριβής αναγνώριση της απαγγελίας",
+   "modelSub": "Μοντέλο Κορανίου, 60 MB. Λειτουργεί εκτός σύνδεσης",
+   "modelDownload": "Λήψη",
+   "modelCancel": "Ακύρωση",
+   "modelDelete": "Διαγραφή",
+   "modelReady": "Το μοντέλο εγκαταστάθηκε",
+   "modelError": "Η λήψη απέτυχε. Ελέγξτε τη σύνδεσή σας",
+   "surahOf": "Σούρα {n} από {t}",
+   "pageOf": "Σελίδα {p} από {n}",
+   "voiceNoNet": "Χωρίς διαδίκτυο. Κατεβάστε το μοντέλο Κορανίου στις Ρυθμίσεις: λειτουργεί εκτός σύνδεσης.",
+   "reciteClose": "Κλείσιμο",
+   "hint_read": "Απαγγείλετε φωναχτά",
+   "hint_readSub": "Το κείμενο είναι κρυμμένο. Οι λέξεις εμφανίζονται καθώς τις απαγγέλλετε.",
+   "hint_hint": "Πατήστε τον αριθμό ενός εδαφίου",
+   "hint_hintSub": "Υπόδειξη: η επόμενη λέξη εμφανίζεται για μια στιγμή.",
+   "hint_err": "Λάθος: το εδάφιο ξανά",
+   "hint_errSub": "Το εδάφιο κρύβεται ξανά. Απαγγείλετέ το από την αρχή.",
+   "hint_start": "Έναρξη"
+  },
+  "rate": {
+   "title": "Αξιολογήστε την εφαρμογή 114",
+   "cancel": "Ακύρωση"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

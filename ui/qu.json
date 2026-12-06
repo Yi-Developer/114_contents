@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "qu",
+ "groups": {
+  "app": {
+   "subtitle": "114 · SIMIMANTA SIMI",
+   "search": "Surata maskay…",
+   "prev": "‹  Ñawpaq",
+   "next": "Qatiq  ›",
+   "surah": "SURA",
+   "meaning": "Ima niyta munan",
+   "ayahs": "Ayakuna",
+   "ayah": "Aya",
+   "settings": "Allichaykuna",
+   "display": "Rikuchiy",
+   "showTranslation": "T'ikrasqata rikuchiy",
+   "showTranslit": "Imayna rimasqanta rikuchiy",
+   "arFontSize": "Arabe qillqap sayaynin",
+   "trFontSize": "T'ikrasqa qillqap sayaynin",
+   "translitSize": "Imayna rimasqanpa sayaynin",
+   "sidebarColor": "Surap rapinpa llimp'in",
+   "parchment": "Qara rapi",
+   "white": "Yuraq",
+   "dark": "Tutayaq",
+   "wordAlign": "Simikunap churakuynin",
+   "center": "Chawpipi",
+   "rtlAlign": "Pañamanta lloq'eman",
+   "appLang": "Ruranapa simin",
+   "langSoon": "Kunallan",
+   "arFont": "Surap qillqan",
+   "trFont": "T'ikrasqap qillqan",
+   "both": "Iskaynin",
+   "fullMeaning": "TUKUY IMA NIYTA MUNASQAN",
+   "noTranslation": "Kay simipaq t'ikrasqaqa qhepaman yapakunqa.",
+   "done": "Ña",
+   "notes": "Yuyarinakuna",
+   "noNotes": "Manaraq yuyarinakuna kanchu",
+   "offlineTitle": "Mana internetniyoq t'ikrasqakuna",
+   "offlineHint": "Simikunap t'ikrasqanqa internetmanta chayamun. Uraykachiy mana internetniyoq ñawinchanaykipaq.",
+   "offlineDownload": "Uraykachiy",
+   "offlineReady": "Uraykachisqa · mana internetniyoq kan",
+   "offlineDelete": "Chinkachiy",
+   "offlineUpdate": "Musuqyachiy",
+   "offlineError": "Uraykachiyqa manan atikunchu. Internet t'inkiyniykita qhaway.",
+   "langLoading": "Simi chayamushan…",
+   "wordsLoading": "T'ikrasqa chayamushan…",
+   "wordsOffline": "Mana internet kanchu: simikunap t'ikrasqan mana kanchu. Allichaykunapi uraykachiy.",
+   "ayahOne": "aya",
+   "ayahFew": "aya",
+   "ayahMany": "aya",
+   "pluralRule": "none",
+   "contactDev": "Ruraqwan rimay",
+   "emailCopied": "Correo electrónico tarina kopyasqa",
+   "downloadSize": "Uraykachiypa sayaynin",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Yuyarina",
+   "copy": "Kopyay",
+   "audio": "Uyarina",
+   "noteAdded": "Yuyarina yapasqa",
+   "noteRemoved": "Yuyarina qechusqa",
+   "copied": "Aya kopyasqa",
+   "audioSoon": "Uyarina waqashan",
+   "notReady": "Kay suraqa wakichikushan",
+   "savedWords": "Waqaychasqa simikuna",
+   "ayahBg": "Ayap qhepan",
+   "bg_white": "Yuraq",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Oqe",
+   "bg_night": "Tuta",
+   "bg_black": "Yana",
+   "allSurahs": "Llapan surakuna",
+   "bookmarks": "Rapi sanankuna",
+   "wordSaved": "Simi waqaychasqa",
+   "saveWord": "Simita waqaychay",
+   "empty": "Manaraq imapas kaypi kanchu",
+   "theme": "Rikch'ay",
+   "light": "K'anchay",
+   "darkMode": "Tutayaq",
+   "auto": "Kikillanmanta",
+   "close": "Wichq'ay",
+   "bookmarkAdd": "Waqaychay",
+   "unsaveWord": "Kutichiy",
+   "wordRemoved": "Simi waqaychasqakunamanta qechusqa",
+   "readMode": "Imayna ñawinchay",
+   "whole": "Qatilla",
+   "byPages": "Rapi rapimanta",
+   "quranFull": "Tukuy Qoran",
+   "translationMode": "T'ikrasqa",
+   "mode": "Imayna",
+   "pages": "Rapikuna",
+   "font": "Qillqa",
+   "reciter": "Ñawinchaq",
+   "bismillahTr": "Allahpa sutinpi, Khuyapayaq, Llakipayaq",
+   "all": "Llapan",
+   "ready": "Wakichisqa",
+   "withNotes": "Yuyarinayoq",
+   "juz": "Juz",
+   "continue": "Ñawinchayta qatiy",
+   "startReading": "Ñawinchayta qallariy",
+   "bookmarksLow": "Rapi sanankuna",
+   "wordsInList": "Simikuna",
+   "readOf": "Ñawinchasqa",
+   "preparing": "Wakichikushan",
+   "home": "Qallariy",
+   "words": "Simikuna",
+   "subtitle": "Ch'uya Qoranpa siminkuna ima niyta munasqan",
+   "audioError": "Uyarinaqa manan chayamuyta atinchu",
+   "aaDownloadQ": "Kay ñawinchaqpa llapan ayankunap uyarinanta uraykachiyta munankichu? Askha k'itita hap'in.",
+   "aaDeleteQ": "Kay ñawinchaqpa uraykachisqa ayakunap uyarinanta chinkachiyta munankichu?",
+   "aaError": "Uyarinaqa manan uraykachiyta atikunchu. T'inkiyniykita qhaway.",
+   "aaOffline": "mana internetniyoq",
+   "copyWord": "Kopyay",
+   "copiedShort": "Kopyasqa",
+   "showArExplain": "Arabe simipi sut'inchay",
+   "hintWord": "Huk simita ñit'iy",
+   "hintWordSub": "T'ikrasqa, sut'inchaypas",
+   "hintAyah": "Ayap yupayninta ñit'iy",
+   "hintAyahSub": "Sanan, kopyay, uyarina"
+  },
+  "ai_chat": {
+   "left": "Kunan p'unchay {n} tapuykuna puchun",
+   "hint": "Tapuy",
+   "choose": "Kay ayapi imatataq sut'inchasaq?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Kay ayata tajwid kamachiykunaman hina t'aqwiy: mayqen kamachiykunataq kan, mayqen simikunapi, imaynatataq allinta ñawinchakun.",
+   "q_explain": "Kay aya ima niyta munasqanta iñiy atina tafsirkunaman hina sut'inchay, hinaspa mayqen pukyukunapi sayasqaykita willay.",
+   "c_explain": "Ayata sut'inchay",
+   "c_words": "Simimanta simi",
+   "c_context": "Muyuriqnin",
+   "c_surah": "Kay suramanta",
+   "c_themes": "Hatun rimanakuna",
+   "needPremium": "IA yanapaqqa Premiumpa huk t'aqanmi",
+   "subscribe": "Qillqachakuy",
+   "copy": "Kopyay",
+   "copied": "Kopyasqa",
+   "error": "Manan kutichiy chayamunchu. Ama hina kaspa, hukmanta kallpachakuy.",
+   "leftShort": "Puchun: {n}",
+   "history": "Ñawpa ruwasqakuna",
+   "backToChat": "Rimanakuy",
+   "newChat": "Musuq rimanakuy",
+   "noChats": "Manaraq waqaychasqa rimanakuykuna kanchu",
+   "expand": "Tukuy pantalla",
+   "collapse": "Huch'uyachiy",
+   "ayahWord": "aya"
+  },
+  "ai_history": {
+   "history": "Ñawpa ruwasqakuna",
+   "bills": "Chaskiy qillqakuna",
+   "deleteAll": "Llapanta chinkachiy",
+   "deleteAllText": "Mañakuykunap tukuy ñawpa ruwasqanta chinkachiyta munankichu? Kayqa manan kutichiyta atikunchu.",
+   "emptyHistory": "Manaraq IA mañakuykuna kanchu",
+   "emptyBills": "Manaraq paqaykuna kanchu",
+   "paid": "Paqasqa",
+   "managePlay": "Google Playpi kamachiy"
+  },
+  "mp3": {
+   "reciters": "Ñawinchaqkuna",
+   "all": "Llapan",
+   "listen": "Surakunata uyariy",
+   "nowPlaying": "Kunan waqashan",
+   "tapToListen": "Surap MP3nin",
+   "pickSurah": "Uraypi huk surata akllay",
+   "notAvailable": "Kay ñawinchaqpa manan kanchu",
+   "loading": "Ñawinchaqkuna chayamushan…",
+   "loadError": "Ñawinchaqkunaqa manan chayamuyta atinchu. T'inkiyniykita qhaway.",
+   "playError": "Uyarinaqa manan waqayta atinchu",
+   "retry": "Hukmanta kallpachakuy",
+   "searchReciter": "Ñawinchaqta maskay",
+   "variants": "ñawinchaykuna",
+   "shuffle": "Chaqruy",
+   "repeat": "Surata kutipay",
+   "download": "Uraykachiy",
+   "downloadError": "Suraqa manan uraykachiyta atikunchu",
+   "deleteDownload": "Uraykachisqa surata kay telefonomanta qechuyta munankichu?",
+   "delete": "Qechuy",
+   "cancel": "Saqey",
+   "surahsShort": "surakuna",
+   "reciter": "Ñawinchaq",
+   "surahs": "Surakuna",
+   "downloadAllQ": "Kay ñawinchaqpa llapan surankunata uraykachiyta munankichu? Askha k'itita hap'in.",
+   "deleteAllQ": "Kay ñawinchaqpa uraykachisqa surankunata chinkachiyta munankichu?",
+   "size": "Sayaynin",
+   "allSurahsN": "Llapan surakuna",
+   "left": "Uraykachinapaq puchun",
+   "sizeUnknown": "Sayayninta manan yachayta atikunchu",
+   "noNet": "Mana internet t'inkiy kanchu",
+   "noNetHint": "Mana internetniyoq uraykachisqa surakunallan kan",
+   "more": "Astawan"
+  },
+  "premium": {
+   "title": "Premium IA yanapaqwan",
+   "perDay": "Sapa p'unchay tapuykuna",
+   "period": "PACHA",
+   "p_day": "P'unchay",
+   "p_week": "Semana",
+   "p_2weeks": "2 semana",
+   "p_month": "Killa",
+   "p_6months": "6 killa",
+   "p_year": "Wata",
+   "per_week": "sapa semana",
+   "per_month": "sapa killa",
+   "per_6months": "sapa 6 killa",
+   "per_year": "sapa wata",
+   "total": "Llapanpi {n} tapuykuna · 100 tapuykunamanta {p}",
+   "buy": "{p} nisqawan hap'iy",
+   "renew": "Kikillanmanta musuqyan. Hayk'aqllapas Google Playpi saqeyta atinki.",
+   "pending": "Paqayqa ruwakushan. Premium kikillanmanta hap'ichikunqa.",
+   "notDone": "Rantiyqa manan tukukunchu",
+   "forAccount": "Premium kay cuentawan t'inkikunqa:",
+   "transferTitle": "Suscripcionqa huk cuentapi kashan",
+   "transferText": "Kay suscripcionqa paqasqañan, ichaqa ruranapa huk cuentanwan t'inkisqa kashan. Premiumta kunan cuentaman astayta munankichu? IA yanapaqqa huk cuentapi wañuchisqa kanqa.",
+   "transferYes": "Astay",
+   "transferNo": "Saqey",
+   "linkHere": "Kay cuentawan t'inkiy",
+   "subscribed": "Qillqachasqa",
+   "alreadyOwned": "Kay planqa ñan kapusunki"
+  },
+  "profile": {
+   "signIn": "Yaykuy",
+   "profile": "Perfil",
+   "guestTitle": "Manaraq yaykunkichu",
+   "guestText": "Yaykuy rapi sanankunata simikunatawan phuyupi waqaychanaykipaq, Premiumta IAwan kichanaykipaqpas",
+   "localOnly": "Kunanqa tukuy imapas kay telefonollapi waqaychakun",
+   "linked": "Google cuenta t'inkisqa",
+   "ofAyahs": "Qoranpa {n} ayankunamanta",
+   "surahsDone": "Tukusqa surakuna: {n}",
+   "ayahsRead": "ñawinchasqa ayakuna",
+   "premText": "Kunallan chayamunqa",
+   "aiTitle": "IA yanapaq",
+   "aiSub": "Ayakunamanta simikunamantawan sut'inchaykuna, kutichiykunapas",
+   "aiSoon": "Kunallan kanqa",
+   "cancelSub": "Suscripcionta saqey",
+   "deleteProfile": "Perfilta chinkachiy",
+   "deleteQ": "Perfilta chinkachiyta munankichu?",
+   "deleteText": "Cuentayki, llapan willakuyninkunapas (rapi sanankuna, waqaychasqa simikuna, ñawinchaypi puriyniyki, IA ñawpa ruwasqakunapas) servidormanta kay telefonomantawan chinkachisqa kanqa. Kayqa manan kutichiyta atikunchu.\n\nKaywanqa Google Play suscripcionniyki manan saqekunchu.",
+   "cancelSubQ": "Suscripcionta saqeyta munankichu?",
+   "cancelSubText": "Google Play kicharikunqa, chaypi suscripcionta saqeyta atinki. Premium, IA yanapaqpas paqasqa pacha tukukunankama llank'anqaku.",
+   "keepSub": "Hap'iy",
+   "toCancel": "Arí, saqey",
+   "cancel": "Kutiy",
+   "delete": "Chinkachiy",
+   "signOut": "Lloqsiy",
+   "subBlockTitle": "Ñawpaqta suscripcionniykita saqey",
+   "subBlockText": "Kikillanmanta musuqyaq Premium suscripcionniyoq kanki. Cuentaykita chinkachispaqa manan saqenkichu: Google Play qolqeta mañasunkipuni. Google Playpi suscripcionta saqey, chaymantaña cuentaykita chinkachiyta atinki.",
+   "delWillTitle": "Wiñaypaq chinkachisqa kanqa:",
+   "delBookmarks": "Rapi sanankuna",
+   "delWords": "Waqaychasqa simikuna",
+   "delProgress": "Ñawinchaypi puriy",
+   "delAiHistory": "IA ñawpa ruwasqakuna",
+   "delSubNote": "Kaywanqa Google Play suscripcionniyki manan saqekunchu.",
+   "subNextTitle": "Chaymanta imataq kanqa:",
+   "subOpensPlay": "Google Play kicharikunqa",
+   "subWorksUntil": "Premium pacha tukukunankama llank'an",
+   "subNoCharges": "Mana musuq paqaykuna kanqachu"
+  },
+  "onboarding": {
+   "lang": "SIMI",
+   "syncTitle": "Yaykuy, tukuy imatapas waqaychay",
+   "syncText": "Rapi sanankuna simikunapas phuyupi, ñawinchasqayki k'iti sapa antañiqiqpi",
+   "premTitle": "Premium IAwan",
+   "premText": "Yaykusqaykimanta qhepata kan",
+   "google": "Googlewan yaykuy",
+   "skip": "P'itay",
+   "terms": "Qatispaqa Kamachiykunata, Pakasqa Willakuy Kamachiytapas chaskinki",
+   "soon": "Googlewan yaykuyqa kunallan chayamunqa",
+   "netError": "Mana internet kanchu. Simiqa manan uraykachisqachu. T'inkikuy, hukmanta kallpachakuy",
+   "retry": "Hukmanta kallpachakuy",
+   "loading": "Simi chayamushan…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Simip archivonqa manan GitHubpi tarikunchu (404). Cuentap sutinta qhaway, repositorio llapanpaq kasqanta, archivokuna saphinpi kasqantapas",
+   "failed": "Yaykuyqa manan atikunchu. Ama hina kaspa, hukmanta kallpachakuy"
+  },
+  "legal": {
+   "terms": "Kamachiykuna",
+   "privacy": "Pakasqa willakuy",
+   "offline": "Manan chayamuyta atinchu. Internet t'inkiyniykita qhaway, hukmanta kallpachakuy."
+  },
+  "recite": {
+   "mode_voice": "Yuyaymanta rimay",
+   "voiceTap": "Ñit'iy, rimay",
+   "voiceListening": "Uyarishani",
+   "voiceLoading": "Modelo chayamushan…",
+   "voiceNoStt": "Rimay reqsiyqa manan kanchu. Uraypi modelota uraykachiy.",
+   "voiceNoArabic": "Arabe kunkawan qillqayqa manan churasqachu. Uraypi modelota uraykachiy.",
+   "voiceMic": "Micrófono nisqapaq mana permiso kanchu. Telefonop allichayninkunapi permisota qoy.",
+   "voiceLoad": "Reqsiyqa manan qallariyta atinchu. Ama hina kaspa, hukmanta kallpachakuy.",
+   "voiceUseSystem": "Sistemap reqsiyninta llamk'achiy",
+   "voiceErr": "Pantay",
+   "voiceDone": "Ña",
+   "tileErr": "pantaykuna",
+   "tileTime": "pacha",
+   "tileHints": "yanapakuna",
+   "repeat": "Yapamanta qhaway",
+   "asrLog": "Reqsiypa qillqan",
+   "asrCopy": "Kopyay",
+   "modelTitle": "Ñawinchayta chiqapta reqsiy",
+   "modelSub": "Qoran modelo, 60 MB. Mana internetniyoq llank'an",
+   "modelDownload": "Uraykachiy",
+   "modelCancel": "Saqey",
+   "modelDelete": "Chinkachiy",
+   "modelReady": "Modelo churasqa",
+   "modelError": "Uraykachiyqa manan atikunchu. T'inkiyniykita qhaway",
+   "surahOf": "Sura {n}, {t} nisqamanta",
+   "pageOf": "Rapi {p}, {n} nisqamanta",
+   "voiceNoNet": "Mana internet kanchu. Qoran modelota Allichaykunapi uraykachiy: mana internetniyoq llank'an.",
+   "reciteClose": "Wichq'ay",
+   "hint_read": "Kunkaykiwan rimay",
+   "hint_readSub": "Qillqaqa pakasqa kashan. Simikuna rimasqaykiman hina rikhurin.",
+   "hint_hint": "Huk ayap yupayninta ñit'iy",
+   "hint_hintSub": "Yanapa: qatiq simi huk ratulla rikhurin.",
+   "hint_err": "Pantay: ayata hukmanta",
+   "hint_errSub": "Ayaqa hukmanta pakakun. Qallariyninmanta rimay.",
+   "hint_start": "Qallariy"
+  },
+  "rate": {
+   "title": "114 ruranata chaninchay",
+   "cancel": "Saqey"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

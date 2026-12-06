@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "sr",
+ "groups": {
+  "app": {
+   "subtitle": "114 · РЕЧ ПО РЕЧ",
+   "search": "Тражи суру…",
+   "prev": "‹  Претходна",
+   "next": "Следећа  ›",
+   "surah": "СУРА",
+   "meaning": "Значење",
+   "ayahs": "Ајети",
+   "ayah": "Ајет",
+   "settings": "Подешавања",
+   "display": "Приказ",
+   "showTranslation": "Прикажи превод",
+   "showTranslit": "Прикажи транскрипцију",
+   "arFontSize": "Величина арапског фонта",
+   "trFontSize": "Величина фонта превода",
+   "translitSize": "Величина транскрипције",
+   "sidebarColor": "Боја странице суре",
+   "parchment": "Пергамент",
+   "white": "Бела",
+   "dark": "Тамна",
+   "wordAlign": "Поравнање речи",
+   "center": "Средина",
+   "rtlAlign": "Здесна налево",
+   "appLang": "Језик апликације",
+   "langSoon": "Ускоро",
+   "arFont": "Фонт суре",
+   "trFont": "Фонт превода",
+   "both": "Оба",
+   "fullMeaning": "ПУНО ЗНАЧЕЊЕ",
+   "noTranslation": "Превод за овај језик биће додат касније.",
+   "done": "Готово",
+   "notes": "Белешке",
+   "noNotes": "Још нема бележака",
+   "offlineTitle": "Офлајн преводи",
+   "offlineHint": "Преводи речи учитавају се са интернета. Преузмите их да бисте читали без интернета.",
+   "offlineDownload": "Преузми",
+   "offlineReady": "Преузето · доступно без интернета",
+   "offlineDelete": "Избриши",
+   "offlineUpdate": "Ажурирај",
+   "offlineError": "Преузимање није успело. Проверите интернет везу.",
+   "langLoading": "Учитавање језика…",
+   "wordsLoading": "Учитавање превода…",
+   "wordsOffline": "Нема интернета: преводи речи нису доступни. Преузмите их у Подешавањима.",
+   "ayahOne": "ајет",
+   "ayahFew": "ајета",
+   "ayahMany": "ајета",
+   "pluralRule": "ru",
+   "contactDev": "Контактирајте програмера",
+   "emailCopied": "Имејл адреса је копирана",
+   "downloadSize": "Величина преузимања",
+   "unitMB": "МБ",
+   "unitGB": "ГБ"
+  },
+  "place": {
+   "Мекканская": "Мека",
+   "Мединская": "Медина"
+  },
+  "reader": {
+   "note": "Белешка",
+   "copy": "Копирај",
+   "audio": "Звук",
+   "noteAdded": "Белешка је додата",
+   "noteRemoved": "Белешка је уклоњена",
+   "copied": "Ајет је копиран",
+   "audioSoon": "Репродукује се звук",
+   "notReady": "Ова сура је у припреми",
+   "savedWords": "Сачуване речи",
+   "ayahBg": "Позадина ајета",
+   "bg_white": "Бела",
+   "bg_sepia": "Сепија",
+   "bg_grey": "Сива",
+   "bg_night": "Ноћна",
+   "bg_black": "Црна",
+   "allSurahs": "Све суре",
+   "bookmarks": "Обележивачи",
+   "wordSaved": "Реч је сачувана",
+   "saveWord": "Сачувај реч",
+   "empty": "Овде још нема ничега",
+   "theme": "Тема",
+   "light": "Светла",
+   "darkMode": "Тамна",
+   "auto": "Аутоматски",
+   "close": "Затвори",
+   "bookmarkAdd": "Сачувај",
+   "unsaveWord": "Опозови",
+   "wordRemoved": "Реч је уклоњена из сачуваних",
+   "readMode": "Режим читања",
+   "whole": "Непрекидно",
+   "byPages": "По страницама",
+   "quranFull": "Цео Куран",
+   "translationMode": "Превод",
+   "mode": "Режим",
+   "pages": "Странице",
+   "font": "Фонт",
+   "reciter": "Учач",
+   "bismillahTr": "У име Аллаха, Милостивог, Самилосног",
+   "all": "Све",
+   "ready": "Спремно",
+   "withNotes": "Са белешкама",
+   "juz": "Џуз",
+   "continue": "Настави читање",
+   "startReading": "Почни читање",
+   "bookmarksLow": "Обележивачи",
+   "wordsInList": "Речи",
+   "readOf": "Прочитано",
+   "preparing": "У припреми",
+   "home": "Почетна",
+   "words": "Речи",
+   "subtitle": "Значења речи Часног Курана",
+   "audioError": "Звук није могао да се учита",
+   "aaDownloadQ": "Преузети звук свих ајета овог учача? Заузима много простора.",
+   "aaDeleteQ": "Избрисати преузети звук ајета овог учача?",
+   "aaError": "Звук није могао да се преузме. Проверите везу.",
+   "aaOffline": "офлајн",
+   "copyWord": "Копирај",
+   "copiedShort": "Копирано",
+   "showArExplain": "Арапско објашњење",
+   "hintWord": "Додирните реч",
+   "hintWordSub": "Превод и објашњење",
+   "hintAyah": "Додирните број ајета",
+   "hintAyahSub": "Обележивач, копирање, звук"
+  },
+  "ai_chat": {
+   "left": "Данас је преостало питања: {n}",
+   "hint": "Питај",
+   "choose": "Шта да објасним у овом ајету?",
+   "c_tafsir": "Тефсир",
+   "c_tajwid": "Теџвид",
+   "q_tajwid": "Анализирај овај ајет према правилима теџвида: која се правила јављају, у којим речима и како их правилно учити.",
+   "q_explain": "Објасни значење овог ајета на основу поузданих тефсира и наведи изворе на које се ослањаш.",
+   "c_explain": "Објасни ајет",
+   "c_words": "Реч по реч",
+   "c_context": "Контекст",
+   "c_surah": "О овој сури",
+   "c_themes": "Главне теме",
+   "needPremium": "ВИ помоћник је део Премиума",
+   "subscribe": "Претплати се",
+   "copy": "Копирај",
+   "copied": "Копирано",
+   "error": "Одговор није добијен. Покушајте поново.",
+   "leftShort": "Преостало: {n}",
+   "history": "Историја",
+   "backToChat": "Ћаскање",
+   "newChat": "Ново ћаскање",
+   "noChats": "Још нема сачуваних ћаскања",
+   "expand": "Цео екран",
+   "collapse": "Скупи",
+   "ayahWord": "ајет"
+  },
+  "ai_history": {
+   "history": "Историја",
+   "bills": "Рачуни",
+   "deleteAll": "Избриши све",
+   "deleteAllText": "Избрисати целу историју упита? То се не може опозвати.",
+   "emptyHistory": "Још нема упита за ВИ",
+   "emptyBills": "Још нема плаћања",
+   "paid": "Плаћено",
+   "managePlay": "Управљај у Google Play-у"
+  },
+  "mp3": {
+   "reciters": "Учачи",
+   "all": "Сви",
+   "listen": "Слушај суре",
+   "nowPlaying": "Сада се репродукује",
+   "tapToListen": "MP3 суре",
+   "pickSurah": "Изаберите суру испод",
+   "notAvailable": "Нема код овог учача",
+   "loading": "Учитавање учача…",
+   "loadError": "Учачи нису могли да се учитају. Проверите везу.",
+   "playError": "Звук није могао да се репродукује",
+   "retry": "Покушај поново",
+   "searchReciter": "Тражи учача",
+   "variants": "учења",
+   "shuffle": "Насумично",
+   "repeat": "Понављај суру",
+   "download": "Преузми",
+   "downloadError": "Сура није могла да се преузме",
+   "deleteDownload": "Уклонити преузету суру са овог телефона?",
+   "delete": "Уклони",
+   "cancel": "Откажи",
+   "surahsShort": "сура",
+   "reciter": "Учач",
+   "surahs": "Суре",
+   "downloadAllQ": "Преузети све суре овог учача? Заузима много простора.",
+   "deleteAllQ": "Избрисати преузете суре овог учача?",
+   "size": "Величина",
+   "allSurahsN": "Све суре",
+   "left": "Преостало за преузимање",
+   "sizeUnknown": "Величина није могла да се утврди",
+   "noNet": "Нема интернет везе",
+   "noNetHint": "Без интернета су доступне само преузете суре",
+   "more": "Још"
+  },
+  "premium": {
+   "title": "Премиум са ВИ помоћником",
+   "perDay": "Питања дневно",
+   "period": "ПЕРИОД",
+   "p_day": "Дан",
+   "p_week": "Недеља",
+   "p_2weeks": "2 недеље",
+   "p_month": "Месец",
+   "p_6months": "6 месеци",
+   "p_year": "Година",
+   "per_week": "недељно",
+   "per_month": "месечно",
+   "per_6months": "за 6 месеци",
+   "per_year": "годишње",
+   "total": "Укупно питања: {n} · {p} за 100 питања",
+   "buy": "Узми за {p}",
+   "renew": "Обнавља се аутоматски. Откажите било када у Google Play-у.",
+   "pending": "Плаћање се обрађује. Премиум ће се укључити аутоматски.",
+   "notDone": "Куповина није завршена",
+   "forAccount": "Премиум ће бити повезан са налогом:",
+   "transferTitle": "Претплата је на другом налогу",
+   "transferText": "Ова претплата је плаћена, али је повезана са другим налогом апликације. Пребацити Премиум на тренутни налог? На другом налогу ВИ помоћник биће искључен.",
+   "transferYes": "Пребаци",
+   "transferNo": "Откажи",
+   "linkHere": "Повежи са овим налогом",
+   "subscribed": "Претплаћено",
+   "alreadyOwned": "Већ имате овај план"
+  },
+  "profile": {
+   "signIn": "Пријава",
+   "profile": "Профил",
+   "guestTitle": "Нисте пријављени",
+   "guestText": "Пријавите се да бисте обележиваче и речи чували у облаку и откључали Премиум са ВИ",
+   "localOnly": "За сада се све чува само на овом телефону",
+   "linked": "Google налог је повезан",
+   "ofAyahs": "од {n} ајета Курана",
+   "surahsDone": "Целих сура: {n}",
+   "ayahsRead": "прочитаних ајета",
+   "premText": "Ускоро",
+   "aiTitle": "ВИ помоћник",
+   "aiSub": "Објашњења и одговори о ајетима и речима",
+   "aiSoon": "Ускоро доступно",
+   "cancelSub": "Откажи претплату",
+   "deleteProfile": "Избриши профил",
+   "deleteQ": "Избрисати профил?",
+   "deleteText": "Ваш налог и сви његови подаци (обележивачи, сачуване речи, напредак читања и историја ВИ) биће избрисани са сервера и са овог телефона. То се не може опозвати.\n\nВаша претплата на Google Play-у се овим не отказује.",
+   "cancelSubQ": "Отказати претплату?",
+   "cancelSubText": "Отвориће се Google Play, где можете отказати претплату. Премиум и ВИ помоћник радиће до краја плаћеног периода.",
+   "keepSub": "Задржи",
+   "toCancel": "Да, откажи",
+   "cancel": "Назад",
+   "delete": "Избриши",
+   "signOut": "Одјава",
+   "subBlockTitle": "Прво откажите претплату",
+   "subBlockText": "Имате претплату Премиум која се аутоматски обнавља. Брисање налога је не отказује: Google Play би вам и даље наплаћивао. Откажите претплату у Google Play-у, а затим можете избрисати налог.",
+   "delWillTitle": "Биће заувек избрисано:",
+   "delBookmarks": "Обележивачи",
+   "delWords": "Сачуване речи",
+   "delProgress": "Напредак читања",
+   "delAiHistory": "Историја ВИ",
+   "delSubNote": "Ваша претплата на Google Play-у се овим не отказује.",
+   "subNextTitle": "Шта следи:",
+   "subOpensPlay": "Отвориће се Google Play",
+   "subWorksUntil": "Премиум ради до краја периода",
+   "subNoCharges": "Без нових наплата"
+  },
+  "onboarding": {
+   "lang": "ЈЕЗИК",
+   "syncTitle": "Пријавите се и ништа се неће изгубити",
+   "syncText": "Обележивачи и речи у облаку, место читања на свим уређајима",
+   "premTitle": "Премиум са ВИ",
+   "premText": "Доступно након пријаве",
+   "google": "Пријава преко Google-а",
+   "skip": "Прескочи",
+   "terms": "Наставком прихватате Услове и Политику приватности",
+   "soon": "Пријава преко Google-а ускоро ће бити доступна",
+   "netError": "Нема интернета. Језик није преузет. Повежите се и покушајте поново",
+   "retry": "Покушај поново",
+   "loading": "Учитавање језика…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Датотека језика није пронађена на GitHub-у (404). Проверите назив налога, да ли је репозиторијум јаван и да ли су датотеке у његовом корену",
+   "failed": "Пријава није успела. Покушајте поново"
+  },
+  "legal": {
+   "terms": "Услови",
+   "privacy": "Приватност",
+   "offline": "Учитавање није успело. Проверите интернет везу и покушајте поново."
+  },
+  "recite": {
+   "mode_voice": "Напамет",
+   "voiceTap": "Додирните и учите",
+   "voiceListening": "Слушам",
+   "voiceLoading": "Учитавање модела…",
+   "voiceNoStt": "Препознавање говора није доступно. Преузмите модел испод.",
+   "voiceNoArabic": "Арапски гласовни унос није инсталиран. Преузмите модел испод.",
+   "voiceMic": "Нема приступа микрофону. Дозволите га у подешавањима телефона.",
+   "voiceLoad": "Препознавање није могло да се покрене. Покушајте поново.",
+   "voiceUseSystem": "Користи системско препознавање",
+   "voiceErr": "Грешка",
+   "voiceDone": "Проучено",
+   "tileErr": "грешке",
+   "tileTime": "време",
+   "tileHints": "савети",
+   "repeat": "Понови",
+   "asrLog": "Дневник препознавања",
+   "asrCopy": "Копирај",
+   "modelTitle": "Тачно препознавање учења",
+   "modelSub": "Модел за Куран, 60 МБ. Ради без интернета",
+   "modelDownload": "Преузми",
+   "modelCancel": "Откажи",
+   "modelDelete": "Избриши",
+   "modelReady": "Модел је инсталиран",
+   "modelError": "Преузимање није успело. Проверите везу",
+   "surahOf": "Сура {n} од {t}",
+   "pageOf": "Страница {p} од {n}",
+   "voiceNoNet": "Нема интернета. Преузмите модел за Куран у Подешавањима: ради без интернета.",
+   "reciteClose": "Затвори",
+   "hint_read": "Учите наглас",
+   "hint_readSub": "Текст је скривен. Речи се појављују док их учите.",
+   "hint_hint": "Додирните број ајета",
+   "hint_hintSub": "Савет: следећа реч се приказује на тренутак.",
+   "hint_err": "Грешка: ајет из почетка",
+   "hint_errSub": "Ајет се поново скрива. Проучите га од почетка.",
+   "hint_start": "Почни"
+  },
+  "rate": {
+   "title": "Оцените апликацију 114",
+   "cancel": "Откажи"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

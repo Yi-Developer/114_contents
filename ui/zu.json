@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "zu",
+ "groups": {
+  "app": {
+   "subtitle": "114 · IGAMA NEGAMA",
+   "search": "Sesha isura…",
+   "prev": "‹  Edlule",
+   "next": "Elandelayo  ›",
+   "surah": "ISURA",
+   "meaning": "Incazelo",
+   "ayahs": "Amavesi",
+   "ayah": "Ivesi",
+   "settings": "Izilungiselelo",
+   "display": "Ukubukeka",
+   "showTranslation": "Bonisa ukuhumusha",
+   "showTranslit": "Bonisa indlela yokuphimisa",
+   "arFontSize": "Usayizi wombhalo wesi-Arabhu",
+   "trFontSize": "Usayizi wombhalo wokuhumusha",
+   "translitSize": "Usayizi wendlela yokuphimisa",
+   "sidebarColor": "Umbala wekhasi lesura",
+   "parchment": "Isikhumba",
+   "white": "Mhlophe",
+   "dark": "Mnyama",
+   "wordAlign": "Ukuqondanisa amagama",
+   "center": "Phakathi",
+   "rtlAlign": "Kwesokudla kuya kwesobunxele",
+   "appLang": "Ulimi lohlelo lokusebenza",
+   "langSoon": "Maduze",
+   "arFont": "Ifonti yesura",
+   "trFont": "Ifonti yokuhumusha",
+   "both": "Kokubili",
+   "fullMeaning": "INCAZELO EPHELELE",
+   "noTranslation": "Ukuhumusha kwalolu limi kuzongezwa kamuva.",
+   "done": "Kwenziwe",
+   "notes": "Amanothi",
+   "noNotes": "Awekho amanothi okwamanje",
+   "offlineTitle": "Ukuhumusha ngaphandle kwe-inthanethi",
+   "offlineHint": "Ukuhumusha kwamagama kulayishwa ku-inthanethi. Kulande ukuze ufunde ngaphandle kwe-inthanethi.",
+   "offlineDownload": "Landa",
+   "offlineReady": "Kulandiwe · kuyatholakala ngaphandle kwe-inthanethi",
+   "offlineDelete": "Susa",
+   "offlineUpdate": "Buyekeza",
+   "offlineError": "Ukulanda kwehlulekile. Hlola uxhumo lwakho lwe-inthanethi.",
+   "langLoading": "Ulimi luyalayishwa…",
+   "wordsLoading": "Ukuhumusha kuyalayishwa…",
+   "wordsOffline": "Ayikho i-inthanethi: ukuhumusha kwamagama akutholakali. Kulande Ezilungiselelweni.",
+   "ayahOne": "ivesi",
+   "ayahFew": "amavesi",
+   "ayahMany": "amavesi",
+   "pluralRule": "en",
+   "contactDev": "Xhumana nomthuthukisi",
+   "emailCopied": "Ikheli le-imeyili likopishiwe",
+   "downloadSize": "Usayizi wokulanda",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "EMakkah",
+   "Мединская": "EMadinah"
+  },
+  "reader": {
+   "note": "Inothi",
+   "copy": "Kopisha",
+   "audio": "Umsindo",
+   "noteAdded": "Inothi lingeziwe",
+   "noteRemoved": "Inothi lisusiwe",
+   "copied": "Ivesi likopishiwe",
+   "audioSoon": "Umsindo uyadlalwa",
+   "notReady": "Le sura iyalungiswa",
+   "savedWords": "Amagama alondoloziwe",
+   "ayahBg": "Ingemuva levesi",
+   "bg_white": "Mhlophe",
+   "bg_sepia": "I-Sepia",
+   "bg_grey": "Mpunga",
+   "bg_night": "Ubusuku",
+   "bg_black": "Mnyama",
+   "allSurahs": "Zonke izisura",
+   "bookmarks": "Amabhukhimakhi",
+   "wordSaved": "Igama lilondoloziwe",
+   "saveWord": "Londoloza igama",
+   "empty": "Akukho lutho lapha okwamanje",
+   "theme": "Itimu",
+   "light": "Kukhanya",
+   "darkMode": "Mnyama",
+   "auto": "Ngokuzenzakalela",
+   "close": "Vala",
+   "bookmarkAdd": "Londoloza",
+   "unsaveWord": "Hlehlisa",
+   "wordRemoved": "Igama lisusiwe kwalondoloziwe",
+   "readMode": "Imodi yokufunda",
+   "whole": "Ngokuqhubekayo",
+   "byPages": "Ngamakhasi",
+   "quranFull": "IKurani ephelele",
+   "translationMode": "Ukuhumusha",
+   "mode": "Imodi",
+   "pages": "Amakhasi",
+   "font": "Ifonti",
+   "reciter": "Umfundi weKurani",
+   "bismillahTr": "Ngegama lika-Allah, uMninimusa, uMninisihe",
+   "all": "Konke",
+   "ready": "Kulungile",
+   "withNotes": "Okunamanothi",
+   "juz": "Juz",
+   "continue": "Qhubeka nokufunda",
+   "startReading": "Qala ukufunda",
+   "bookmarksLow": "Amabhukhimakhi",
+   "wordsInList": "Amagama",
+   "readOf": "Kufundiwe",
+   "preparing": "Kuyalungiswa",
+   "home": "Ekhaya",
+   "words": "Amagama",
+   "subtitle": "Izincazelo zamagama eKurani Engcwele",
+   "audioError": "Umsindo awukwazanga ukulayishwa",
+   "aaDownloadQ": "Landa umsindo wawo wonke amavesi alo mfundi? Kuthatha isikhala esiningi.",
+   "aaDeleteQ": "Susa umsindo wamavesi olandiwe walo mfundi?",
+   "aaError": "Umsindo awukwazanga ukulandwa. Hlola uxhumo lwakho.",
+   "aaOffline": "ngaphandle kwe-inthanethi",
+   "copyWord": "Kopisha",
+   "copiedShort": "Kukopishiwe",
+   "showArExplain": "Incazelo yesi-Arabhu",
+   "hintWord": "Thepha igama",
+   "hintWordSub": "Ukuhumusha nencazelo",
+   "hintAyah": "Thepha inombolo yevesi",
+   "hintAyahSub": "Ibhukhimakhi, kopisha, umsindo"
+  },
+  "ai_chat": {
+   "left": "Kusele imibuzo engu-{n} namuhla",
+   "hint": "Buza",
+   "choose": "Ngichaze ini kuleli vesi?",
+   "c_tafsir": "I-Tafsir",
+   "c_tajwid": "I-Tajwid",
+   "q_tajwid": "Hlaziya leli vesi ngemithetho ye-tajwid: yimiphi imithetho ekhona, kumaphi amagama, nokuthi ifundwa kanjani ngendlela efanele.",
+   "q_explain": "Chaza incazelo yaleli vesi ngokusekelwe kuma-tafsir athembekile, bese usho imithombo othembele kuyo.",
+   "c_explain": "Chaza ivesi",
+   "c_words": "Igama negama",
+   "c_context": "Umongo",
+   "c_surah": "Mayelana nale sura",
+   "c_themes": "Izindikimba eziyinhloko",
+   "needPremium": "Umsizi we-AI uyingxenye ye-Premium",
+   "subscribe": "Bhalisa",
+   "copy": "Kopisha",
+   "copied": "Kukopishiwe",
+   "error": "Impendulo ayitholakalanga. Sicela uzame futhi.",
+   "leftShort": "Kusele: {n}",
+   "history": "Umlando",
+   "backToChat": "Ingxoxo",
+   "newChat": "Ingxoxo entsha",
+   "noChats": "Azikho izingxoxo ezilondoloziwe okwamanje",
+   "expand": "Isikrini esigcwele",
+   "collapse": "Nciphisa",
+   "ayahWord": "ivesi"
+  },
+  "ai_history": {
+   "history": "Umlando",
+   "bills": "Amarisidi",
+   "deleteAll": "Susa konke",
+   "deleteAllText": "Susa wonke umlando wezicelo? Lokhu akukwazi ukuhlehliswa.",
+   "emptyHistory": "Azikho izicelo ze-AI okwamanje",
+   "emptyBills": "Azikho izinkokhelo okwamanje",
+   "paid": "Kukhokhiwe",
+   "managePlay": "Phatha ku-Google Play"
+  },
+  "mp3": {
+   "reciters": "Abafundi beKurani",
+   "all": "Konke",
+   "listen": "Lalela izisura",
+   "nowPlaying": "Kudlala manje",
+   "tapToListen": "I-MP3 yesura",
+   "pickSurah": "Khetha isura ngezansi",
+   "notAvailable": "Ayikho kulo mfundi",
+   "loading": "Abafundi bayalayishwa…",
+   "loadError": "Abafundi abakwazanga ukulayishwa. Hlola uxhumo lwakho.",
+   "playError": "Umsindo awukwazanga ukudlalwa",
+   "retry": "Zama futhi",
+   "searchReciter": "Sesha umfundi",
+   "variants": "ukufunda",
+   "shuffle": "Xuba",
+   "repeat": "Phinda isura",
+   "download": "Landa",
+   "downloadError": "Isura ayikwazanga ukulandwa",
+   "deleteDownload": "Susa isura elandiwe kule foni?",
+   "delete": "Susa",
+   "cancel": "Khansela",
+   "surahsShort": "izisura",
+   "reciter": "Umfundi weKurani",
+   "surahs": "Izisura",
+   "downloadAllQ": "Landa zonke izisura zalo mfundi? Kuthatha isikhala esiningi.",
+   "deleteAllQ": "Susa izisura ezilandiwe zalo mfundi?",
+   "size": "Usayizi",
+   "allSurahsN": "Zonke izisura",
+   "left": "Okusele ukulandwa",
+   "sizeUnknown": "Usayizi awukwazanga ukutholakala",
+   "noNet": "Alukho uxhumo lwe-inthanethi",
+   "noNetHint": "Ngaphandle kwe-inthanethi kutholakala kuphela izisura ezilandiwe",
+   "more": "Okwengeziwe"
+  },
+  "premium": {
+   "title": "I-Premium enomsizi we-AI",
+   "perDay": "Imibuzo ngosuku",
+   "period": "ISIKHATHI",
+   "p_day": "Usuku",
+   "p_week": "Iviki",
+   "p_2weeks": "Amaviki ama-2",
+   "p_month": "Inyanga",
+   "p_6months": "Izinyanga eziyi-6",
+   "p_year": "Unyaka",
+   "per_week": "ngeviki",
+   "per_month": "ngenyanga",
+   "per_6months": "ngezinyanga eziyi-6",
+   "per_year": "ngonyaka",
+   "total": "Imibuzo engu-{n} isiyonke · {p} ngemibuzo eyi-100",
+   "buy": "Yithole ngo-{p}",
+   "renew": "Ivuselelwa ngokuzenzakalela. Khansela noma nini ku-Google Play.",
+   "pending": "Inkokhelo iyacutshungulwa. I-Premium izovuleka ngokuzenzakalela.",
+   "notDone": "Ukuthenga akuphothulwanga",
+   "forAccount": "I-Premium izoxhunywa ne-akhawunti:",
+   "transferTitle": "Okubhalisile kukwenye i-akhawunti",
+   "transferText": "Lokhu kubhalisa kukhokhelwe kodwa kuxhunywe nenye i-akhawunti yohlelo lokusebenza. Hambisa i-Premium ku-akhawunti yamanje? Umsizi we-AI uzovalwa kwenye i-akhawunti.",
+   "transferYes": "Hambisa",
+   "transferNo": "Khansela",
+   "linkHere": "Xhuma nale akhawunti",
+   "subscribed": "Ubhalisile",
+   "alreadyOwned": "Usunalolu hlelo kakade"
+  },
+  "profile": {
+   "signIn": "Ngena",
+   "profile": "Iphrofayela",
+   "guestTitle": "Awungenile",
+   "guestText": "Ngena ukuze ugcine amabhukhimakhi namagama efwini futhi uvule i-Premium ene-AI",
+   "localOnly": "Okwamanje konke kugcinwa kule foni kuphela",
+   "linked": "I-akhawunti ye-Google ixhunyiwe",
+   "ofAyahs": "kumavesi angu-{n} eKurani",
+   "surahsDone": "Izisura eziphelele: {n}",
+   "ayahsRead": "amavesi afundiwe",
+   "premText": "Kuyeza maduze",
+   "aiTitle": "Umsizi we-AI",
+   "aiSub": "Izincazelo nezimpendulo mayelana namavesi namagama",
+   "aiSoon": "Kuzotholakala maduze",
+   "cancelSub": "Khansela okubhalisile",
+   "deleteProfile": "Susa iphrofayela",
+   "deleteQ": "Susa iphrofayela?",
+   "deleteText": "I-akhawunti yakho nayo yonke idatha yayo (amabhukhimakhi, amagama alondoloziwe, inqubekela phambili yokufunda nomlando we-AI) kuzosuswa kuseva nakule foni. Lokhu akukwazi ukuhlehliswa.\n\nOkubhalisile kwakho kwe-Google Play akukhanselwa yilokhu.",
+   "cancelSubQ": "Khansela okubhalisile?",
+   "cancelSubText": "I-Google Play izovuleka, lapho ungakhansela khona okubhalisile. I-Premium nomsizi we-AI kuzosebenza kuze kuphele isikhathi esikhokhelwe.",
+   "keepSub": "Gcina",
+   "toCancel": "Yebo, khansela",
+   "cancel": "Emuva",
+   "delete": "Susa",
+   "signOut": "Phuma",
+   "subBlockTitle": "Qala ngokukhansela okubhalisile kwakho",
+   "subBlockText": "Unokubhalisile kwe-Premium okuvuselelwa ngokuzenzakalela. Ukususa i-akhawunti yakho akukukhanseli: i-Google Play izoqhubeka nokukukhokhisa. Khansela okubhalisile ku-Google Play, bese ungasusa i-akhawunti yakho.",
+   "delWillTitle": "Kuzosuswa unomphela:",
+   "delBookmarks": "Amabhukhimakhi",
+   "delWords": "Amagama alondoloziwe",
+   "delProgress": "Inqubekela phambili yokufunda",
+   "delAiHistory": "Umlando we-AI",
+   "delSubNote": "Okubhalisile kwakho kwe-Google Play akukhanselwa yilokhu.",
+   "subNextTitle": "Okuzolandela:",
+   "subOpensPlay": "I-Google Play izovuleka",
+   "subWorksUntil": "I-Premium isebenza kuze kuphele isikhathi",
+   "subNoCharges": "Azikho izinkokhiso ezintsha"
+  },
+  "onboarding": {
+   "lang": "ULIMI",
+   "syncTitle": "Ngena ugcine konke",
+   "syncText": "Amabhukhimakhi namagama efwini, indawo yokufunda kuwo wonke amadivayisi",
+   "premTitle": "I-Premium ene-AI",
+   "premText": "Kuyatholakala ngemva kokungena",
+   "google": "Ngena nge-Google",
+   "skip": "Yeqa",
+   "terms": "Ngokuqhubeka wamukela Imigomo neNqubomgomo Yobumfihlo",
+   "soon": "Ukungena nge-Google kuyeza maduze",
+   "netError": "Ayikho i-inthanethi. Ulimi alulandwanga. Xhuma bese uzama futhi",
+   "retry": "Zama futhi",
+   "loading": "Ulimi luyalayishwa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Ifayela lolimi alitholakalanga ku-GitHub (404). Hlola igama le-akhawunti, ukuthi inqolobane ingeyomphakathi nokuthi amafayela asempandeni yayo",
+   "failed": "Ukungena kwehlulekile. Sicela uzame futhi"
+  },
+  "legal": {
+   "terms": "Imigomo",
+   "privacy": "Ubumfihlo",
+   "offline": "Akukwazanga ukulayisha. Hlola uxhumo lwakho lwe-inthanethi bese uzama futhi."
+  },
+  "recite": {
+   "mode_voice": "Funda ngekhanda",
+   "voiceTap": "Thepha bese ufunda",
+   "voiceListening": "Ngiyalalela",
+   "voiceLoading": "Imodeli iyalayishwa…",
+   "voiceNoStt": "Ukubonwa kwenkulumo akutholakali. Landa imodeli ngezansi.",
+   "voiceNoArabic": "Okokufaka kwezwi kwesi-Arabhu akufakiwe. Landa imodeli ngezansi.",
+   "voiceMic": "Akukho ukufinyelela kumakrofoni. Kuvumele ezilungiselelweni zefoni.",
+   "voiceLoad": "Ukubona akukwazanga ukuqala. Sicela uzame futhi.",
+   "voiceUseSystem": "Sebenzisa ukubona kwesistimu",
+   "voiceErr": "Iphutha",
+   "voiceDone": "Kwenziwe",
+   "tileErr": "amaphutha",
+   "tileTime": "isikhathi",
+   "tileHints": "amacebiso",
+   "repeat": "Buyekeza",
+   "asrLog": "Irekhodi lokubona",
+   "asrCopy": "Kopisha",
+   "modelTitle": "Ukubona okunembile kokufunda",
+   "modelSub": "Imodeli yeKurani, 60 MB. Isebenza ngaphandle kwe-inthanethi",
+   "modelDownload": "Landa",
+   "modelCancel": "Khansela",
+   "modelDelete": "Susa",
+   "modelReady": "Imodeli ifakiwe",
+   "modelError": "Ukulanda kwehlulekile. Hlola uxhumo lwakho",
+   "surahOf": "Isura {n} kwezingu-{t}",
+   "pageOf": "Ikhasi {p} kwangu-{n}",
+   "voiceNoNet": "Ayikho i-inthanethi. Landa imodeli yeKurani Ezilungiselelweni: isebenza ngaphandle kwe-inthanethi.",
+   "reciteClose": "Vala",
+   "hint_read": "Funda ngokuzwakalayo",
+   "hint_readSub": "Umbhalo ufihliwe. Amagama avela njengoba uwafunda.",
+   "hint_hint": "Thepha inombolo yevesi",
+   "hint_hintSub": "Icebiso: igama elilandelayo livela isikhashana.",
+   "hint_err": "Iphutha: ivesi futhi",
+   "hint_errSub": "Ivesi liphinde lifihlwe. Lifunde kusukela ekuqaleni.",
+   "hint_start": "Qala"
+  },
+  "rate": {
+   "title": "Linganisa uhlelo lokusebenza lwe-114",
+   "cancel": "Khansela"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

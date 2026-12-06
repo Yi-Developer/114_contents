@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "my",
+ "groups": {
+  "app": {
+   "subtitle": "114 · စကားလုံးတစ်လုံးချင်း",
+   "search": "စူရာဟ် ရှာရန်…",
+   "prev": "‹  ယခင်",
+   "next": "နောက်တစ်ခု  ›",
+   "surah": "စူရာဟ်",
+   "meaning": "အဓိပ္ပာယ်",
+   "ayahs": "အာယသ်များ",
+   "ayah": "အာယသ်",
+   "settings": "ဆက်တင်များ",
+   "display": "ပြသမှု",
+   "showTranslation": "ဘာသာပြန်ကို ပြရန်",
+   "showTranslit": "အသံထွက်စာသားကို ပြရန်",
+   "arFontSize": "အာရဗီစာလုံး အရွယ်အစား",
+   "trFontSize": "ဘာသာပြန်စာလုံး အရွယ်အစား",
+   "translitSize": "အသံထွက်စာသား အရွယ်အစား",
+   "sidebarColor": "စူရာဟ်စာမျက်နှာ အရောင်",
+   "parchment": "သားရေစာရွက်",
+   "white": "အဖြူ",
+   "dark": "အမှောင်",
+   "wordAlign": "စကားလုံးများ ချိန်ညှိမှု",
+   "center": "အလယ်",
+   "rtlAlign": "ညာမှ ဘယ်သို့",
+   "appLang": "အက်ပ်၏ ဘာသာစကား",
+   "langSoon": "မကြာမီ",
+   "arFont": "စူရာဟ် ဖောင့်",
+   "trFont": "ဘာသာပြန် ဖောင့်",
+   "both": "နှစ်ခုလုံး",
+   "fullMeaning": "အဓိပ္ပာယ် အပြည့်အစုံ",
+   "noTranslation": "ဤဘာသာစကားအတွက် ဘာသာပြန်ကို နောက်မှ ထည့်ပါမည်။",
+   "done": "ပြီးပါပြီ",
+   "notes": "မှတ်စုများ",
+   "noNotes": "မှတ်စု မရှိသေးပါ",
+   "offlineTitle": "အော့ဖ်လိုင်း ဘာသာပြန်များ",
+   "offlineHint": "စကားလုံးဘာသာပြန်များကို အင်တာနက်မှ ဖွင့်ပါသည်။ အော့ဖ်လိုင်းဖတ်ရန် ဒေါင်းလုဒ်လုပ်ပါ။",
+   "offlineDownload": "ဒေါင်းလုဒ်",
+   "offlineReady": "ဒေါင်းလုဒ်ပြီး · အော့ဖ်လိုင်း ရနိုင်သည်",
+   "offlineDelete": "ဖျက်ရန်",
+   "offlineUpdate": "အပ်ဒိတ်လုပ်ရန်",
+   "offlineError": "ဒေါင်းလုဒ် မအောင်မြင်ပါ။ သင့်အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။",
+   "langLoading": "ဘာသာစကား ဖွင့်နေသည်…",
+   "wordsLoading": "ဘာသာပြန် ဖွင့်နေသည်…",
+   "wordsOffline": "အင်တာနက် မရှိပါ၊ စကားလုံးဘာသာပြန်များ မရနိုင်ပါ။ ဆက်တင်များတွင် ဒေါင်းလုဒ်လုပ်ပါ။",
+   "ayahOne": "အာယသ်",
+   "ayahFew": "အာယသ်",
+   "ayahMany": "အာယသ်",
+   "pluralRule": "none",
+   "contactDev": "ဆော့ဖ်ဝဲရေးသူထံ ဆက်သွယ်ရန်",
+   "emailCopied": "အီးမေးလ်လိပ်စာ ကူးယူပြီး",
+   "downloadSize": "ဒေါင်းလုဒ် အရွယ်အစား",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "မက္ကာ",
+   "Мединская": "မဒီနာ"
+  },
+  "reader": {
+   "note": "မှတ်စု",
+   "copy": "ကူးယူရန်",
+   "audio": "အသံ",
+   "noteAdded": "မှတ်စု ထည့်ပြီး",
+   "noteRemoved": "မှတ်စု ဖယ်ရှားပြီး",
+   "copied": "အာယသ် ကူးယူပြီး",
+   "audioSoon": "အသံ ဖွင့်နေသည်",
+   "notReady": "ဤစူရာဟ်ကို ပြင်ဆင်နေပါသည်",
+   "savedWords": "သိမ်းထားသော စကားလုံးများ",
+   "ayahBg": "အာယသ် နောက်ခံ",
+   "bg_white": "အဖြူ",
+   "bg_sepia": "ဆီးပီးယား",
+   "bg_grey": "မီးခိုးရောင်",
+   "bg_night": "ည",
+   "bg_black": "အနက်",
+   "allSurahs": "စူရာဟ်အားလုံး",
+   "bookmarks": "စာမှတ်များ",
+   "wordSaved": "စကားလုံး သိမ်းပြီး",
+   "saveWord": "စကားလုံး သိမ်းရန်",
+   "empty": "ဤနေရာတွင် ဘာမှ မရှိသေးပါ",
+   "theme": "အပြင်အဆင်",
+   "light": "အလင်း",
+   "darkMode": "အမှောင်",
+   "auto": "အလိုအလျောက်",
+   "close": "ပိတ်ရန်",
+   "bookmarkAdd": "သိမ်းရန်",
+   "unsaveWord": "ပြန်ဖျက်ရန်",
+   "wordRemoved": "စကားလုံးကို သိမ်းထားသည်များမှ ဖယ်ရှားပြီး",
+   "readMode": "ဖတ်ရှုမှုပုံစံ",
+   "whole": "ဆက်တိုက်",
+   "byPages": "စာမျက်နှာအလိုက်",
+   "quranFull": "ကုရ်အာန် အပြည့်အစုံ",
+   "translationMode": "ဘာသာပြန်",
+   "mode": "ပုံစံ",
+   "pages": "စာမျက်နှာများ",
+   "font": "ဖောင့်",
+   "reciter": "ကာရီ",
+   "bismillahTr": "အလွန်သနားကြင်နာတော်မူသော၊ အစဉ်ကရုဏာရှင်ဖြစ်တော်မူသော အလ္လာဟ်၏ နာမတော်ဖြင့်",
+   "all": "အားလုံး",
+   "ready": "အဆင်သင့်",
+   "withNotes": "မှတ်စုပါသည်များ",
+   "juz": "ဂျုဇ်",
+   "continue": "ဆက်ဖတ်ရန်",
+   "startReading": "စတင်ဖတ်ရန်",
+   "bookmarksLow": "စာမှတ်များ",
+   "wordsInList": "စကားလုံးများ",
+   "readOf": "ဖတ်ပြီး",
+   "preparing": "ပြင်ဆင်နေဆဲ",
+   "home": "ပင်မ",
+   "words": "စကားလုံးများ",
+   "subtitle": "ကျမ်းမြတ်ကုရ်အာန်၏ စကားလုံးအဓိပ္ပာယ်များ",
+   "audioError": "အသံကို ဖွင့်၍ မရပါ",
+   "aaDownloadQ": "ဤကာရီ၏ အာယသ်အားလုံး၏ အသံကို ဒေါင်းလုဒ်လုပ်မလား။ နေရာများစွာ ယူပါသည်။",
+   "aaDeleteQ": "ဤကာရီ၏ ဒေါင်းလုဒ်လုပ်ထားသော အာယသ်အသံကို ဖျက်မလား။",
+   "aaError": "အသံကို ဒေါင်းလုဒ်လုပ်၍ မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။",
+   "aaOffline": "အော့ဖ်လိုင်း",
+   "copyWord": "ကူးယူရန်",
+   "copiedShort": "ကူးယူပြီး",
+   "showArExplain": "အာရဗီ ရှင်းလင်းချက်",
+   "hintWord": "စကားလုံးတစ်လုံးကို နှိပ်ပါ",
+   "hintWordSub": "ဘာသာပြန်နှင့် ရှင်းလင်းချက်",
+   "hintAyah": "အာယသ်နံပါတ်ကို နှိပ်ပါ",
+   "hintAyahSub": "စာမှတ်၊ ကူးယူ၊ အသံ"
+  },
+  "ai_chat": {
+   "left": "ယနေ့ မေးခွန်း {n} ခု ကျန်သည်",
+   "hint": "မေးရန်",
+   "choose": "ဤအာယသ်တွင် ဘာကို ရှင်းပြရမလဲ။",
+   "c_tafsir": "တဖ်စီရ်",
+   "c_tajwid": "တဂျ်ဝီဒ်",
+   "q_tajwid": "ဤအာယသ်ကို တဂျ်ဝီဒ်စည်းမျဉ်းများအရ ခွဲခြမ်းစိတ်ဖြာပါ၊ မည်သည့်စည်းမျဉ်းများ ပါသည်၊ မည်သည့်စကားလုံးများတွင်၊ ၎င်းတို့ကို မည်သို့ မှန်ကန်စွာ ဖတ်ရမည်။",
+   "q_explain": "ယုံကြည်စိတ်ချရသော တဖ်စီရ်များကို အခြေခံ၍ ဤအာယသ်၏ အဓိပ္ပာယ်ကို ရှင်းပြပြီး သင်အားကိုးသော ရင်းမြစ်များကို ဖော်ပြပါ။",
+   "c_explain": "အာယသ်ကို ရှင်းပြရန်",
+   "c_words": "စကားလုံးတစ်လုံးချင်း",
+   "c_context": "အကြောင်းအရာနောက်ခံ",
+   "c_surah": "ဤစူရာဟ်အကြောင်း",
+   "c_themes": "အဓိကအကြောင်းအရာများ",
+   "needPremium": "AI လက်ထောက်သည် Premium ၏ အစိတ်အပိုင်းဖြစ်သည်",
+   "subscribe": "စာရင်းသွင်းရန်",
+   "copy": "ကူးယူရန်",
+   "copied": "ကူးယူပြီး",
+   "error": "အဖြေ မရရှိပါ။ ထပ်မံကြိုးစားပါ။",
+   "leftShort": "ကျန်: {n}",
+   "history": "မှတ်တမ်း",
+   "backToChat": "စကားပြော",
+   "newChat": "စကားပြောအသစ်",
+   "noChats": "သိမ်းထားသော စကားပြော မရှိသေးပါ",
+   "expand": "မျက်နှာပြင်အပြည့်",
+   "collapse": "ချုံ့ရန်",
+   "ayahWord": "အာယသ်"
+  },
+  "ai_history": {
+   "history": "မှတ်တမ်း",
+   "bills": "ပြေစာများ",
+   "deleteAll": "အားလုံး ဖျက်ရန်",
+   "deleteAllText": "တောင်းဆိုမှုမှတ်တမ်း တစ်ခုလုံးကို ဖျက်မလား။ ၎င်းကို ပြန်ယူ၍ မရပါ။",
+   "emptyHistory": "AI တောင်းဆိုမှု မရှိသေးပါ",
+   "emptyBills": "ငွေပေးချေမှု မရှိသေးပါ",
+   "paid": "ပေးချေပြီး",
+   "managePlay": "Google Play တွင် စီမံရန်"
+  },
+  "mp3": {
+   "reciters": "ကာရီများ",
+   "all": "အားလုံး",
+   "listen": "စူရာဟ်များ နားထောင်ရန်",
+   "nowPlaying": "ယခု ဖွင့်နေသည်",
+   "tapToListen": "စူရာဟ် MP3",
+   "pickSurah": "အောက်တွင် စူရာဟ်တစ်ခု ရွေးပါ",
+   "notAvailable": "ဤကာရီတွင် မရှိပါ",
+   "loading": "ကာရီများ ဖွင့်နေသည်…",
+   "loadError": "ကာရီများကို ဖွင့်၍ မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။",
+   "playError": "အသံကို ဖွင့်၍ မရပါ",
+   "retry": "ထပ်ကြိုးစားရန်",
+   "searchReciter": "ကာရီ ရှာရန်",
+   "variants": "ရွတ်ဖတ်မှုများ",
+   "shuffle": "ရောမွှေရန်",
+   "repeat": "စူရာဟ်ကို ထပ်ဖွင့်ရန်",
+   "download": "ဒေါင်းလုဒ်",
+   "downloadError": "စူရာဟ်ကို ဒေါင်းလုဒ်လုပ်၍ မရပါ",
+   "deleteDownload": "ဒေါင်းလုဒ်လုပ်ထားသော စူရာဟ်ကို ဤဖုန်းမှ ဖယ်ရှားမလား။",
+   "delete": "ဖယ်ရှားရန်",
+   "cancel": "မလုပ်တော့ပါ",
+   "surahsShort": "စူရာဟ်",
+   "reciter": "ကာရီ",
+   "surahs": "စူရာဟ်များ",
+   "downloadAllQ": "ဤကာရီ၏ စူရာဟ်အားလုံးကို ဒေါင်းလုဒ်လုပ်မလား။ နေရာများစွာ ယူပါသည်။",
+   "deleteAllQ": "ဤကာရီ၏ ဒေါင်းလုဒ်လုပ်ထားသော စူရာဟ်များကို ဖျက်မလား။",
+   "size": "အရွယ်အစား",
+   "allSurahsN": "စူရာဟ်အားလုံး",
+   "left": "ဒေါင်းလုဒ်လုပ်ရန် ကျန်သည်",
+   "sizeUnknown": "အရွယ်အစားကို မသိရှိနိုင်ပါ",
+   "noNet": "အင်တာနက်ချိတ်ဆက်မှု မရှိပါ",
+   "noNetHint": "အော့ဖ်လိုင်းတွင် ဒေါင်းလုဒ်လုပ်ထားသော စူရာဟ်များသာ ရနိုင်သည်",
+   "more": "နောက်ထပ်"
+  },
+  "premium": {
+   "title": "AI လက်ထောက်ပါသော Premium",
+   "perDay": "တစ်ရက်လျှင် မေးခွန်း",
+   "period": "ကာလ",
+   "p_day": "ရက်",
+   "p_week": "ပတ်",
+   "p_2weeks": "2 ပတ်",
+   "p_month": "လ",
+   "p_6months": "6 လ",
+   "p_year": "နှစ်",
+   "per_week": "တစ်ပတ်လျှင်",
+   "per_month": "တစ်လလျှင်",
+   "per_6months": "6 လလျှင်",
+   "per_year": "တစ်နှစ်လျှင်",
+   "total": "စုစုပေါင်း မေးခွန်း {n} ခု · မေးခွန်း 100 လျှင် {p}",
+   "buy": "{p} ဖြင့် ရယူရန်",
+   "renew": "အလိုအလျောက် သက်တမ်းတိုးသည်။ Google Play တွင် အချိန်မရွေး ပယ်ဖျက်နိုင်သည်။",
+   "pending": "ငွေပေးချေမှုကို လုပ်ဆောင်နေသည်။ Premium သည် အလိုအလျောက် ပွင့်ပါမည်။",
+   "notDone": "ဝယ်ယူမှု မပြီးမြောက်ပါ",
+   "forAccount": "Premium ကို ဤအကောင့်နှင့် ချိတ်ပါမည်-",
+   "transferTitle": "စာရင်းသွင်းမှုသည် အခြားအကောင့်တွင် ရှိသည်",
+   "transferText": "ဤစာရင်းသွင်းမှုကို ငွေပေးချေပြီးဖြစ်သော်လည်း အက်ပ်၏ အခြားအကောင့်နှင့် ချိတ်ထားသည်။ Premium ကို လက်ရှိအကောင့်သို့ ရွှေ့မလား။ အခြားအကောင့်တွင် AI လက်ထောက်ကို ပိတ်ပါမည်။",
+   "transferYes": "ရွှေ့ရန်",
+   "transferNo": "မလုပ်တော့ပါ",
+   "linkHere": "ဤအကောင့်နှင့် ချိတ်ရန်",
+   "subscribed": "စာရင်းသွင်းပြီး",
+   "alreadyOwned": "ဤအစီအစဉ် သင့်တွင် ရှိပြီးသားဖြစ်သည်"
+  },
+  "profile": {
+   "signIn": "ဝင်ရန်",
+   "profile": "ပရိုဖိုင်",
+   "guestTitle": "သင် မဝင်ရသေးပါ",
+   "guestText": "စာမှတ်များနှင့် စကားလုံးများကို cloud တွင် သိမ်းရန်နှင့် AI ပါသော Premium ကို ဖွင့်ရန် ဝင်ပါ",
+   "localOnly": "လောလောဆယ် အရာအားလုံးကို ဤဖုန်းတွင်သာ သိမ်းထားသည်",
+   "linked": "Google အကောင့် ချိတ်ဆက်ပြီး",
+   "ofAyahs": "ကုရ်အာန်၏ အာယသ် {n} ခုအနက်",
+   "surahsDone": "စူရာဟ်အပြည့်အစုံ: {n}",
+   "ayahsRead": "ဖတ်ပြီးသော အာယသ်များ",
+   "premText": "မကြာမီ လာမည်",
+   "aiTitle": "AI လက်ထောက်",
+   "aiSub": "အာယသ်များနှင့် စကားလုံးများအကြောင်း ရှင်းလင်းချက်များနှင့် အဖြေများ",
+   "aiSoon": "မကြာမီ ရနိုင်မည်",
+   "cancelSub": "စာရင်းသွင်းမှု ပယ်ဖျက်ရန်",
+   "deleteProfile": "ပရိုဖိုင် ဖျက်ရန်",
+   "deleteQ": "ပရိုဖိုင်ကို ဖျက်မလား။",
+   "deleteText": "သင့်အကောင့်နှင့် ၎င်း၏ ဒေတာအားလုံး (စာမှတ်များ၊ သိမ်းထားသော စကားလုံးများ၊ ဖတ်ရှုမှုတိုးတက်မှုနှင့် AI မှတ်တမ်း) ကို ဆာဗာမှနှင့် ဤဖုန်းမှ ဖျက်ပါမည်။ ၎င်းကို ပြန်ယူ၍ မရပါ။\n\nဤသို့ပြုလုပ်ခြင်းဖြင့် သင့် Google Play စာရင်းသွင်းမှုကို မပယ်ဖျက်ပါ။",
+   "cancelSubQ": "စာရင်းသွင်းမှုကို ပယ်ဖျက်မလား။",
+   "cancelSubText": "Google Play ပွင့်လာမည်ဖြစ်ပြီး ထိုနေရာတွင် စာရင်းသွင်းမှုကို ပယ်ဖျက်နိုင်သည်။ Premium နှင့် AI လက်ထောက်တို့သည် ငွေပေးချေထားသော ကာလကုန်သည်အထိ အလုပ်လုပ်ပါမည်။",
+   "keepSub": "ထားရှိရန်",
+   "toCancel": "ဟုတ်ကဲ့၊ ပယ်ဖျက်ပါ",
+   "cancel": "နောက်သို့",
+   "delete": "ဖျက်ရန်",
+   "signOut": "ထွက်ရန်",
+   "subBlockTitle": "ဦးစွာ သင့်စာရင်းသွင်းမှုကို ပယ်ဖျက်ပါ",
+   "subBlockText": "သင့်တွင် အလိုအလျောက် သက်တမ်းတိုးသော Premium စာရင်းသွင်းမှု ရှိသည်။ အကောင့်ဖျက်ခြင်းသည် ၎င်းကို မပယ်ဖျက်ပါ၊ Google Play သည် သင့်ထံမှ ငွေဆက်လက်ကောက်ခံပါမည်။ စာရင်းသွင်းမှုကို Google Play တွင် ပယ်ဖျက်ပြီးမှ သင့်အကောင့်ကို ဖျက်နိုင်ပါသည်။",
+   "delWillTitle": "အပြီးတိုင် ဖျက်မည့်အရာများ-",
+   "delBookmarks": "စာမှတ်များ",
+   "delWords": "သိမ်းထားသော စကားလုံးများ",
+   "delProgress": "ဖတ်ရှုမှုတိုးတက်မှု",
+   "delAiHistory": "AI မှတ်တမ်း",
+   "delSubNote": "ဤသို့ပြုလုပ်ခြင်းဖြင့် သင့် Google Play စာရင်းသွင်းမှုကို မပယ်ဖျက်ပါ။",
+   "subNextTitle": "ဆက်လက်ဖြစ်ပေါ်မည့်အရာ-",
+   "subOpensPlay": "Google Play ပွင့်လာမည်",
+   "subWorksUntil": "Premium သည် ကာလကုန်သည်အထိ အလုပ်လုပ်သည်",
+   "subNoCharges": "ငွေကောက်ခံမှုအသစ် မရှိပါ"
+  },
+  "onboarding": {
+   "lang": "ဘာသာစကား",
+   "syncTitle": "ဝင်ပြီး အရာအားလုံးကို ထိန်းသိမ်းပါ",
+   "syncText": "စာမှတ်များနှင့် စကားလုံးများ cloud တွင်၊ ဖတ်နေသည့်နေရာ စက်တိုင်းတွင်",
+   "premTitle": "AI ပါသော Premium",
+   "premText": "ဝင်ပြီးနောက် ရနိုင်သည်",
+   "google": "Google ဖြင့် ဝင်ရန်",
+   "skip": "ကျော်ရန်",
+   "terms": "ဆက်လက်လုပ်ဆောင်ခြင်းဖြင့် စည်းကမ်းချက်များနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို သင်လက်ခံသည်",
+   "soon": "Google ဖြင့် ဝင်ခြင်း မကြာမီ လာမည်",
+   "netError": "အင်တာနက် မရှိပါ။ ဘာသာစကားကို ဒေါင်းလုဒ်မလုပ်ရသေးပါ။ ချိတ်ဆက်ပြီး ထပ်ကြိုးစားပါ",
+   "retry": "ထပ်ကြိုးစားရန်",
+   "loading": "ဘာသာစကား ဖွင့်နေသည်…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "ဘာသာစကားဖိုင်ကို GitHub တွင် မတွေ့ပါ (404)။ အကောင့်အမည်၊ repository သည် အများသုံးဖြစ်ကြောင်းနှင့် ဖိုင်များသည် ၎င်း၏ အမြစ်ဖိုလ်ဒါတွင် ရှိကြောင်း စစ်ဆေးပါ",
+   "failed": "ဝင်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ"
+  },
+  "legal": {
+   "terms": "စည်းကမ်းချက်များ",
+   "privacy": "ကိုယ်ရေးအချက်အလက်",
+   "offline": "ဖွင့်၍ မရပါ။ သင့်အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။"
+  },
+  "recite": {
+   "mode_voice": "အလွတ်ရွတ်ရန်",
+   "voiceTap": "နှိပ်ပြီး ရွတ်ဖတ်ပါ",
+   "voiceListening": "နားထောင်နေသည်",
+   "voiceLoading": "မော်ဒယ် ဖွင့်နေသည်…",
+   "voiceNoStt": "စကားသံအသိအမှတ်ပြုမှု မရနိုင်ပါ။ အောက်တွင် မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်ပါ။",
+   "voiceNoArabic": "အာရဗီအသံထည့်သွင်းမှုကို ထည့်သွင်းမထားပါ။ အောက်တွင် မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်ပါ။",
+   "voiceMic": "မိုက်ခရိုဖုန်း ခွင့်ပြုချက် မရှိပါ။ ဖုန်းဆက်တင်များတွင် ခွင့်ပြုပါ။",
+   "voiceLoad": "အသိအမှတ်ပြုမှုကို စတင်၍ မရပါ။ ထပ်မံကြိုးစားပါ။",
+   "voiceUseSystem": "စနစ်၏ အသိအမှတ်ပြုမှုကို သုံးရန်",
+   "voiceErr": "အမှား",
+   "voiceDone": "ပြီးပါပြီ",
+   "tileErr": "အမှားများ",
+   "tileTime": "အချိန်",
+   "tileHints": "အရိပ်အမြွက်များ",
+   "repeat": "ပြန်လှန်လေ့ကျင့်ရန်",
+   "asrLog": "အသိအမှတ်ပြုမှု မှတ်တမ်း",
+   "asrCopy": "ကူးယူရန်",
+   "modelTitle": "ရွတ်ဖတ်မှုကို တိကျစွာ အသိအမှတ်ပြုခြင်း",
+   "modelSub": "ကုရ်အာန် မော်ဒယ်၊ 60 MB။ အော့ဖ်လိုင်း အလုပ်လုပ်သည်",
+   "modelDownload": "ဒေါင်းလုဒ်",
+   "modelCancel": "မလုပ်တော့ပါ",
+   "modelDelete": "ဖျက်ရန်",
+   "modelReady": "မော်ဒယ် ထည့်သွင်းပြီး",
+   "modelError": "ဒေါင်းလုဒ် မအောင်မြင်ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပါ",
+   "surahOf": "စူရာဟ် {n} / {t}",
+   "pageOf": "စာမျက်နှာ {p} / {n}",
+   "voiceNoNet": "အင်တာနက် မရှိပါ။ ကုရ်အာန်မော်ဒယ်ကို ဆက်တင်များတွင် ဒေါင်းလုဒ်လုပ်ပါ၊ ၎င်းသည် အော့ဖ်လိုင်း အလုပ်လုပ်သည်။",
+   "reciteClose": "ပိတ်ရန်",
+   "hint_read": "အသံထွက် ရွတ်ဖတ်ပါ",
+   "hint_readSub": "စာသားကို ဝှက်ထားသည်။ သင်ရွတ်ဖတ်သည်နှင့်အမျှ စကားလုံးများ ပေါ်လာသည်။",
+   "hint_hint": "အာယသ်နံပါတ်တစ်ခုကို နှိပ်ပါ",
+   "hint_hintSub": "အရိပ်အမြွက်- နောက်စကားလုံးကို ခဏတာ ပြသသည်။",
+   "hint_err": "အမှား- အာယသ်ကို ထပ်မံရွတ်ပါ",
+   "hint_errSub": "အာယသ်ကို ထပ်မံဝှက်ပါမည်။ အစမှ ပြန်ရွတ်ပါ။",
+   "hint_start": "စတင်ရန်"
+  },
+  "rate": {
+   "title": "114 အက်ပ်ကို အဆင့်သတ်မှတ်ပါ",
+   "cancel": "မလုပ်တော့ပါ"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

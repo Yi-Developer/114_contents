@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "om",
+ "groups": {
+  "app": {
+   "subtitle": "114 · JECHA JECHAAN",
+   "search": "Suuraa barbaadi…",
+   "prev": "‹  Kan darbe",
+   "next": "Kan itti aanu  ›",
+   "surah": "SUURAA",
+   "meaning": "Hiika",
+   "ayahs": "Aayaatota",
+   "ayah": "Aayaa",
+   "settings": "Qindaa'ina",
+   "display": "Mul'ina",
+   "showTranslation": "Hiikkaa agarsiisi",
+   "showTranslit": "Barreeffama sagalee agarsiisi",
+   "arFontSize": "Guddina qubee Arabaa",
+   "trFontSize": "Guddina qubee hiikkaa",
+   "translitSize": "Guddina barreeffama sagalee",
+   "sidebarColor": "Halluu fuula suuraa",
+   "parchment": "Gogaa barreeffamaa",
+   "white": "Adii",
+   "dark": "Dukkana",
+   "wordAlign": "Tartiiba jechootaa",
+   "center": "Giddu-gala",
+   "rtlAlign": "Mirgaa gara bitaatti",
+   "appLang": "Afaan appii",
+   "langSoon": "Dhiyootti",
+   "arFont": "Bifa qubee suuraa",
+   "trFont": "Bifa qubee hiikkaa",
+   "both": "Lachuu",
+   "fullMeaning": "HIIKA GUUTUU",
+   "noTranslation": "Hiikkaan afaan kanaa booda ni dabalama.",
+   "done": "Xumurameera",
+   "notes": "Yaadannoowwan",
+   "noNotes": "Hanga ammaatti yaadannoon hin jiru",
+   "offlineTitle": "Hiikkaawwan interneetii malee",
+   "offlineHint": "Hiikkaan jechootaa interneetii irraa fe'ama. Interneetii malee dubbisuuf buusi.",
+   "offlineDownload": "Buusi",
+   "offlineReady": "Buufameera · interneetii malee ni argama",
+   "offlineDelete": "Haqi",
+   "offlineUpdate": "Haaromsi",
+   "offlineError": "Buusuun hin milkoofne. Walqunnamtii interneetii kee mirkaneessi.",
+   "langLoading": "Afaan fe'amaa jira…",
+   "wordsLoading": "Hiikkaan fe'amaa jira…",
+   "wordsOffline": "Interneetiin hin jiru: hiikkaan jechootaa hin argamu. Qindaa'ina keessatti buusi.",
+   "ayahOne": "aayaa",
+   "ayahFew": "aayaa",
+   "ayahMany": "aayaa",
+   "pluralRule": "none",
+   "contactDev": "Misoomsaa qunnami",
+   "emailCopied": "Teessoon iimeelii garagalfameera",
+   "downloadSize": "Guddina buusuu",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makkaa",
+   "Мединская": "Madiinaa"
+  },
+  "reader": {
+   "note": "Yaadannoo",
+   "copy": "Garagalchi",
+   "audio": "Sagalee",
+   "noteAdded": "Yaadannoon dabalameera",
+   "noteRemoved": "Yaadannoon haqameera",
+   "copied": "Aayaan garagalfameera",
+   "audioSoon": "Sagaleen taphatamaa jira",
+   "notReady": "Suuraan kun qophaa'aa jira",
+   "savedWords": "Jechoota olkaa'aman",
+   "ayahBg": "Duubee aayaa",
+   "bg_white": "Adii",
+   "bg_sepia": "Seepiyaa",
+   "bg_grey": "Daalacha",
+   "bg_night": "Halkan",
+   "bg_black": "Gurraacha",
+   "allSurahs": "Suuraalee hunda",
+   "bookmarks": "Mallattoolee fuulaa",
+   "wordSaved": "Jechi olkaa'ameera",
+   "saveWord": "Jecha olkaa'i",
+   "empty": "Hanga ammaatti asitti homtuu hin jiru",
+   "theme": "Bifa",
+   "light": "Ifa",
+   "darkMode": "Dukkana",
+   "auto": "Ofumaan",
+   "close": "Cufi",
+   "bookmarkAdd": "Olkaa'i",
+   "unsaveWord": "Deebisi",
+   "wordRemoved": "Jechi kan olkaa'aman keessaa haqameera",
+   "readMode": "Haala dubbisuu",
+   "whole": "Walitti fufaa",
+   "byPages": "Fuula fuulaan",
+   "quranFull": "Qur'aana guutuu",
+   "translationMode": "Hiikkaa",
+   "mode": "Haala",
+   "pages": "Fuulota",
+   "font": "Bifa qubee",
+   "reciter": "Qaarii",
+   "bismillahTr": "Maqaa Rabbii Rahmata godhaa, Rahmata qabeessa ta'eetiin",
+   "all": "Hunda",
+   "ready": "Qophaa'aa",
+   "withNotes": "Yaadannoo kan qaban",
+   "juz": "Juz'ii",
+   "continue": "Dubbisuu itti fufi",
+   "startReading": "Dubbisuu jalqabi",
+   "bookmarksLow": "Mallattoolee fuulaa",
+   "wordsInList": "Jechoota",
+   "readOf": "Dubbifameera",
+   "preparing": "Qophaa'aa jira",
+   "home": "Jalqaba",
+   "words": "Jechoota",
+   "subtitle": "Hiika jechoota Qur'aana Kabajamaa",
+   "audioError": "Sagalee fe'uun hin danda'amne",
+   "aaDownloadQ": "Sagalee aayaatota hunda kan qaarii kanaa buusuu? Bakka guddaa fudhata.",
+   "aaDeleteQ": "Sagalee aayaatota buufame kan qaarii kanaa haquu?",
+   "aaError": "Sagalee buusuun hin danda'amne. Walqunnamtii kee mirkaneessi.",
+   "aaOffline": "interneetii malee",
+   "copyWord": "Garagalchi",
+   "copiedShort": "Garagalfameera",
+   "showArExplain": "Ibsa Afaan Arabaa",
+   "hintWord": "Jecha tokko tuqi",
+   "hintWordSub": "Hiikkaa fi ibsa",
+   "hintAyah": "Lakkoofsa aayaa tuqi",
+   "hintAyahSub": "Mallattoo fuulaa, garagalcha, sagalee"
+  },
+  "ai_chat": {
+   "left": "Har'a gaaffiin {n} hafeera",
+   "hint": "Gaafadhu",
+   "choose": "Aayaa kana keessatti maal ibsuu qaba?",
+   "c_tafsir": "Tafsiira",
+   "c_tajwid": "Tajwiida",
+   "q_tajwid": "Aayaa kana seera tajwiidaatiin xiinxali: seera kamtu keessa jira, jechoota kam keessatti, akkamitti sirriitti akka dubbifaman.",
+   "q_explain": "Hiika aayaa kanaa tafsiirota amanamoo irratti hundaa'uun ibsi, maddoota irratti hirkatte immoo maqaa dha'i.",
+   "c_explain": "Aayaa ibsi",
+   "c_words": "Jecha jechaan",
+   "c_context": "Haala naannoo",
+   "c_surah": "Waa'ee suuraa kanaa",
+   "c_themes": "Mata dureewwan ijoo",
+   "needPremium": "Gargaaraan AI qaama Premium ti",
+   "subscribe": "Galmaa'i",
+   "copy": "Garagalchi",
+   "copied": "Garagalfameera",
+   "error": "Deebiin hin argamne. Maaloo irra deebi'ii yaali.",
+   "leftShort": "Hafe: {n}",
+   "history": "Seenaa",
+   "backToChat": "Haasaa",
+   "newChat": "Haasaa haaraa",
+   "noChats": "Hanga ammaatti haasaan olkaa'ame hin jiru",
+   "expand": "Iskiriinii guutuu",
+   "collapse": "Xiqqeessi",
+   "ayahWord": "aayaa"
+  },
+  "ai_history": {
+   "history": "Seenaa",
+   "bills": "Nagahee",
+   "deleteAll": "Hunda haqi",
+   "deleteAllText": "Seenaa gaaffilee guutuu haquu? Kun deebi'uu hin danda'u.",
+   "emptyHistory": "Hanga ammaatti gaaffiin AI hin jiru",
+   "emptyBills": "Hanga ammaatti kaffaltiin hin jiru",
+   "paid": "Kaffalameera",
+   "managePlay": "Google Play keessatti bulchi"
+  },
+  "mp3": {
+   "reciters": "Qaariiwwan",
+   "all": "Hunda",
+   "listen": "Suuraalee dhaggeeffadhu",
+   "nowPlaying": "Amma taphatamaa jira",
+   "tapToListen": "MP3 suuraa",
+   "pickSurah": "Gaditti suuraa filadhu",
+   "notAvailable": "Qaarii kana biratti hin jiru",
+   "loading": "Qaariiwwan fe'amaa jiru…",
+   "loadError": "Qaariiwwan fe'uun hin danda'amne. Walqunnamtii kee mirkaneessi.",
+   "playError": "Sagalee taphachiisuun hin danda'amne",
+   "retry": "Irra deebi'ii yaali",
+   "searchReciter": "Qaarii barbaadi",
+   "variants": "qiraa'aa",
+   "shuffle": "Walitti makii",
+   "repeat": "Suuraa irra deebi'i",
+   "download": "Buusi",
+   "downloadError": "Suuraa buusuun hin danda'amne",
+   "deleteDownload": "Suuraa buufame bilbila kana irraa haquu?",
+   "delete": "Haqi",
+   "cancel": "Dhiisi",
+   "surahsShort": "suuraalee",
+   "reciter": "Qaarii",
+   "surahs": "Suuraalee",
+   "downloadAllQ": "Suuraalee hunda kan qaarii kanaa buusuu? Bakka guddaa fudhatu.",
+   "deleteAllQ": "Suuraalee buufaman kan qaarii kanaa haquu?",
+   "size": "Guddina",
+   "allSurahsN": "Suuraalee hunda",
+   "left": "Buusuuf kan hafe",
+   "sizeUnknown": "Guddina beekuun hin danda'amne",
+   "noNet": "Walqunnamtiin interneetii hin jiru",
+   "noNetHint": "Interneetii malee suuraalee buufaman qofatu argama",
+   "more": "Dabalata"
+  },
+  "premium": {
+   "title": "Premium gargaaraa AI waliin",
+   "perDay": "Gaaffilee guyyaatti",
+   "period": "YEROO",
+   "p_day": "Guyyaa",
+   "p_week": "Torban",
+   "p_2weeks": "Torban 2",
+   "p_month": "Ji'a",
+   "p_6months": "Ji'a 6",
+   "p_year": "Waggaa",
+   "per_week": "torbanitti",
+   "per_month": "ji'atti",
+   "per_6months": "ji'a 6tti",
+   "per_year": "waggaatti",
+   "total": "Walumaa galatti gaaffilee {n} · gaaffilee 100f {p}",
+   "buy": "{p} tiin argadhu",
+   "renew": "Ofumaan haaromfama. Yeroo barbaadde Google Play keessatti dhiisi.",
+   "pending": "Kaffaltiin adeemsa irra jira. Premium ofumaan ni banama.",
+   "notDone": "Bittaan hin xumuramne",
+   "forAccount": "Premium herrega kanatti ni hidhama:",
+   "transferTitle": "Galmeen herrega biraa irra jira",
+   "transferText": "Galmeen kun kaffalameera, garuu herrega appii biraa wajjin hidhameera. Premium gara herrega ammaatti dabarsuu? Herrega isa kaan irratti gargaaraan AI ni cufama.",
+   "transferYes": "Dabarsi",
+   "transferNo": "Dhiisi",
+   "linkHere": "Herrega kanatti hidhi",
+   "subscribed": "Galmooftaniittu",
+   "alreadyOwned": "Karoora kana duraanuu qabda"
+  },
+  "profile": {
+   "signIn": "Seeni",
+   "profile": "Piroofaayilii",
+   "guestTitle": "Hin seenne",
+   "guestText": "Mallattoolee fuulaa fi jechoota duumessa keessa kaa'uuf, akkasumas Premium AI waliin banuuf seeni",
+   "localOnly": "Yeroo ammaa wanti hundi bilbila kana qofa irratti kuufama",
+   "linked": "Herregni Google wal qabateera",
+   "ofAyahs": "aayaatota Qur'aanaa {n} keessaa",
+   "surahsDone": "Suuraalee guutuu: {n}",
+   "ayahsRead": "aayaatota dubbifaman",
+   "premText": "Dhiyootti ni dhufa",
+   "aiTitle": "Gargaaraa AI",
+   "aiSub": "Ibsaa fi deebii waa'ee aayaatotaa fi jechootaa",
+   "aiSoon": "Dhiyootti ni argama",
+   "cancelSub": "Galmee dhiisi",
+   "deleteProfile": "Piroofaayilii haqi",
+   "deleteQ": "Piroofaayilii haquu?",
+   "deleteText": "Herregni kee fi deetaan isaa hundi (mallattoolee fuulaa, jechoota olkaa'aman, adeemsa dubbisuu fi seenaa AI) sarvarii irraa fi bilbila kana irraa ni haqamu. Kun deebi'uu hin danda'u.\n\nKun galmee Google Play kee hin dhiisu.",
+   "cancelSubQ": "Galmee dhiisuu?",
+   "cancelSubText": "Google Play ni banama, achitti galmee dhiisuu dandeessa. Premium fi gargaaraan AI hanga dhuma yeroo kaffalameetti ni hojjetu.",
+   "keepSub": "Tursi",
+   "toCancel": "Eeyyee, dhiisi",
+   "cancel": "Duubatti",
+   "delete": "Haqi",
+   "signOut": "Ba'i",
+   "subBlockTitle": "Jalqaba galmee kee dhiisi",
+   "subBlockText": "Galmee Premium ofumaan haaromfamu qabda. Herrega kee haquun isa hin dhiisu: Google Play maallaqa si irraa fudhachuu itti fufa. Galmee Google Play keessatti dhiisi, sana booda herrega kee haquu dandeessa.",
+   "delWillTitle": "Bara baraan kan haqamu:",
+   "delBookmarks": "Mallattoolee fuulaa",
+   "delWords": "Jechoota olkaa'aman",
+   "delProgress": "Adeemsa dubbisuu",
+   "delAiHistory": "Seenaa AI",
+   "delSubNote": "Kun galmee Google Play kee hin dhiisu.",
+   "subNextTitle": "Kan itti aanee ta'u:",
+   "subOpensPlay": "Google Play ni banama",
+   "subWorksUntil": "Premium hanga yeroon xumuramutti hojjeta",
+   "subNoCharges": "Kaffaltiin haaraan hin jiru"
+  },
+  "onboarding": {
+   "lang": "AFAAN",
+   "syncTitle": "Seenii waan hunda tursi",
+   "syncText": "Mallattoolee fuulaa fi jechoota duumessa keessa, bakka dubbisuu meeshaa hunda irratti",
+   "premTitle": "Premium AI waliin",
+   "premText": "Seenuu booda ni argama",
+   "google": "Google tiin seeni",
+   "skip": "Irra darbi",
+   "terms": "Itti fufuudhaan Haalawwan fi Imaammata Dhuunfaa ni fudhatta",
+   "soon": "Google tiin seenuun dhiyootti ni dhufa",
+   "netError": "Interneetiin hin jiru. Afaan hin buufamne. Wal qabsiisiitii irra deebi'ii yaali",
+   "retry": "Irra deebi'ii yaali",
+   "loading": "Afaan fe'amaa jira…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Faayiliin afaanii GitHub irratti hin argamne (404). Maqaa herregaa, kuusaan kan uummataa ta'uu isaa fi faayiloonni hundee isaa keessa jiraachuu mirkaneessi",
+   "failed": "Seenuun hin milkoofne. Maaloo irra deebi'ii yaali"
+  },
+  "legal": {
+   "terms": "Haalawwan",
+   "privacy": "Dhuunfaa",
+   "offline": "Fe'uun hin danda'amne. Walqunnamtii interneetii kee mirkaneessiitii irra deebi'ii yaali."
+  },
+  "recite": {
+   "mode_voice": "Yaadaan qara'i",
+   "voiceTap": "Tuqiitii qara'i",
+   "voiceListening": "Dhaggeeffachaan jira",
+   "voiceLoading": "Moodeelli fe'amaa jira…",
+   "voiceNoStt": "Sagalee dubbii adda baasuun hin argamu. Moodeela gaditti buusi.",
+   "voiceNoArabic": "Galchi sagalee Afaan Arabaa hin fe'amne. Moodeela gaditti buusi.",
+   "voiceMic": "Hayyamni maayikiraafoonii hin jiru. Qindaa'ina bilbilaa keessatti hayyami.",
+   "voiceLoad": "Adda baasuu jalqabuun hin danda'amne. Maaloo irra deebi'ii yaali.",
+   "voiceUseSystem": "Adda baasuu sirnichaa fayyadami",
+   "voiceErr": "Dogoggora",
+   "voiceDone": "Xumurameera",
+   "tileErr": "dogoggora",
+   "tileTime": "yeroo",
+   "tileHints": "akeekkii",
+   "repeat": "Irra deebii",
+   "asrLog": "Galmee adda baasuu",
+   "asrCopy": "Garagalchi",
+   "modelTitle": "Qiraa'aa sirriitti adda baasuu",
+   "modelSub": "Moodeela Qur'aanaa, 60 MB. Interneetii malee hojjeta",
+   "modelDownload": "Buusi",
+   "modelCancel": "Dhiisi",
+   "modelDelete": "Haqi",
+   "modelReady": "Moodeelli fe'ameera",
+   "modelError": "Buusuun hin milkoofne. Walqunnamtii kee mirkaneessi",
+   "surahOf": "Suuraa {n} / {t}",
+   "pageOf": "Fuula {p} / {n}",
+   "voiceNoNet": "Interneetiin hin jiru. Moodeela Qur'aanaa Qindaa'ina keessatti buusi: interneetii malee hojjeta.",
+   "reciteClose": "Cufi",
+   "hint_read": "Sagalee ol kaasii qara'i",
+   "hint_readSub": "Barreeffamni dhokfameera. Jechoonni yeroo ati qara'tu ni mul'atu.",
+   "hint_hint": "Lakkoofsa aayaa tokkoo tuqi",
+   "hint_hintSub": "Akeekkii: jechi itti aanu yeroo gabaabaaf ni mul'ata.",
+   "hint_err": "Dogoggora: aayaa irra deebi'i",
+   "hint_errSub": "Aayaan ammas ni dhokata. Jalqabaa kaasii qara'i.",
+   "hint_start": "Jalqabi"
+  },
+  "rate": {
+   "title": "Appii 114 madaali",
+   "cancel": "Dhiisi"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ku",
+ "groups": {
+  "app": {
+   "subtitle": "114 · PEYV BI PEYV",
+   "search": "Li sûreyê bigere…",
+   "prev": "‹  Ya berê",
+   "next": "Ya din  ›",
+   "surah": "SÛRE",
+   "meaning": "Wate",
+   "ayahs": "Ayet",
+   "ayah": "Ayet",
+   "settings": "Mîheng",
+   "display": "Dîtin",
+   "showTranslation": "Wergerê nîşan bide",
+   "showTranslit": "Transkrîpsiyonê nîşan bide",
+   "arFontSize": "Mezinahiya nivîsa erebî",
+   "trFontSize": "Mezinahiya nivîsa wergerê",
+   "translitSize": "Mezinahiya transkrîpsiyonê",
+   "sidebarColor": "Rengê rûpela sûreyê",
+   "parchment": "Parşomen",
+   "white": "Spî",
+   "dark": "Tarî",
+   "wordAlign": "Rêzkirina peyvan",
+   "center": "Navîn",
+   "rtlAlign": "Ji rastê ber bi çepê",
+   "appLang": "Zimanê sepanê",
+   "langSoon": "Di demeke nêzîk de",
+   "arFont": "Fonta sûreyê",
+   "trFont": "Fonta wergerê",
+   "both": "Her du",
+   "fullMeaning": "WATEYA TEVAHÎ",
+   "noTranslation": "Wergera vî zimanî dê paşê were zêdekirin.",
+   "done": "Temam",
+   "notes": "Not",
+   "noNotes": "Hê not tune ne",
+   "offlineTitle": "Wergerên bêînternet",
+   "offlineHint": "Wergerên peyvan ji înternetê tên barkirin. Ji bo xwendina bêînternet wan daxîne.",
+   "offlineDownload": "Daxîne",
+   "offlineReady": "Hat daxistin · bêînternet berdest e",
+   "offlineDelete": "Jê bibe",
+   "offlineUpdate": "Nû bike",
+   "offlineError": "Daxistin bi ser neket. Girêdana xwe ya înternetê kontrol bike.",
+   "langLoading": "Ziman tê barkirin…",
+   "wordsLoading": "Werger tê barkirin…",
+   "wordsOffline": "Înternet tune ye: wergerên peyvan ne berdest in. Wan di Mîhengan de daxîne.",
+   "ayahOne": "ayet",
+   "ayahFew": "ayet",
+   "ayahMany": "ayet",
+   "pluralRule": "none",
+   "contactDev": "Bi pêşdebir re têkilî dayne",
+   "emailCopied": "Navnîşana e-nameyê hat kopîkirin",
+   "downloadSize": "Mezinahiya daxistinê",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekke",
+   "Мединская": "Medîne"
+  },
+  "reader": {
+   "note": "Not",
+   "copy": "Kopî bike",
+   "audio": "Deng",
+   "noteAdded": "Not hat zêdekirin",
+   "noteRemoved": "Not hat rakirin",
+   "copied": "Ayet hat kopîkirin",
+   "audioSoon": "Deng tê lêdan",
+   "notReady": "Ev sûre tê amadekirin",
+   "savedWords": "Peyvên tomarkirî",
+   "ayahBg": "Paşxaneya ayetê",
+   "bg_white": "Spî",
+   "bg_sepia": "Sepya",
+   "bg_grey": "Gewr",
+   "bg_night": "Şev",
+   "bg_black": "Reş",
+   "allSurahs": "Hemû sûre",
+   "bookmarks": "Nîşanker",
+   "wordSaved": "Peyv hat tomarkirin",
+   "saveWord": "Peyvê tomar bike",
+   "empty": "Hê li vir tiştek tune ye",
+   "theme": "Rûkar",
+   "light": "Ronî",
+   "darkMode": "Tarî",
+   "auto": "Xweber",
+   "close": "Bigire",
+   "bookmarkAdd": "Tomar bike",
+   "unsaveWord": "Vegerîne",
+   "wordRemoved": "Peyv ji yên tomarkirî hat rakirin",
+   "readMode": "Awayê xwendinê",
+   "whole": "Li pey hev",
+   "byPages": "Rûpel bi rûpel",
+   "quranFull": "Quran bi tevahî",
+   "translationMode": "Werger",
+   "mode": "Awa",
+   "pages": "Rûpel",
+   "font": "Font",
+   "reciter": "Qarî",
+   "bismillahTr": "Bi navê Xwedayê Dilovan û Dilovîn",
+   "all": "Hemû",
+   "ready": "Amade",
+   "withNotes": "Bi not",
+   "juz": "Cuz",
+   "continue": "Xwendinê bidomîne",
+   "startReading": "Dest bi xwendinê bike",
+   "bookmarksLow": "Nîşanker",
+   "wordsInList": "Peyv",
+   "readOf": "Hat xwendin",
+   "preparing": "Tê amadekirin",
+   "home": "Destpêk",
+   "words": "Peyv",
+   "subtitle": "Wateyên peyvên Qurana Pîroz",
+   "audioError": "Deng nehat barkirin",
+   "aaDownloadQ": "Dengê hemû ayetên vî qarî were daxistin? Ew gelek cih digire.",
+   "aaDeleteQ": "Dengê ayetan ê daxistî yê vî qarî were jêbirin?",
+   "aaError": "Deng nehat daxistin. Girêdana xwe kontrol bike.",
+   "aaOffline": "bêînternet",
+   "copyWord": "Kopî bike",
+   "copiedShort": "Hat kopîkirin",
+   "showArExplain": "Ravekirina erebî",
+   "hintWord": "Pê li peyvekê bike",
+   "hintWordSub": "Werger û ravekirin",
+   "hintAyah": "Pê li hejmara ayetê bike",
+   "hintAyahSub": "Nîşanker, kopî, deng"
+  },
+  "ai_chat": {
+   "left": "Îro {n} pirs mane",
+   "hint": "Bipirse",
+   "choose": "Di vê ayetê de çi rave bikim?",
+   "c_tafsir": "Tefsîr",
+   "c_tajwid": "Tecwîd",
+   "q_tajwid": "Vê ayetê li gorî rêzikên tecwîdê analîz bike: kîjan rêzik tê de hene, di kîjan peyvan de, û ew çawa rast tên xwendin.",
+   "q_explain": "Wateya vê ayetê li ser bingeha tefsîrên pêbawer rave bike û wan çavkaniyan bi nav bike ku tu xwe dispêrî wan.",
+   "c_explain": "Ayetê rave bike",
+   "c_words": "Peyv bi peyv",
+   "c_context": "Çarçove",
+   "c_surah": "Derbarê vê sûreyê de",
+   "c_themes": "Mijarên sereke",
+   "needPremium": "Alîkarê AI beşek ji Premium e",
+   "subscribe": "Bibe abone",
+   "copy": "Kopî bike",
+   "copied": "Hat kopîkirin",
+   "error": "Bersiv nehat wergirtin. Ji kerema xwe dîsa biceribîne.",
+   "leftShort": "Mane: {n}",
+   "history": "Dîrok",
+   "backToChat": "Sohbet",
+   "newChat": "Sohbeta nû",
+   "noChats": "Hê sohbetên tomarkirî tune ne",
+   "expand": "Dîmendera tevahî",
+   "collapse": "Biçûk bike",
+   "ayahWord": "ayet"
+  },
+  "ai_history": {
+   "history": "Dîrok",
+   "bills": "Meqbûz",
+   "deleteAll": "Hemûyan jê bibe",
+   "deleteAllText": "Hemû dîroka daxwazan were jêbirin? Ev nayê vegerandin.",
+   "emptyHistory": "Hê daxwazên AI tune ne",
+   "emptyBills": "Hê pere nehatine dayîn",
+   "paid": "Hat dayîn",
+   "managePlay": "Di Google Play de bi rê ve bibe"
+  },
+  "mp3": {
+   "reciters": "Qarî",
+   "all": "Hemû",
+   "listen": "Li sûreyan guhdarî bike",
+   "nowPlaying": "Niha tê lêdan",
+   "tapToListen": "MP3 ya sûreyê",
+   "pickSurah": "Li jêr sûreyekê hilbijêre",
+   "notAvailable": "Li cem vî qarî tune ye",
+   "loading": "Qarî tên barkirin…",
+   "loadError": "Qarî nehatin barkirin. Girêdana xwe kontrol bike.",
+   "playError": "Deng nehat lêdan",
+   "retry": "Dîsa biceribîne",
+   "searchReciter": "Li qarî bigere",
+   "variants": "xwendin",
+   "shuffle": "Tevlihev",
+   "repeat": "Sûreyê dubare bike",
+   "download": "Daxîne",
+   "downloadError": "Sûre nehat daxistin",
+   "deleteDownload": "Sûreya daxistî ji vê telefonê were rakirin?",
+   "delete": "Rake",
+   "cancel": "Betal bike",
+   "surahsShort": "sûre",
+   "reciter": "Qarî",
+   "surahs": "Sûre",
+   "downloadAllQ": "Hemû sûreyên vî qarî werin daxistin? Ew gelek cih digirin.",
+   "deleteAllQ": "Sûreyên daxistî yên vî qarî werin jêbirin?",
+   "size": "Mezinahî",
+   "allSurahsN": "Hemû sûre",
+   "left": "Ji bo daxistinê maye",
+   "sizeUnknown": "Mezinahî nehat zanîn",
+   "noNet": "Girêdana înternetê tune ye",
+   "noNetHint": "Bêînternet tenê sûreyên daxistî berdest in",
+   "more": "Bêtir"
+  },
+  "premium": {
+   "title": "Premium bi alîkarê AI re",
+   "perDay": "Pirs di rojekê de",
+   "period": "DEM",
+   "p_day": "Roj",
+   "p_week": "Hefte",
+   "p_2weeks": "2 hefte",
+   "p_month": "Meh",
+   "p_6months": "6 meh",
+   "p_year": "Sal",
+   "per_week": "her hefte",
+   "per_month": "her meh",
+   "per_6months": "her 6 mehan",
+   "per_year": "her sal",
+   "total": "Bi tevahî {n} pirs · {p} ji bo 100 pirsan",
+   "buy": "Bi {p} bistîne",
+   "renew": "Xweber tê nûkirin. Kengî bixwazî di Google Play de betal bike.",
+   "pending": "Dayîn tê pêvajokirin. Premium dê xweber vebe.",
+   "notDone": "Kirîn temam nebû",
+   "forAccount": "Premium dê bi vê hesabê ve were girêdan:",
+   "transferTitle": "Abonetî li ser hesabekî din e",
+   "transferText": "Perê vê abonetiyê hatiye dayîn, lê ew bi hesabekî din ê sepanê ve girêdayî ye. Premium derbasî hesabê niha bibe? Li ser hesabê din alîkarê AI dê were girtin.",
+   "transferYes": "Derbas bike",
+   "transferNo": "Betal bike",
+   "linkHere": "Bi vî hesabî ve girê bide",
+   "subscribed": "Abone ye",
+   "alreadyOwned": "Ev plan jixwe li cem te heye"
+  },
+  "profile": {
+   "signIn": "Têkeve",
+   "profile": "Profîl",
+   "guestTitle": "Tu têneketî",
+   "guestText": "Têkeve da ku nîşanker û peyvan di ewr de biparêzî û Premium bi AI vekî",
+   "localOnly": "Niha her tişt tenê li ser vê telefonê tê tomarkirin",
+   "linked": "Hesabê Google hat girêdan",
+   "ofAyahs": "ji {n} ayetên Quranê",
+   "surahsDone": "Sûreyên temam: {n}",
+   "ayahsRead": "ayetên xwendî",
+   "premText": "Di demeke nêzîk de tê",
+   "aiTitle": "Alîkarê AI",
+   "aiSub": "Ravekirin û bersiv derbarê ayet û peyvan de",
+   "aiSoon": "Di demeke nêzîk de berdest dibe",
+   "cancelSub": "Abonetiyê betal bike",
+   "deleteProfile": "Profîlê jê bibe",
+   "deleteQ": "Profîl were jêbirin?",
+   "deleteText": "Hesabê te û hemû daneyên wî (nîşanker, peyvên tomarkirî, pêşketina xwendinê û dîroka AI) dê ji serverê û ji vê telefonê werin jêbirin. Ev nayê vegerandin.\n\nBi vê yekê abonetiya te ya Google Play nayê betalkirin.",
+   "cancelSubQ": "Abonetî were betalkirin?",
+   "cancelSubText": "Google Play dê vebe, li wir tu dikarî abonetiyê betal bikî. Premium û alîkarê AI dê heta dawiya dema perê wê hatiye dayîn bixebitin.",
+   "keepSub": "Bihêle",
+   "toCancel": "Erê, betal bike",
+   "cancel": "Paşve",
+   "delete": "Jê bibe",
+   "signOut": "Derkeve",
+   "subBlockTitle": "Pêşî abonetiya xwe betal bike",
+   "subBlockText": "Abonetiyeke te ya Premium heye ku xweber tê nûkirin. Jêbirina hesabê wê betal nake: Google Play dê berdewam pere ji te bistîne. Abonetiyê di Google Play de betal bike, paşê tu dikarî hesabê xwe jê bibî.",
+   "delWillTitle": "Dê her û her werin jêbirin:",
+   "delBookmarks": "Nîşanker",
+   "delWords": "Peyvên tomarkirî",
+   "delProgress": "Pêşketina xwendinê",
+   "delAiHistory": "Dîroka AI",
+   "delSubNote": "Bi vê yekê abonetiya te ya Google Play nayê betalkirin.",
+   "subNextTitle": "Piştre çi dibe:",
+   "subOpensPlay": "Google Play dê vebe",
+   "subWorksUntil": "Premium heta dawiya demê dixebite",
+   "subNoCharges": "Pereyên nû nayên standin"
+  },
+  "onboarding": {
+   "lang": "ZIMAN",
+   "syncTitle": "Têkeve û her tiştî biparêze",
+   "syncText": "Nîşanker û peyv di ewr de, cihê xwendinê li ser her amûrê",
+   "premTitle": "Premium bi AI",
+   "premText": "Piştî têketinê berdest e",
+   "google": "Bi Google têkeve",
+   "skip": "Derbas bibe",
+   "terms": "Bi berdewamkirinê tu Mercan û Polîtîkaya Nepeniyê qebûl dikî",
+   "soon": "Têketina bi Google di demeke nêzîk de tê",
+   "netError": "Înternet tune ye. Ziman nehat daxistin. Girê bide û dîsa biceribîne",
+   "retry": "Dîsa biceribîne",
+   "loading": "Ziman tê barkirin…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Pelê ziman li ser GitHub nehat dîtin (404). Navê hesabê kontrol bike, ku depo giştî ye û pel di koka wê de ne",
+   "failed": "Têketin bi ser neket. Ji kerema xwe dîsa biceribîne"
+  },
+  "legal": {
+   "terms": "Merc",
+   "privacy": "Nepenî",
+   "offline": "Nehat barkirin. Girêdana xwe ya înternetê kontrol bike û dîsa biceribîne."
+  },
+  "recite": {
+   "mode_voice": "Ji ber bixwîne",
+   "voiceTap": "Pê lê bike û bixwîne",
+   "voiceListening": "Guhdarî dikim",
+   "voiceLoading": "Model tê barkirin…",
+   "voiceNoStt": "Naskirina axaftinê ne berdest e. Modelê li jêr daxîne.",
+   "voiceNoArabic": "Têketina dengî ya erebî nehatiye sazkirin. Modelê li jêr daxîne.",
+   "voiceMic": "Destûra mîkrofonê tune ye. Di mîhengên telefonê de destûrê bide.",
+   "voiceLoad": "Naskirin dest pê nekir. Ji kerema xwe dîsa biceribîne.",
+   "voiceUseSystem": "Naskirina pergalê bi kar bîne",
+   "voiceErr": "Şaşî",
+   "voiceDone": "Temam",
+   "tileErr": "şaşî",
+   "tileTime": "dem",
+   "tileHints": "serişte",
+   "repeat": "Dubarekirin",
+   "asrLog": "Tomara naskirinê",
+   "asrCopy": "Kopî bike",
+   "modelTitle": "Naskirina rast a xwendinê",
+   "modelSub": "Modela Quranê, 60 MB. Bêînternet dixebite",
+   "modelDownload": "Daxîne",
+   "modelCancel": "Betal bike",
+   "modelDelete": "Jê bibe",
+   "modelReady": "Model hat sazkirin",
+   "modelError": "Daxistin bi ser neket. Girêdana xwe kontrol bike",
+   "surahOf": "Sûre {n} ji {t}",
+   "pageOf": "Rûpel {p} ji {n}",
+   "voiceNoNet": "Înternet tune ye. Modela Quranê di Mîhengan de daxîne: ew bêînternet dixebite.",
+   "reciteClose": "Bigire",
+   "hint_read": "Bi dengê bilind bixwîne",
+   "hint_readSub": "Nivîs veşartî ye. Peyv dema tu wan dixwînî xuya dibin.",
+   "hint_hint": "Pê li hejmara ayetekê bike",
+   "hint_hintSub": "Serişte: peyva din ji bo bîskekê tê nîşandan.",
+   "hint_err": "Şaşî: ayet ji nû ve",
+   "hint_errSub": "Ayet dîsa tê veşartin. Wê ji serî ve bixwîne.",
+   "hint_start": "Dest pê bike"
+  },
+  "rate": {
+   "title": "Sepana 114 binirxîne",
+   "cancel": "Betal bike"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

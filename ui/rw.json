@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "rw",
+ "groups": {
+  "app": {
+   "subtitle": "114 · IJAMBO KU RINDI",
+   "search": "Shakisha isura…",
+   "prev": "‹  Ibanza",
+   "next": "Ikurikira  ›",
+   "surah": "ISURA",
+   "meaning": "Igisobanuro",
+   "ayahs": "Imirongo",
+   "ayah": "Umurongo",
+   "settings": "Igenamiterere",
+   "display": "Uko bigaragara",
+   "showTranslation": "Erekana ubusobanuro",
+   "showTranslit": "Erekana uko bisomwa",
+   "arFontSize": "Ingano y'inyuguti z'Icyarabu",
+   "trFontSize": "Ingano y'inyuguti z'ubusobanuro",
+   "translitSize": "Ingano y'uko bisomwa",
+   "sidebarColor": "Ibara ry'urupapuro rw'isura",
+   "parchment": "Uruhu rwandikwaho",
+   "white": "Umweru",
+   "dark": "Umwijima",
+   "wordAlign": "Itondeka ry'amagambo",
+   "center": "Hagati",
+   "rtlAlign": "Iburyo ujya ibumoso",
+   "appLang": "Ururimi rwa porogaramu",
+   "langSoon": "Vuba",
+   "arFont": "Imyandikire y'isura",
+   "trFont": "Imyandikire y'ubusobanuro",
+   "both": "Byombi",
+   "fullMeaning": "IGISOBANURO CYUZUYE",
+   "noTranslation": "Ubusobanuro bw'uru rurimi buzongerwamo nyuma.",
+   "done": "Byarangiye",
+   "notes": "Inyandiko",
+   "noNotes": "Nta nyandiko iraboneka",
+   "offlineTitle": "Ubusobanuro budakenera interineti",
+   "offlineHint": "Ubusobanuro bw'amagambo buva kuri interineti. Bumanure kugira ngo usome udafite interineti.",
+   "offlineDownload": "Manura",
+   "offlineReady": "Byamanuwe · biboneka nta interineti",
+   "offlineDelete": "Siba",
+   "offlineUpdate": "Vugurura",
+   "offlineError": "Kumanura byanze. Genzura interineti yawe.",
+   "langLoading": "Ururimi ruri gufunguka…",
+   "wordsLoading": "Ubusobanuro buri gufunguka…",
+   "wordsOffline": "Nta interineti: ubusobanuro bw'amagambo ntibuboneka. Bumanure mu Igenamiterere.",
+   "ayahOne": "umurongo",
+   "ayahFew": "imirongo",
+   "ayahMany": "imirongo",
+   "pluralRule": "en",
+   "contactDev": "Vugana n'uwakoze porogaramu",
+   "emailCopied": "Aderesi imeyili yakoporowe",
+   "downloadSize": "Ingano y'ibimanurwa",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Maka",
+   "Мединская": "Madina"
+  },
+  "reader": {
+   "note": "Inyandiko",
+   "copy": "Koporora",
+   "audio": "Ijwi",
+   "noteAdded": "Inyandiko yongewemo",
+   "noteRemoved": "Inyandiko yakuweho",
+   "copied": "Umurongo wakoporowe",
+   "audioSoon": "Ijwi riri gukina",
+   "notReady": "Iyi sura iri gutegurwa",
+   "savedWords": "Amagambo yabitswe",
+   "ayahBg": "Inyuma y'umurongo",
+   "bg_white": "Umweru",
+   "bg_sepia": "Sepiya",
+   "bg_grey": "Ikijuju",
+   "bg_night": "Ijoro",
+   "bg_black": "Umukara",
+   "allSurahs": "Isura zose",
+   "bookmarks": "Ibimenyetso",
+   "wordSaved": "Ijambo ryabitswe",
+   "saveWord": "Bika ijambo",
+   "empty": "Nta kintu kiri hano ubu",
+   "theme": "Insanganyamabara",
+   "light": "Urumuri",
+   "darkMode": "Umwijima",
+   "auto": "Byikora",
+   "close": "Funga",
+   "bookmarkAdd": "Bika",
+   "unsaveWord": "Subiza inyuma",
+   "wordRemoved": "Ijambo ryakuwe mu yabitswe",
+   "readMode": "Uburyo bwo gusoma",
+   "whole": "Bikurikirana",
+   "byPages": "Ku mpapuro",
+   "quranFull": "Korowani yose",
+   "translationMode": "Ubusobanuro",
+   "mode": "Uburyo",
+   "pages": "Impapuro",
+   "font": "Imyandikire",
+   "reciter": "Umusomyi",
+   "bismillahTr": "Ku izina rya Allah, Nyirimpuhwe, Nyirimbabazi",
+   "all": "Byose",
+   "ready": "Biteguye",
+   "withNotes": "Bifite inyandiko",
+   "juz": "Juzu",
+   "continue": "Komeza gusoma",
+   "startReading": "Tangira gusoma",
+   "bookmarksLow": "Ibimenyetso",
+   "wordsInList": "Amagambo",
+   "readOf": "Byasomwe",
+   "preparing": "Biri gutegurwa",
+   "home": "Ahabanza",
+   "words": "Amagambo",
+   "subtitle": "Ibisobanuro by'amagambo ya Korowani Ntagatifu",
+   "audioError": "Ijwi ntiryashoboye gufunguka",
+   "aaDownloadQ": "Kumanura ijwi ry'imirongo yose y'uyu musomyi? Bifata umwanya munini.",
+   "aaDeleteQ": "Gusiba ijwi ry'imirongo ryamanuwe ry'uyu musomyi?",
+   "aaError": "Ijwi ntiryashoboye kumanurwa. Genzura interineti yawe.",
+   "aaOffline": "nta interineti",
+   "copyWord": "Koporora",
+   "copiedShort": "Byakoporowe",
+   "showArExplain": "Igisobanuro mu Cyarabu",
+   "hintWord": "Kanda ku ijambo",
+   "hintWordSub": "Ubusobanuro n'igisobanuro",
+   "hintAyah": "Kanda kuri nimero y'umurongo",
+   "hintAyahSub": "Ikimenyetso, koporora, ijwi"
+  },
+  "ai_chat": {
+   "left": "Hasigaye ibibazo {n} uyu munsi",
+   "hint": "Baza",
+   "choose": "Ni iki nsobanura muri uyu murongo?",
+   "c_tafsir": "Tafsiri",
+   "c_tajwid": "Tajwidi",
+   "q_tajwid": "Sesengura uyu murongo ukurikije amategeko ya tajwidi: ni ayahe mategeko arimo, mu yahe magambo, n'uko asomwa neza.",
+   "q_explain": "Sobanura igisobanuro cy'uyu murongo ushingiye kuri tafsiri zizewe, kandi uvuge inkomoko wishingikirijeho.",
+   "c_explain": "Sobanura umurongo",
+   "c_words": "Ijambo ku rindi",
+   "c_context": "Imiterere y'aho uvugiwe",
+   "c_surah": "Ibyerekeye iyi sura",
+   "c_themes": "Ingingo z'ingenzi",
+   "needPremium": "Umufasha wa AI ni igice cya Premium",
+   "subscribe": "Iyandikishe",
+   "copy": "Koporora",
+   "copied": "Byakoporowe",
+   "error": "Igisubizo nticyabonetse. Ongera ugerageze.",
+   "leftShort": "Hasigaye: {n}",
+   "history": "Amateka",
+   "backToChat": "Ikiganiro",
+   "newChat": "Ikiganiro gishya",
+   "noChats": "Nta biganiro byabitswe biraboneka",
+   "expand": "Mugaragaza yose",
+   "collapse": "Gabanya",
+   "ayahWord": "umurongo"
+  },
+  "ai_history": {
+   "history": "Amateka",
+   "bills": "Inyemezabwishyu",
+   "deleteAll": "Siba byose",
+   "deleteAllText": "Gusiba amateka yose y'ibyasabwe? Ibi ntibishobora gusubizwa inyuma.",
+   "emptyHistory": "Nta byasabwe AI biraboneka",
+   "emptyBills": "Nta bwishyu buraboneka",
+   "paid": "Byishyuwe",
+   "managePlay": "Cunga muri Google Play"
+  },
+  "mp3": {
+   "reciters": "Abasomyi",
+   "all": "Bose",
+   "listen": "Umva isura",
+   "nowPlaying": "Biri gukina ubu",
+   "tapToListen": "MP3 y'isura",
+   "pickSurah": "Hitamo isura hepfo",
+   "notAvailable": "Uyu musomyi ntayifite",
+   "loading": "Abasomyi bari gufunguka…",
+   "loadError": "Abasomyi ntibashoboye gufunguka. Genzura interineti yawe.",
+   "playError": "Ijwi ntiryashoboye gukina",
+   "retry": "Ongera ugerageze",
+   "searchReciter": "Shakisha umusomyi",
+   "variants": "isomwa",
+   "shuffle": "Vangavanga",
+   "repeat": "Subiramo isura",
+   "download": "Manura",
+   "downloadError": "Isura ntiyashoboye kumanurwa",
+   "deleteDownload": "Gukura isura yamanuwe kuri iyi telefone?",
+   "delete": "Kuraho",
+   "cancel": "Hagarika",
+   "surahsShort": "isura",
+   "reciter": "Umusomyi",
+   "surahs": "Isura",
+   "downloadAllQ": "Kumanura isura zose z'uyu musomyi? Bifata umwanya munini.",
+   "deleteAllQ": "Gusiba isura zamanuwe z'uyu musomyi?",
+   "size": "Ingano",
+   "allSurahsN": "Isura zose",
+   "left": "Ibisigaye kumanurwa",
+   "sizeUnknown": "Ingano ntiyashoboye kumenyekana",
+   "noNet": "Nta interineti ihari",
+   "noNetHint": "Nta interineti, haboneka gusa isura zamanuwe",
+   "more": "Ibindi"
+  },
+  "premium": {
+   "title": "Premium ifite umufasha wa AI",
+   "perDay": "Ibibazo ku munsi",
+   "period": "IGIHE",
+   "p_day": "Umunsi",
+   "p_week": "Icyumweru",
+   "p_2weeks": "Ibyumweru 2",
+   "p_month": "Ukwezi",
+   "p_6months": "Amezi 6",
+   "p_year": "Umwaka",
+   "per_week": "ku cyumweru",
+   "per_month": "ku kwezi",
+   "per_6months": "ku mezi 6",
+   "per_year": "ku mwaka",
+   "total": "Ibibazo {n} byose hamwe · {p} ku bibazo 100",
+   "buy": "Yibone kuri {p}",
+   "renew": "Yiyongerera igihe. Yihagarike igihe icyo ari cyo cyose muri Google Play.",
+   "pending": "Ubwishyu buri gutunganywa. Premium izifungura.",
+   "notDone": "Kugura ntibyarangiye",
+   "forAccount": "Premium izahuzwa na konti:",
+   "transferTitle": "Ifatabuguzi riri ku yindi konti",
+   "transferText": "Iri fatabuguzi ryarishyuwe ariko rihujwe n'indi konti ya porogaramu. Kwimurira Premium kuri konti iriho ubu? Umufasha wa AI azazimywa ku yindi konti.",
+   "transferYes": "Imura",
+   "transferNo": "Hagarika",
+   "linkHere": "Huza n'iyi konti",
+   "subscribed": "Wariyandikishije",
+   "alreadyOwned": "Usanzwe ufite iyi gahunda"
+  },
+  "profile": {
+   "signIn": "Injira",
+   "profile": "Umwirondoro",
+   "guestTitle": "Ntabwo winjiye",
+   "guestText": "Injira kugira ngo ubike ibimenyetso n'amagambo mu bicu kandi ufungure Premium ifite AI",
+   "localOnly": "Kuri ubu byose bibikwa kuri iyi telefone gusa",
+   "linked": "Konti ya Google yahujwe",
+   "ofAyahs": "mu mirongo {n} ya Korowani",
+   "surahsDone": "Isura zuzuye: {n}",
+   "ayahsRead": "imirongo yasomwe",
+   "premText": "Biraza vuba",
+   "aiTitle": "Umufasha wa AI",
+   "aiSub": "Ibisobanuro n'ibisubizo ku mirongo n'amagambo",
+   "aiSoon": "Bizaboneka vuba",
+   "cancelSub": "Hagarika ifatabuguzi",
+   "deleteProfile": "Siba umwirondoro",
+   "deleteQ": "Gusiba umwirondoro?",
+   "deleteText": "Konti yawe n'amakuru yayo yose (ibimenyetso, amagambo yabitswe, aho ugeze usoma n'amateka ya AI) bizasibwa kuri seriveri no kuri iyi telefone. Ibi ntibishobora gusubizwa inyuma.\n\nIbi ntibihagarika ifatabuguzi ryawe rya Google Play.",
+   "cancelSubQ": "Guhagarika ifatabuguzi?",
+   "cancelSubText": "Google Play izafunguka, aho ushobora guhagarika ifatabuguzi. Premium n'umufasha wa AI bizakomeza gukora kugeza igihe cyishyuwe kirangiye.",
+   "keepSub": "Gumana",
+   "toCancel": "Yego, hagarika",
+   "cancel": "Subira inyuma",
+   "delete": "Siba",
+   "signOut": "Sohoka",
+   "subBlockTitle": "Banza uhagarike ifatabuguzi ryawe",
+   "subBlockText": "Ufite ifatabuguzi rya Premium ryiyongerera igihe. Gusiba konti yawe ntibirihagarika: Google Play izakomeza kukwishyuza. Hagarika ifatabuguzi muri Google Play, hanyuma ushobore gusiba konti yawe.",
+   "delWillTitle": "Bizasibwa burundu:",
+   "delBookmarks": "Ibimenyetso",
+   "delWords": "Amagambo yabitswe",
+   "delProgress": "Aho ugeze usoma",
+   "delAiHistory": "Amateka ya AI",
+   "delSubNote": "Ibi ntibihagarika ifatabuguzi ryawe rya Google Play.",
+   "subNextTitle": "Ibizakurikiraho:",
+   "subOpensPlay": "Google Play izafunguka",
+   "subWorksUntil": "Premium ikora kugeza igihe kirangiye",
+   "subNoCharges": "Nta bwishyu bushya"
+  },
+  "onboarding": {
+   "lang": "URURIMI",
+   "syncTitle": "Injira ubike byose",
+   "syncText": "Ibimenyetso n'amagambo mu bicu, aho ugeze usoma kuri buri gikoresho",
+   "premTitle": "Premium ifite AI",
+   "premText": "Biboneka nyuma yo kwinjira",
+   "google": "Injira ukoresheje Google",
+   "skip": "Simbuka",
+   "terms": "Nukomeza, uba wemeye Amabwiriza na Politiki y'Ibanga",
+   "soon": "Kwinjira ukoresheje Google biraza vuba",
+   "netError": "Nta interineti. Ururimi ntirwamanuwe. Huza hanyuma wongere ugerageze",
+   "retry": "Ongera ugerageze",
+   "loading": "Ururimi ruri gufunguka…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Dosiye y'ururimi ntiyabonetse kuri GitHub (404). Genzura izina rya konti, ko ububiko ari rusange kandi ko dosiye ziri mu muzi wabwo",
+   "failed": "Kwinjira byanze. Ongera ugerageze"
+  },
+  "legal": {
+   "terms": "Amabwiriza",
+   "privacy": "Ibanga",
+   "offline": "Ntibyashoboye gufunguka. Genzura interineti yawe hanyuma wongere ugerageze."
+  },
+  "recite": {
+   "mode_voice": "Soma mu mutwe",
+   "voiceTap": "Kanda usome",
+   "voiceListening": "Ndumva",
+   "voiceLoading": "Modeli iri gufunguka…",
+   "voiceNoStt": "Kumenya imvugo ntibiboneka. Manura modeli hepfo.",
+   "voiceNoArabic": "Kwinjiza ijwi ry'Icyarabu ntibyashyizwemo. Manura modeli hepfo.",
+   "voiceMic": "Nta burenganzira bwa mikoro. Bwemere mu igenamiterere rya telefone.",
+   "voiceLoad": "Kumenya ntibyashoboye gutangira. Ongera ugerageze.",
+   "voiceUseSystem": "Koresha kumenya kwa sisitemu",
+   "voiceErr": "Ikosa",
+   "voiceDone": "Byarangiye",
+   "tileErr": "amakosa",
+   "tileTime": "igihe",
+   "tileHints": "ibyerekezo",
+   "repeat": "Isubiramo",
+   "asrLog": "Raporo yo kumenya",
+   "asrCopy": "Koporora",
+   "modelTitle": "Kumenya neza isomwa",
+   "modelSub": "Modeli ya Korowani, 60 MB. Ikora nta interineti",
+   "modelDownload": "Manura",
+   "modelCancel": "Hagarika",
+   "modelDelete": "Siba",
+   "modelReady": "Modeli yashyizwemo",
+   "modelError": "Kumanura byanze. Genzura interineti yawe",
+   "surahOf": "Isura {n} kuri {t}",
+   "pageOf": "Urupapuro {p} kuri {n}",
+   "voiceNoNet": "Nta interineti. Manura modeli ya Korowani mu Igenamiterere: ikora nta interineti.",
+   "reciteClose": "Funga",
+   "hint_read": "Soma mu ijwi riranguruye",
+   "hint_readSub": "Umwandiko urahishe. Amagambo agaragara uko uyasoma.",
+   "hint_hint": "Kanda kuri nimero y'umurongo",
+   "hint_hintSub": "Icyerekezo: ijambo rikurikira rigaragara akanya gato.",
+   "hint_err": "Ikosa: umurongo wongere",
+   "hint_errSub": "Umurongo wongera guhishwa. Wusome uhereye ku ntangiriro.",
+   "hint_start": "Tangira"
+  },
+  "rate": {
+   "title": "Ha amanota porogaramu ya 114",
+   "cancel": "Hagarika"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

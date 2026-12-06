@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "vi",
+ "groups": {
+  "app": {
+   "subtitle": "114 · TỪNG TỪ MỘT",
+   "search": "Tìm chương…",
+   "prev": "‹  Trước",
+   "next": "Tiếp  ›",
+   "surah": "CHƯƠNG",
+   "meaning": "Ý nghĩa",
+   "ayahs": "Số câu",
+   "ayah": "Câu",
+   "settings": "Cài đặt",
+   "display": "Hiển thị",
+   "showTranslation": "Hiện bản dịch",
+   "showTranslit": "Hiện phiên âm",
+   "arFontSize": "Cỡ chữ Ả Rập",
+   "trFontSize": "Cỡ chữ bản dịch",
+   "translitSize": "Cỡ phiên âm",
+   "sidebarColor": "Màu trang chương",
+   "parchment": "Giấy da",
+   "white": "Trắng",
+   "dark": "Tối",
+   "wordAlign": "Căn lề từ",
+   "center": "Giữa",
+   "rtlAlign": "Phải sang trái",
+   "appLang": "Ngôn ngữ ứng dụng",
+   "langSoon": "Sắp có",
+   "arFont": "Phông chữ chương",
+   "trFont": "Phông chữ bản dịch",
+   "both": "Cả hai",
+   "fullMeaning": "Ý NGHĨA ĐẦY ĐỦ",
+   "noTranslation": "Bản dịch cho ngôn ngữ này sẽ được bổ sung sau.",
+   "done": "Xong",
+   "notes": "Ghi chú",
+   "noNotes": "Chưa có ghi chú",
+   "offlineTitle": "Bản dịch ngoại tuyến",
+   "offlineHint": "Bản dịch từ được tải từ internet. Hãy tải về để đọc khi không có mạng.",
+   "offlineDownload": "Tải về",
+   "offlineReady": "Đã tải · dùng được khi không có mạng",
+   "offlineDelete": "Xóa",
+   "offlineUpdate": "Cập nhật",
+   "offlineError": "Tải về không thành công. Hãy kiểm tra kết nối internet.",
+   "langLoading": "Đang tải ngôn ngữ…",
+   "wordsLoading": "Đang tải bản dịch…",
+   "wordsOffline": "Không có internet: không có bản dịch từ. Hãy tải về trong Cài đặt.",
+   "ayahOne": "câu",
+   "ayahFew": "câu",
+   "ayahMany": "câu",
+   "pluralRule": "none",
+   "contactDev": "Liên hệ nhà phát triển",
+   "emailCopied": "Đã sao chép email",
+   "downloadSize": "Dung lượng tải về",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mecca",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Ghi chú",
+   "copy": "Sao chép",
+   "audio": "Âm thanh",
+   "noteAdded": "Đã thêm ghi chú",
+   "noteRemoved": "Đã xóa ghi chú",
+   "copied": "Đã sao chép câu kinh",
+   "audioSoon": "Đang phát âm thanh",
+   "notReady": "Chương này đang được chuẩn bị",
+   "savedWords": "Từ đã lưu",
+   "ayahBg": "Nền câu kinh",
+   "bg_white": "Trắng",
+   "bg_sepia": "Nâu đỏ",
+   "bg_grey": "Xám",
+   "bg_night": "Đêm",
+   "bg_black": "Đen",
+   "allSurahs": "Tất cả các chương",
+   "bookmarks": "Dấu trang",
+   "wordSaved": "Đã lưu từ",
+   "saveWord": "Lưu từ",
+   "empty": "Ở đây chưa có gì",
+   "theme": "Giao diện",
+   "light": "Sáng",
+   "darkMode": "Tối",
+   "auto": "Tự động",
+   "close": "Đóng",
+   "bookmarkAdd": "Lưu",
+   "unsaveWord": "Hoàn tác",
+   "wordRemoved": "Đã xóa từ khỏi mục đã lưu",
+   "readMode": "Chế độ đọc",
+   "whole": "Liên tục",
+   "byPages": "Theo trang",
+   "quranFull": "Toàn bộ Kinh Qur'an",
+   "translationMode": "Bản dịch",
+   "mode": "Chế độ",
+   "pages": "Trang",
+   "font": "Phông chữ",
+   "reciter": "Người đọc",
+   "bismillahTr": "Nhân danh Allah, Đấng Rất mực Độ lượng, Đấng Rất mực Khoan dung",
+   "all": "Tất cả",
+   "ready": "Sẵn sàng",
+   "withNotes": "Có ghi chú",
+   "juz": "Juz",
+   "continue": "Đọc tiếp",
+   "startReading": "Bắt đầu đọc",
+   "bookmarksLow": "Dấu trang",
+   "wordsInList": "Từ",
+   "readOf": "Đã đọc",
+   "preparing": "Đang chuẩn bị",
+   "home": "Trang chính",
+   "words": "Từ",
+   "subtitle": "Ý nghĩa các từ trong Thiên kinh Qur'an",
+   "audioError": "Không tải được âm thanh",
+   "aaDownloadQ": "Tải về âm thanh của tất cả các câu do người đọc này thể hiện? Việc này chiếm nhiều dung lượng.",
+   "aaDeleteQ": "Xóa âm thanh các câu đã tải về của người đọc này?",
+   "aaError": "Không tải về được âm thanh. Hãy kiểm tra kết nối.",
+   "aaOffline": "ngoại tuyến",
+   "copyWord": "Sao chép",
+   "copiedShort": "Đã sao chép",
+   "showArExplain": "Giải thích bằng tiếng Ả Rập",
+   "hintWord": "Chạm vào một từ",
+   "hintWordSub": "Bản dịch và giải thích",
+   "hintAyah": "Chạm vào số của câu",
+   "hintAyahSub": "Dấu trang, sao chép, âm thanh"
+  },
+  "ai_chat": {
+   "left": "Hôm nay còn {n} câu hỏi",
+   "hint": "Hỏi",
+   "choose": "Tôi nên giải thích điều gì trong câu kinh này?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Hãy phân tích câu kinh này theo các quy tắc tajwid: có những quy tắc nào, ở những từ nào và cách đọc cho đúng.",
+   "q_explain": "Hãy giải thích ý nghĩa của câu kinh này dựa trên các bộ tafsir đáng tin cậy và nêu các nguồn mà bạn dựa vào.",
+   "c_explain": "Giải thích câu kinh",
+   "c_words": "Từng từ một",
+   "c_context": "Bối cảnh",
+   "c_surah": "Về chương này",
+   "c_themes": "Chủ đề chính",
+   "needPremium": "Trợ lý AI thuộc gói Premium",
+   "subscribe": "Đăng ký",
+   "copy": "Sao chép",
+   "copied": "Đã sao chép",
+   "error": "Không nhận được câu trả lời. Vui lòng thử lại.",
+   "leftShort": "Còn lại: {n}",
+   "history": "Lịch sử",
+   "backToChat": "Trò chuyện",
+   "newChat": "Cuộc trò chuyện mới",
+   "noChats": "Chưa có cuộc trò chuyện nào được lưu",
+   "expand": "Toàn màn hình",
+   "collapse": "Thu gọn",
+   "ayahWord": "câu"
+  },
+  "ai_history": {
+   "history": "Lịch sử",
+   "bills": "Biên lai",
+   "deleteAll": "Xóa tất cả",
+   "deleteAllText": "Xóa toàn bộ lịch sử yêu cầu? Thao tác này không thể hoàn tác.",
+   "emptyHistory": "Chưa có yêu cầu AI nào",
+   "emptyBills": "Chưa có khoản thanh toán nào",
+   "paid": "Đã thanh toán",
+   "managePlay": "Quản lý trong Google Play"
+  },
+  "mp3": {
+   "reciters": "Người đọc",
+   "all": "Tất cả",
+   "listen": "Nghe các chương",
+   "nowPlaying": "Đang phát",
+   "tapToListen": "MP3 của chương",
+   "pickSurah": "Hãy chọn một chương bên dưới",
+   "notAvailable": "Người đọc này không có",
+   "loading": "Đang tải danh sách người đọc…",
+   "loadError": "Không tải được danh sách người đọc. Hãy kiểm tra kết nối.",
+   "playError": "Không phát được âm thanh",
+   "retry": "Thử lại",
+   "searchReciter": "Tìm người đọc",
+   "variants": "bản đọc",
+   "shuffle": "Trộn bài",
+   "repeat": "Lặp lại chương",
+   "download": "Tải về",
+   "downloadError": "Không tải về được chương",
+   "deleteDownload": "Xóa chương đã tải về khỏi điện thoại này?",
+   "delete": "Xóa",
+   "cancel": "Hủy",
+   "surahsShort": "chương",
+   "reciter": "Người đọc",
+   "surahs": "Các chương",
+   "downloadAllQ": "Tải về tất cả các chương của người đọc này? Việc này chiếm nhiều dung lượng.",
+   "deleteAllQ": "Xóa các chương đã tải về của người đọc này?",
+   "size": "Dung lượng",
+   "allSurahsN": "Tất cả các chương",
+   "left": "Còn phải tải",
+   "sizeUnknown": "Không lấy được dung lượng",
+   "noNet": "Không có kết nối internet",
+   "noNetHint": "Khi không có mạng chỉ dùng được các chương đã tải về",
+   "more": "Thêm"
+  },
+  "premium": {
+   "title": "Premium kèm trợ lý AI",
+   "perDay": "Số câu hỏi mỗi ngày",
+   "period": "THỜI HẠN",
+   "p_day": "Ngày",
+   "p_week": "Tuần",
+   "p_2weeks": "2 tuần",
+   "p_month": "Tháng",
+   "p_6months": "6 tháng",
+   "p_year": "Năm",
+   "per_week": "mỗi tuần",
+   "per_month": "mỗi tháng",
+   "per_6months": "mỗi 6 tháng",
+   "per_year": "mỗi năm",
+   "total": "Tổng cộng {n} câu hỏi · {p} cho mỗi 100 câu hỏi",
+   "buy": "Nhận với giá {p}",
+   "renew": "Tự động gia hạn. Hủy bất cứ lúc nào trong Google Play.",
+   "pending": "Khoản thanh toán đang được xử lý. Premium sẽ tự động bật.",
+   "notDone": "Giao dịch mua chưa hoàn tất",
+   "forAccount": "Premium sẽ được liên kết với tài khoản:",
+   "transferTitle": "Gói đăng ký nằm ở tài khoản khác",
+   "transferText": "Gói đăng ký này đã được thanh toán nhưng đang liên kết với một tài khoản khác của ứng dụng. Chuyển Premium sang tài khoản hiện tại? Trợ lý AI sẽ bị tắt ở tài khoản kia.",
+   "transferYes": "Chuyển",
+   "transferNo": "Hủy",
+   "linkHere": "Liên kết với tài khoản này",
+   "subscribed": "Đã đăng ký",
+   "alreadyOwned": "Bạn đã có gói này"
+  },
+  "profile": {
+   "signIn": "Đăng nhập",
+   "profile": "Hồ sơ",
+   "guestTitle": "Bạn chưa đăng nhập",
+   "guestText": "Hãy đăng nhập để lưu dấu trang và từ trên đám mây và mở khóa Premium kèm AI",
+   "localOnly": "Hiện tại mọi thứ chỉ được lưu trên điện thoại này",
+   "linked": "Đã kết nối tài khoản Google",
+   "ofAyahs": "trên {n} câu của Kinh Qur'an",
+   "surahsDone": "Số chương trọn vẹn: {n}",
+   "ayahsRead": "câu đã đọc",
+   "premText": "Sắp ra mắt",
+   "aiTitle": "Trợ lý AI",
+   "aiSub": "Giải thích và giải đáp về các câu kinh và các từ",
+   "aiSoon": "Sắp có",
+   "cancelSub": "Hủy đăng ký",
+   "deleteProfile": "Xóa hồ sơ",
+   "deleteQ": "Xóa hồ sơ?",
+   "deleteText": "Tài khoản của bạn và toàn bộ dữ liệu của nó (dấu trang, từ đã lưu, tiến độ đọc và lịch sử AI) sẽ bị xóa khỏi máy chủ và điện thoại này. Thao tác này không thể hoàn tác.\n\nViệc này không hủy gói đăng ký Google Play của bạn.",
+   "cancelSubQ": "Hủy đăng ký?",
+   "cancelSubText": "Google Play sẽ mở ra, tại đó bạn có thể hủy đăng ký. Premium và trợ lý AI vẫn hoạt động đến hết thời hạn đã thanh toán.",
+   "keepSub": "Giữ lại",
+   "toCancel": "Có, hủy",
+   "cancel": "Quay lại",
+   "delete": "Xóa",
+   "signOut": "Đăng xuất",
+   "subBlockTitle": "Hãy hủy đăng ký trước",
+   "subBlockText": "Bạn có gói đăng ký Premium tự động gia hạn. Xóa tài khoản không hủy gói này: Google Play vẫn sẽ tiếp tục tính phí. Hãy hủy đăng ký trong Google Play, sau đó bạn có thể xóa tài khoản.",
+   "delWillTitle": "Sẽ bị xóa vĩnh viễn:",
+   "delBookmarks": "Dấu trang",
+   "delWords": "Từ đã lưu",
+   "delProgress": "Tiến độ đọc",
+   "delAiHistory": "Lịch sử AI",
+   "delSubNote": "Việc này không hủy gói đăng ký Google Play của bạn.",
+   "subNextTitle": "Điều gì xảy ra tiếp theo:",
+   "subOpensPlay": "Google Play sẽ mở ra",
+   "subWorksUntil": "Premium hoạt động đến hết thời hạn",
+   "subNoCharges": "Không có khoản phí mới"
+  },
+  "onboarding": {
+   "lang": "NGÔN NGỮ",
+   "syncTitle": "Đăng nhập để không mất gì cả",
+   "syncText": "Dấu trang và từ trên đám mây, vị trí đang đọc trên mọi thiết bị",
+   "premTitle": "Premium kèm AI",
+   "premText": "Dùng được sau khi đăng nhập",
+   "google": "Đăng nhập bằng Google",
+   "skip": "Bỏ qua",
+   "terms": "Khi tiếp tục, bạn chấp nhận Điều khoản và Chính sách quyền riêng tư",
+   "soon": "Đăng nhập bằng Google sắp có",
+   "netError": "Không có internet. Chưa tải được ngôn ngữ. Hãy kết nối rồi thử lại",
+   "retry": "Thử lại",
+   "loading": "Đang tải ngôn ngữ…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Không tìm thấy tệp ngôn ngữ trên GitHub (404). Hãy kiểm tra tên tài khoản, kho lưu trữ có công khai không và các tệp có nằm ở thư mục gốc không",
+   "failed": "Đăng nhập không thành công. Vui lòng thử lại"
+  },
+  "legal": {
+   "terms": "Điều khoản",
+   "privacy": "Quyền riêng tư",
+   "offline": "Không tải được. Hãy kiểm tra kết nối internet rồi thử lại."
+  },
+  "recite": {
+   "mode_voice": "Đọc thuộc lòng",
+   "voiceTap": "Chạm rồi đọc",
+   "voiceListening": "Đang nghe",
+   "voiceLoading": "Đang tải mô hình…",
+   "voiceNoStt": "Không có nhận dạng giọng nói. Hãy tải mô hình bên dưới.",
+   "voiceNoArabic": "Chưa cài nhập liệu bằng giọng nói tiếng Ả Rập. Hãy tải mô hình bên dưới.",
+   "voiceMic": "Không có quyền dùng micrô. Hãy cho phép trong cài đặt điện thoại.",
+   "voiceLoad": "Không khởi động được nhận dạng. Vui lòng thử lại.",
+   "voiceUseSystem": "Dùng nhận dạng của hệ thống",
+   "voiceErr": "Sai",
+   "voiceDone": "Xong",
+   "tileErr": "lỗi",
+   "tileTime": "thời gian",
+   "tileHints": "gợi ý",
+   "repeat": "Ôn lại",
+   "asrLog": "Nhật ký nhận dạng",
+   "asrCopy": "Sao chép",
+   "modelTitle": "Nhận dạng chính xác việc đọc kinh",
+   "modelSub": "Mô hình Qur'an, 60 MB. Hoạt động khi không có mạng",
+   "modelDownload": "Tải về",
+   "modelCancel": "Hủy",
+   "modelDelete": "Xóa",
+   "modelReady": "Đã cài mô hình",
+   "modelError": "Tải về không thành công. Hãy kiểm tra kết nối",
+   "surahOf": "Chương {n} trên {t}",
+   "pageOf": "Trang {p} trên {n}",
+   "voiceNoNet": "Không có internet. Hãy tải mô hình Qur'an trong Cài đặt: mô hình hoạt động khi không có mạng.",
+   "reciteClose": "Đóng",
+   "hint_read": "Đọc thành tiếng",
+   "hint_readSub": "Văn bản đang bị ẩn. Các từ hiện ra khi bạn đọc chúng.",
+   "hint_hint": "Chạm vào số của một câu",
+   "hint_hintSub": "Gợi ý: từ tiếp theo hiện ra trong giây lát.",
+   "hint_err": "Sai: đọc lại câu",
+   "hint_errSub": "Câu kinh lại bị ẩn. Hãy đọc lại từ đầu.",
+   "hint_start": "Bắt đầu"
+  },
+  "rate": {
+   "title": "Đánh giá ứng dụng 114",
+   "cancel": "Hủy"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}
