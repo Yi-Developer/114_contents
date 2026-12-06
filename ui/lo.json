@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "lo",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ທີລະຄຳ",
+   "search": "ຄົ້ນຫາຊູເຣາະ…",
+   "prev": "‹  ກ່ອນໜ້າ",
+   "next": "ຕໍ່ໄປ  ›",
+   "surah": "ຊູເຣາະ",
+   "meaning": "ຄວາມໝາຍ",
+   "ayahs": "ອາຍະ",
+   "ayah": "ອາຍະ",
+   "settings": "ການຕັ້ງຄ່າ",
+   "display": "ການສະແດງຜົນ",
+   "showTranslation": "ສະແດງຄຳແປ",
+   "showTranslit": "ສະແດງຄຳອ່ານ",
+   "arFontSize": "ຂະໜາດຕົວອັກສອນອາຣັບ",
+   "trFontSize": "ຂະໜາດຕົວອັກສອນຄຳແປ",
+   "translitSize": "ຂະໜາດຄຳອ່ານ",
+   "sidebarColor": "ສີຂອງໜ້າຊູເຣາະ",
+   "parchment": "ເຈ້ຍໜັງ",
+   "white": "ຂາວ",
+   "dark": "ມືດ",
+   "wordAlign": "ການຈັດວາງຄຳ",
+   "center": "ກາງ",
+   "rtlAlign": "ຂວາຫາຊ້າຍ",
+   "appLang": "ພາສາຂອງແອັບ",
+   "langSoon": "ໄວໆນີ້",
+   "arFont": "ຟອນຂອງຊູເຣາະ",
+   "trFont": "ຟອນຂອງຄຳແປ",
+   "both": "ທັງສອງ",
+   "fullMeaning": "ຄວາມໝາຍເຕັມ",
+   "noTranslation": "ຄຳແປສຳລັບພາສານີ້ຈະຖືກເພີ່ມໃນພາຍຫຼັງ.",
+   "done": "ສຳເລັດ",
+   "notes": "ບັນທຶກ",
+   "noNotes": "ຍັງບໍ່ມີບັນທຶກ",
+   "offlineTitle": "ຄຳແປແບບອອບລາຍ",
+   "offlineHint": "ຄຳແປຂອງຄຳຖືກໂຫຼດຈາກອິນເຕີເນັດ. ດາວໂຫຼດໄວ້ເພື່ອອ່ານແບບອອບລາຍ.",
+   "offlineDownload": "ດາວໂຫຼດ",
+   "offlineReady": "ດາວໂຫຼດແລ້ວ · ໃຊ້ໄດ້ແບບອອບລາຍ",
+   "offlineDelete": "ລຶບ",
+   "offlineUpdate": "ອັບເດດ",
+   "offlineError": "ດາວໂຫຼດບໍ່ສຳເລັດ. ກະລຸນາກວດການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງທ່ານ.",
+   "langLoading": "ກຳລັງໂຫຼດພາສາ…",
+   "wordsLoading": "ກຳລັງໂຫຼດຄຳແປ…",
+   "wordsOffline": "ບໍ່ມີອິນເຕີເນັດ: ບໍ່ມີຄຳແປຂອງຄຳ. ດາວໂຫຼດໄດ້ໃນການຕັ້ງຄ່າ.",
+   "ayahOne": "ອາຍະ",
+   "ayahFew": "ອາຍະ",
+   "ayahMany": "ອາຍະ",
+   "pluralRule": "none",
+   "contactDev": "ຕິດຕໍ່ຜູ້ພັດທະນາ",
+   "emailCopied": "ສຳເນົາທີ່ຢູ່ອີເມວແລ້ວ",
+   "downloadSize": "ຂະໜາດການດາວໂຫຼດ",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "ມັກກະ",
+   "Мединская": "ມະດີນະ"
+  },
+  "reader": {
+   "note": "ບັນທຶກ",
+   "copy": "ສຳເນົາ",
+   "audio": "ສຽງ",
+   "noteAdded": "ເພີ່ມບັນທຶກແລ້ວ",
+   "noteRemoved": "ລຶບບັນທຶກອອກແລ້ວ",
+   "copied": "ສຳເນົາອາຍະແລ້ວ",
+   "audioSoon": "ກຳລັງຫຼິ້ນສຽງ",
+   "notReady": "ຊູເຣາະນີ້ກຳລັງຖືກກະກຽມ",
+   "savedWords": "ຄຳທີ່ບັນທຶກໄວ້",
+   "ayahBg": "ພື້ນຫຼັງຂອງອາຍະ",
+   "bg_white": "ຂາວ",
+   "bg_sepia": "ຊີເປຍ",
+   "bg_grey": "ເທົາ",
+   "bg_night": "ກາງຄືນ",
+   "bg_black": "ດຳ",
+   "allSurahs": "ຊູເຣາະທັງໝົດ",
+   "bookmarks": "ບຸກມາກ",
+   "wordSaved": "ບັນທຶກຄຳແລ້ວ",
+   "saveWord": "ບັນທຶກຄຳ",
+   "empty": "ຍັງບໍ່ມີຫຍັງຢູ່ບ່ອນນີ້",
+   "theme": "ຮູບແບບສີ",
+   "light": "ສະຫວ່າງ",
+   "darkMode": "ມືດ",
+   "auto": "ອັດຕະໂນມັດ",
+   "close": "ປິດ",
+   "bookmarkAdd": "ບັນທຶກ",
+   "unsaveWord": "ຍົກເລີກການກະທຳ",
+   "wordRemoved": "ລຶບຄຳອອກຈາກລາຍການທີ່ບັນທຶກໄວ້ແລ້ວ",
+   "readMode": "ໂໝດການອ່ານ",
+   "whole": "ຕໍ່ເນື່ອງ",
+   "byPages": "ຕາມໜ້າ",
+   "quranFull": "ອັລກຸຣອານທັງໝົດ",
+   "translationMode": "ຄຳແປ",
+   "mode": "ໂໝດ",
+   "pages": "ໜ້າ",
+   "font": "ຟອນ",
+   "reciter": "ຜູ້ອ່ານ",
+   "bismillahTr": "ດ້ວຍພຣະນາມຂອງອັລລໍຮ໌ ຜູ້ຊົງກະລຸນາປານີ ຜູ້ຊົງເມດຕາສະເໝີ",
+   "all": "ທັງໝົດ",
+   "ready": "ພ້ອມແລ້ວ",
+   "withNotes": "ມີບັນທຶກ",
+   "juz": "ຍຸຊ",
+   "continue": "ອ່ານຕໍ່",
+   "startReading": "ເລີ່ມອ່ານ",
+   "bookmarksLow": "ບຸກມາກ",
+   "wordsInList": "ຄຳ",
+   "readOf": "ອ່ານແລ້ວ",
+   "preparing": "ກຳລັງກະກຽມ",
+   "home": "ໜ້າຫຼັກ",
+   "words": "ຄຳ",
+   "subtitle": "ຄວາມໝາຍຂອງຄຳໃນອັລກຸຣອານອັນສັກສິດ",
+   "audioError": "ບໍ່ສາມາດໂຫຼດສຽງໄດ້",
+   "aaDownloadQ": "ດາວໂຫຼດສຽງຂອງທຸກອາຍະຂອງຜູ້ອ່ານນີ້ບໍ? ຈະໃຊ້ພື້ນທີ່ຫຼາຍ.",
+   "aaDeleteQ": "ລຶບສຽງອາຍະທີ່ດາວໂຫຼດແລ້ວຂອງຜູ້ອ່ານນີ້ບໍ?",
+   "aaError": "ບໍ່ສາມາດດາວໂຫຼດສຽງໄດ້. ກະລຸນາກວດການເຊື່ອມຕໍ່ຂອງທ່ານ.",
+   "aaOffline": "ອອບລາຍ",
+   "copyWord": "ສຳເນົາ",
+   "copiedShort": "ສຳເນົາແລ້ວ",
+   "showArExplain": "ຄຳອະທິບາຍພາສາອາຣັບ",
+   "hintWord": "ແຕະທີ່ຄຳ",
+   "hintWordSub": "ຄຳແປ ແລະ ຄຳອະທິບາຍ",
+   "hintAyah": "ແຕະທີ່ເລກອາຍະ",
+   "hintAyahSub": "ບຸກມາກ, ສຳເນົາ, ສຽງ"
+  },
+  "ai_chat": {
+   "left": "ມື້ນີ້ຍັງເຫຼືອ {n} ຄຳຖາມ",
+   "hint": "ຖາມ",
+   "choose": "ຂ້ອຍຄວນອະທິບາຍຫຍັງໃນອາຍະນີ້?",
+   "c_tafsir": "ຕັຟຊີຣ",
+   "c_tajwid": "ຕັຈວີດ",
+   "q_tajwid": "ວິເຄາະອາຍະນີ້ຕາມກົດຕັຈວີດ: ມີກົດໃດແດ່, ຢູ່ໃນຄຳໃດ, ແລະ ອ່ານແນວໃດໃຫ້ຖືກຕ້ອງ.",
+   "q_explain": "ອະທິບາຍຄວາມໝາຍຂອງອາຍະນີ້ໂດຍອີງໃສ່ຕັຟຊີຣທີ່ເຊື່ອຖືໄດ້ ແລະ ລະບຸແຫຼ່ງທີ່ມາທີ່ເຈົ້າອ້າງອີງ.",
+   "c_explain": "ອະທິບາຍອາຍະ",
+   "c_words": "ທີລະຄຳ",
+   "c_context": "ບໍລິບົດ",
+   "c_surah": "ກ່ຽວກັບຊູເຣາະນີ້",
+   "c_themes": "ຫົວຂໍ້ຫຼັກ",
+   "needPremium": "ຜູ້ຊ່ວຍ AI ເປັນສ່ວນໜຶ່ງຂອງ Premium",
+   "subscribe": "ສະໝັກສະມາຊິກ",
+   "copy": "ສຳເນົາ",
+   "copied": "ສຳເນົາແລ້ວ",
+   "error": "ບໍ່ໄດ້ຮັບຄຳຕອບ. ກະລຸນາລອງໃໝ່.",
+   "leftShort": "ເຫຼືອ: {n}",
+   "history": "ປະຫວັດ",
+   "backToChat": "ສົນທະນາ",
+   "newChat": "ສົນທະນາໃໝ່",
+   "noChats": "ຍັງບໍ່ມີການສົນທະນາທີ່ບັນທຶກໄວ້",
+   "expand": "ເຕັມຈໍ",
+   "collapse": "ຫຍໍ້",
+   "ayahWord": "ອາຍະ"
+  },
+  "ai_history": {
+   "history": "ປະຫວັດ",
+   "bills": "ໃບຮັບເງິນ",
+   "deleteAll": "ລຶບທັງໝົດ",
+   "deleteAllText": "ລຶບປະຫວັດຄຳຂໍທັງໝົດບໍ? ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້.",
+   "emptyHistory": "ຍັງບໍ່ມີຄຳຂໍ AI",
+   "emptyBills": "ຍັງບໍ່ມີການຊຳລະເງິນ",
+   "paid": "ຊຳລະແລ້ວ",
+   "managePlay": "ຈັດການໃນ Google Play"
+  },
+  "mp3": {
+   "reciters": "ຜູ້ອ່ານ",
+   "all": "ທັງໝົດ",
+   "listen": "ຟັງຊູເຣາະ",
+   "nowPlaying": "ກຳລັງຫຼິ້ນຢູ່",
+   "tapToListen": "MP3 ຂອງຊູເຣາະ",
+   "pickSurah": "ເລືອກຊູເຣາະຂ້າງລຸ່ມ",
+   "notAvailable": "ຜູ້ອ່ານນີ້ບໍ່ມີ",
+   "loading": "ກຳລັງໂຫຼດຜູ້ອ່ານ…",
+   "loadError": "ບໍ່ສາມາດໂຫຼດຜູ້ອ່ານໄດ້. ກະລຸນາກວດການເຊື່ອມຕໍ່ຂອງທ່ານ.",
+   "playError": "ບໍ່ສາມາດຫຼິ້ນສຽງໄດ້",
+   "retry": "ລອງໃໝ່",
+   "searchReciter": "ຄົ້ນຫາຜູ້ອ່ານ",
+   "variants": "ການອ່ານ",
+   "shuffle": "ສຸ່ມ",
+   "repeat": "ຫຼິ້ນຊູເຣາະຊ້ຳ",
+   "download": "ດາວໂຫຼດ",
+   "downloadError": "ບໍ່ສາມາດດາວໂຫຼດຊູເຣາະໄດ້",
+   "deleteDownload": "ລຶບຊູເຣາະທີ່ດາວໂຫຼດແລ້ວອອກຈາກໂທລະສັບນີ້ບໍ?",
+   "delete": "ລຶບອອກ",
+   "cancel": "ຍົກເລີກ",
+   "surahsShort": "ຊູເຣາະ",
+   "reciter": "ຜູ້ອ່ານ",
+   "surahs": "ຊູເຣາະ",
+   "downloadAllQ": "ດາວໂຫຼດທຸກຊູເຣາະຂອງຜູ້ອ່ານນີ້ບໍ? ຈະໃຊ້ພື້ນທີ່ຫຼາຍ.",
+   "deleteAllQ": "ລຶບຊູເຣາະທີ່ດາວໂຫຼດແລ້ວຂອງຜູ້ອ່ານນີ້ບໍ?",
+   "size": "ຂະໜາດ",
+   "allSurahsN": "ຊູເຣາະທັງໝົດ",
+   "left": "ຍັງເຫຼືອໃຫ້ດາວໂຫຼດ",
+   "sizeUnknown": "ບໍ່ສາມາດຮູ້ຂະໜາດໄດ້",
+   "noNet": "ບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ",
+   "noNetHint": "ແບບອອບລາຍໃຊ້ໄດ້ສະເພາະຊູເຣາະທີ່ດາວໂຫຼດແລ້ວ",
+   "more": "ເພີ່ມເຕີມ"
+  },
+  "premium": {
+   "title": "Premium ພ້ອມຜູ້ຊ່ວຍ AI",
+   "perDay": "ຄຳຖາມຕໍ່ມື້",
+   "period": "ໄລຍະເວລາ",
+   "p_day": "ມື້",
+   "p_week": "ອາທິດ",
+   "p_2weeks": "2 ອາທິດ",
+   "p_month": "ເດືອນ",
+   "p_6months": "6 ເດືອນ",
+   "p_year": "ປີ",
+   "per_week": "ຕໍ່ອາທິດ",
+   "per_month": "ຕໍ່ເດືອນ",
+   "per_6months": "ຕໍ່ 6 ເດືອນ",
+   "per_year": "ຕໍ່ປີ",
+   "total": "ທັງໝົດ {n} ຄຳຖາມ · {p} ຕໍ່ 100 ຄຳຖາມ",
+   "buy": "ຮັບໃນລາຄາ {p}",
+   "renew": "ຕໍ່ອາຍຸອັດຕະໂນມັດ. ຍົກເລີກໄດ້ທຸກເວລາໃນ Google Play.",
+   "pending": "ກຳລັງດຳເນີນການຊຳລະເງິນ. Premium ຈະເປີດໂດຍອັດຕະໂນມັດ.",
+   "notDone": "ການຊື້ບໍ່ສຳເລັດ",
+   "forAccount": "Premium ຈະຖືກເຊື່ອມກັບບັນຊີ:",
+   "transferTitle": "ການສະໝັກສະມາຊິກຢູ່ໃນບັນຊີອື່ນ",
+   "transferText": "ການສະໝັກສະມາຊິກນີ້ຊຳລະເງິນແລ້ວ ແຕ່ເຊື່ອມຢູ່ກັບບັນຊີອື່ນຂອງແອັບ. ຍ້າຍ Premium ມາບັນຊີປັດຈຸບັນບໍ? ຜູ້ຊ່ວຍ AI ຈະຖືກປິດໃນອີກບັນຊີໜຶ່ງ.",
+   "transferYes": "ຍ້າຍ",
+   "transferNo": "ຍົກເລີກ",
+   "linkHere": "ເຊື່ອມກັບບັນຊີນີ້",
+   "subscribed": "ສະໝັກແລ້ວ",
+   "alreadyOwned": "ທ່ານມີແຜນນີ້ຢູ່ແລ້ວ"
+  },
+  "profile": {
+   "signIn": "ເຂົ້າສູ່ລະບົບ",
+   "profile": "ໂປຣໄຟລ໌",
+   "guestTitle": "ທ່ານຍັງບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ",
+   "guestText": "ເຂົ້າສູ່ລະບົບເພື່ອເກັບບຸກມາກ ແລະ ຄຳໄວ້ໃນຄລາວ ແລະ ປົດລັອກ Premium ພ້ອມ AI",
+   "localOnly": "ໃນຕອນນີ້ທຸກຢ່າງຖືກເກັບໄວ້ໃນໂທລະສັບນີ້ເທົ່ານັ້ນ",
+   "linked": "ເຊື່ອມຕໍ່ບັນຊີ Google ແລ້ວ",
+   "ofAyahs": "ຈາກ {n} ອາຍະຂອງອັລກຸຣອານ",
+   "surahsDone": "ຊູເຣາະຄົບຖ້ວນ: {n}",
+   "ayahsRead": "ອາຍະທີ່ອ່ານແລ້ວ",
+   "premText": "ຈະມາໄວໆນີ້",
+   "aiTitle": "ຜູ້ຊ່ວຍ AI",
+   "aiSub": "ຄຳອະທິບາຍ ແລະ ຄຳຕອບກ່ຽວກັບອາຍະ ແລະ ຄຳ",
+   "aiSoon": "ຈະໃຊ້ໄດ້ໄວໆນີ້",
+   "cancelSub": "ຍົກເລີກການສະໝັກສະມາຊິກ",
+   "deleteProfile": "ລຶບໂປຣໄຟລ໌",
+   "deleteQ": "ລຶບໂປຣໄຟລ໌ບໍ?",
+   "deleteText": "ບັນຊີຂອງທ່ານ ແລະ ຂໍ້ມູນທັງໝົດຂອງມັນ (ບຸກມາກ, ຄຳທີ່ບັນທຶກໄວ້, ຄວາມຄືບໜ້າການອ່ານ ແລະ ປະຫວັດ AI) ຈະຖືກລຶບອອກຈາກເຊີບເວີ ແລະ ຈາກໂທລະສັບນີ້. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້.\n\nການສະໝັກສະມາຊິກ Google Play ຂອງທ່ານບໍ່ຖືກຍົກເລີກດ້ວຍການລຶບນີ້.",
+   "cancelSubQ": "ຍົກເລີກການສະໝັກສະມາຊິກບໍ?",
+   "cancelSubText": "Google Play ຈະເປີດຂຶ້ນ, ເຊິ່ງທ່ານສາມາດຍົກເລີກການສະໝັກສະມາຊິກໄດ້ຢູ່ທີ່ນັ້ນ. Premium ແລະ ຜູ້ຊ່ວຍ AI ຈະໃຊ້ງານໄດ້ຈົນຮອດທ້າຍໄລຍະເວລາທີ່ຊຳລະແລ້ວ.",
+   "keepSub": "ເກັບໄວ້",
+   "toCancel": "ແມ່ນ, ຍົກເລີກ",
+   "cancel": "ກັບຄືນ",
+   "delete": "ລຶບ",
+   "signOut": "ອອກຈາກລະບົບ",
+   "subBlockTitle": "ຍົກເລີກການສະໝັກສະມາຊິກຂອງທ່ານກ່ອນ",
+   "subBlockText": "ທ່ານມີການສະໝັກສະມາຊິກ Premium ທີ່ຕໍ່ອາຍຸອັດຕະໂນມັດ. ການລຶບບັນຊີບໍ່ໄດ້ຍົກເລີກມັນ: Google Play ຈະສືບຕໍ່ເກັບເງິນຈາກທ່ານ. ຍົກເລີກການສະໝັກສະມາຊິກໃນ Google Play, ຈາກນັ້ນທ່ານຈຶ່ງລຶບບັນຊີຂອງທ່ານໄດ້.",
+   "delWillTitle": "ຈະຖືກລຶບຖາວອນ:",
+   "delBookmarks": "ບຸກມາກ",
+   "delWords": "ຄຳທີ່ບັນທຶກໄວ້",
+   "delProgress": "ຄວາມຄືບໜ້າການອ່ານ",
+   "delAiHistory": "ປະຫວັດ AI",
+   "delSubNote": "ການສະໝັກສະມາຊິກ Google Play ຂອງທ່ານບໍ່ຖືກຍົກເລີກດ້ວຍການລຶບນີ້.",
+   "subNextTitle": "ສິ່ງທີ່ຈະເກີດຂຶ້ນຕໍ່ໄປ:",
+   "subOpensPlay": "Google Play ຈະເປີດຂຶ້ນ",
+   "subWorksUntil": "Premium ໃຊ້ງານໄດ້ຈົນໝົດໄລຍະເວລາ",
+   "subNoCharges": "ບໍ່ມີການເກັບເງິນໃໝ່"
+  },
+  "onboarding": {
+   "lang": "ພາສາ",
+   "syncTitle": "ເຂົ້າສູ່ລະບົບ ແລະ ເກັບທຸກຢ່າງໄວ້",
+   "syncText": "ບຸກມາກ ແລະ ຄຳໃນຄລາວ, ຈຸດທີ່ອ່ານຄ້າງໄວ້ໃນທຸກອຸປະກອນ",
+   "premTitle": "Premium ພ້ອມ AI",
+   "premText": "ໃຊ້ໄດ້ຫຼັງຈາກເຂົ້າສູ່ລະບົບ",
+   "google": "ເຂົ້າສູ່ລະບົບດ້ວຍ Google",
+   "skip": "ຂ້າມ",
+   "terms": "ເມື່ອດຳເນີນການຕໍ່ ທ່ານຍອມຮັບຂໍ້ກຳນົດ ແລະ ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ",
+   "soon": "ການເຂົ້າສູ່ລະບົບດ້ວຍ Google ຈະມາໄວໆນີ້",
+   "netError": "ບໍ່ມີອິນເຕີເນັດ. ຍັງບໍ່ໄດ້ດາວໂຫຼດພາສາ. ເຊື່ອມຕໍ່ແລ້ວລອງໃໝ່",
+   "retry": "ລອງໃໝ່",
+   "loading": "ກຳລັງໂຫຼດພາສາ…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "ບໍ່ພົບໄຟລ໌ພາສາໃນ GitHub (404). ກະລຸນາກວດຊື່ບັນຊີ, ວ່າບ່ອນເກັບໂຄ້ດເປັນສາທາລະນະ ແລະ ໄຟລ໌ຢູ່ໃນໂຟນເດີຮາກຂອງມັນ",
+   "failed": "ເຂົ້າສູ່ລະບົບບໍ່ສຳເລັດ. ກະລຸນາລອງໃໝ່"
+  },
+  "legal": {
+   "terms": "ຂໍ້ກຳນົດ",
+   "privacy": "ຄວາມເປັນສ່ວນຕົວ",
+   "offline": "ບໍ່ສາມາດໂຫຼດໄດ້. ກະລຸນາກວດການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງທ່ານແລ້ວລອງໃໝ່."
+  },
+  "recite": {
+   "mode_voice": "ອ່ານຈາກຄວາມຈຳ",
+   "voiceTap": "ແຕະແລ້ວອ່ານ",
+   "voiceListening": "ກຳລັງຟັງ",
+   "voiceLoading": "ກຳລັງໂຫຼດໂມເດວ…",
+   "voiceNoStt": "ການຮູ້ຈຳສຽງເວົ້າໃຊ້ບໍ່ໄດ້. ດາວໂຫຼດໂມເດວຂ້າງລຸ່ມ.",
+   "voiceNoArabic": "ຍັງບໍ່ໄດ້ຕິດຕັ້ງການປ້ອນສຽງພາສາອາຣັບ. ດາວໂຫຼດໂມເດວຂ້າງລຸ່ມ.",
+   "voiceMic": "ບໍ່ມີສິດເຂົ້າເຖິງໄມໂຄຣໂຟນ. ກະລຸນາອະນຸຍາດໃນການຕັ້ງຄ່າໂທລະສັບ.",
+   "voiceLoad": "ບໍ່ສາມາດເລີ່ມການຮູ້ຈຳໄດ້. ກະລຸນາລອງໃໝ່.",
+   "voiceUseSystem": "ໃຊ້ການຮູ້ຈຳຂອງລະບົບ",
+   "voiceErr": "ຜິດ",
+   "voiceDone": "ສຳເລັດ",
+   "tileErr": "ຂໍ້ຜິດ",
+   "tileTime": "ເວລາ",
+   "tileHints": "ຄຳໃບ້",
+   "repeat": "ທົບທວນ",
+   "asrLog": "ບັນທຶກການຮູ້ຈຳ",
+   "asrCopy": "ສຳເນົາ",
+   "modelTitle": "ການຮູ້ຈຳການອ່ານຢ່າງແມ່ນຍຳ",
+   "modelSub": "ໂມເດວອັລກຸຣອານ, 60 MB. ໃຊ້ງານໄດ້ແບບອອບລາຍ",
+   "modelDownload": "ດາວໂຫຼດ",
+   "modelCancel": "ຍົກເລີກ",
+   "modelDelete": "ລຶບ",
+   "modelReady": "ຕິດຕັ້ງໂມເດວແລ້ວ",
+   "modelError": "ດາວໂຫຼດບໍ່ສຳເລັດ. ກະລຸນາກວດການເຊື່ອມຕໍ່ຂອງທ່ານ",
+   "surahOf": "ຊູເຣາະ {n} ຈາກ {t}",
+   "pageOf": "ໜ້າ {p} ຈາກ {n}",
+   "voiceNoNet": "ບໍ່ມີອິນເຕີເນັດ. ດາວໂຫຼດໂມເດວອັລກຸຣອານໃນການຕັ້ງຄ່າ: ມັນໃຊ້ງານໄດ້ແບບອອບລາຍ.",
+   "reciteClose": "ປິດ",
+   "hint_read": "ອ່ານອອກສຽງ",
+   "hint_readSub": "ຂໍ້ຄວາມຖືກເຊື່ອງໄວ້. ຄຳຈະປາກົດຂຶ້ນເມື່ອທ່ານອ່ານມັນ.",
+   "hint_hint": "ແຕະທີ່ເລກອາຍະໃດໜຶ່ງ",
+   "hint_hintSub": "ຄຳໃບ້: ຄຳຕໍ່ໄປຈະສະແດງຊົ່ວຄາວ.",
+   "hint_err": "ຜິດ: ອ່ານອາຍະອີກຄັ້ງ",
+   "hint_errSub": "ອາຍະຈະຖືກເຊື່ອງອີກຄັ້ງ. ອ່ານມັນຕັ້ງແຕ່ຕົ້ນ.",
+   "hint_start": "ເລີ່ມ"
+  },
+  "rate": {
+   "title": "ໃຫ້ຄະແນນແອັບ 114",
+   "cancel": "ຍົກເລີກ"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

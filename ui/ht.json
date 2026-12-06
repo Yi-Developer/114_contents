@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ht",
+ "groups": {
+  "app": {
+   "subtitle": "114 · MO PA MO",
+   "search": "Chèche yon sourat…",
+   "prev": "‹  Anvan",
+   "next": "Apre  ›",
+   "surah": "SOURAT",
+   "meaning": "Sans",
+   "ayahs": "Vèsè",
+   "ayah": "Vèsè",
+   "settings": "Paramèt",
+   "display": "Afichaj",
+   "showTranslation": "Montre tradiksyon an",
+   "showTranslit": "Montre transkripsyon an",
+   "arFontSize": "Gwosè lèt arab yo",
+   "trFontSize": "Gwosè lèt tradiksyon an",
+   "translitSize": "Gwosè transkripsyon an",
+   "sidebarColor": "Koulè paj sourat la",
+   "parchment": "Pachemen",
+   "white": "Blan",
+   "dark": "Fonse",
+   "wordAlign": "Aliyman mo yo",
+   "center": "Nan mitan",
+   "rtlAlign": "Dwat a goch",
+   "appLang": "Lang aplikasyon an",
+   "langSoon": "Byento",
+   "arFont": "Polis sourat la",
+   "trFont": "Polis tradiksyon an",
+   "both": "Toude",
+   "fullMeaning": "SANS KONPLÈ",
+   "noTranslation": "Tradiksyon pou lang sa a ap ajoute pita.",
+   "done": "Fini",
+   "notes": "Nòt",
+   "noNotes": "Poko gen nòt",
+   "offlineTitle": "Tradiksyon san entènèt",
+   "offlineHint": "Tradiksyon mo yo chaje sou entènèt. Telechaje yo pou w ka li san entènèt.",
+   "offlineDownload": "Telechaje",
+   "offlineReady": "Telechaje · disponib san entènèt",
+   "offlineDelete": "Efase",
+   "offlineUpdate": "Mete ajou",
+   "offlineError": "Telechajman an pa mache. Verifye koneksyon entènèt ou.",
+   "langLoading": "Lang lan ap chaje…",
+   "wordsLoading": "Tradiksyon an ap chaje…",
+   "wordsOffline": "Pa gen entènèt: tradiksyon mo yo pa disponib. Telechaje yo nan Paramèt.",
+   "ayahOne": "vèsè",
+   "ayahFew": "vèsè",
+   "ayahMany": "vèsè",
+   "pluralRule": "none",
+   "contactDev": "Kontakte devlopè a",
+   "emailCopied": "Adrès imèl la kopye",
+   "downloadSize": "Gwosè telechajman an",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Lamèk",
+   "Мединская": "Medin"
+  },
+  "reader": {
+   "note": "Nòt",
+   "copy": "Kopye",
+   "audio": "Odyo",
+   "noteAdded": "Nòt la ajoute",
+   "noteRemoved": "Nòt la retire",
+   "copied": "Vèsè a kopye",
+   "audioSoon": "Odyo a ap jwe",
+   "notReady": "Sourat sa a ap prepare",
+   "savedWords": "Mo ki anrejistre",
+   "ayahBg": "Fon vèsè a",
+   "bg_white": "Blan",
+   "bg_sepia": "Sepya",
+   "bg_grey": "Gri",
+   "bg_night": "Lannwit",
+   "bg_black": "Nwa",
+   "allSurahs": "Tout sourat yo",
+   "bookmarks": "Makpaj",
+   "wordSaved": "Mo a anrejistre",
+   "saveWord": "Anrejistre mo a",
+   "empty": "Poko gen anyen isit la",
+   "theme": "Tèm",
+   "light": "Klè",
+   "darkMode": "Fonse",
+   "auto": "Otomatik",
+   "close": "Fèmen",
+   "bookmarkAdd": "Anrejistre",
+   "unsaveWord": "Anile aksyon an",
+   "wordRemoved": "Mo a retire nan sa ki anrejistre yo",
+   "readMode": "Mòd lekti",
+   "whole": "San rete",
+   "byPages": "Paj pa paj",
+   "quranFull": "Tout Koran an",
+   "translationMode": "Tradiksyon",
+   "mode": "Mòd",
+   "pages": "Paj",
+   "font": "Polis",
+   "reciter": "Resitatè",
+   "bismillahTr": "Nan non Allah, Sila ki gen anpil Mizèrikòd la, Sila ki gen anpil Konpasyon an",
+   "all": "Tout",
+   "ready": "Pare",
+   "withNotes": "Ak nòt",
+   "juz": "Juz",
+   "continue": "Kontinye li",
+   "startReading": "Kòmanse li",
+   "bookmarksLow": "Makpaj",
+   "wordsInList": "Mo",
+   "readOf": "Li deja",
+   "preparing": "Ap prepare",
+   "home": "Akèy",
+   "words": "Mo",
+   "subtitle": "Sans mo ki nan Koran Sen an",
+   "audioError": "Odyo a pa t ka chaje",
+   "aaDownloadQ": "Telechaje odyo tout vèsè resitatè sa a? Sa pran anpil espas.",
+   "aaDeleteQ": "Efase odyo vèsè ki telechaje pou resitatè sa a?",
+   "aaError": "Odyo a pa t ka telechaje. Verifye koneksyon ou.",
+   "aaOffline": "san entènèt",
+   "copyWord": "Kopye",
+   "copiedShort": "Kopye",
+   "showArExplain": "Eksplikasyon an arab",
+   "hintWord": "Peze sou yon mo",
+   "hintWordSub": "Tradiksyon ak eksplikasyon",
+   "hintAyah": "Peze sou nimewo vèsè a",
+   "hintAyahSub": "Makpaj, kopye, odyo"
+  },
+  "ai_chat": {
+   "left": "Rete {n} kesyon jodi a",
+   "hint": "Mande",
+   "choose": "Kisa pou m eksplike nan vèsè sa a?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Analize vèsè sa a dapre règ tajwid yo: ki règ ki ladan l, nan ki mo, ak kijan pou li yo kòrèkteman.",
+   "q_explain": "Eksplike sans vèsè sa a dapre tafsir ki fyab epi di ki sous ou apiye sou yo.",
+   "c_explain": "Eksplike vèsè a",
+   "c_words": "Mo pa mo",
+   "c_context": "Kontèks",
+   "c_surah": "Sou sourat sa a",
+   "c_themes": "Tèm prensipal yo",
+   "needPremium": "Asistan IA a fè pati Premium",
+   "subscribe": "Abòne",
+   "copy": "Kopye",
+   "copied": "Kopye",
+   "error": "Pa t gen repons. Tanpri eseye ankò.",
+   "leftShort": "Rete: {n}",
+   "history": "Istwa",
+   "backToChat": "Chat",
+   "newChat": "Nouvo chat",
+   "noChats": "Poko gen chat ki anrejistre",
+   "expand": "Tout ekran an",
+   "collapse": "Redui",
+   "ayahWord": "vèsè"
+  },
+  "ai_history": {
+   "history": "Istwa",
+   "bills": "Resi",
+   "deleteAll": "Efase tout",
+   "deleteAllText": "Efase tout istwa demann yo? Sa pa ka defèt.",
+   "emptyHistory": "Poko gen demann IA",
+   "emptyBills": "Poko gen peman",
+   "paid": "Peye",
+   "managePlay": "Jere nan Google Play"
+  },
+  "mp3": {
+   "reciters": "Resitatè",
+   "all": "Tout",
+   "listen": "Koute sourat yo",
+   "nowPlaying": "Ap jwe kounye a",
+   "tapToListen": "MP3 sourat la",
+   "pickSurah": "Chwazi yon sourat anba a",
+   "notAvailable": "Resitatè sa a pa genyen l",
+   "loading": "Resitatè yo ap chaje…",
+   "loadError": "Resitatè yo pa t ka chaje. Verifye koneksyon ou.",
+   "playError": "Odyo a pa t ka jwe",
+   "retry": "Eseye ankò",
+   "searchReciter": "Chèche yon resitatè",
+   "variants": "resitasyon",
+   "shuffle": "Melanje",
+   "repeat": "Repete sourat la",
+   "download": "Telechaje",
+   "downloadError": "Sourat la pa t ka telechaje",
+   "deleteDownload": "Retire sourat ki telechaje a nan telefòn sa a?",
+   "delete": "Retire",
+   "cancel": "Anile",
+   "surahsShort": "sourat",
+   "reciter": "Resitatè",
+   "surahs": "Sourat",
+   "downloadAllQ": "Telechaje tout sourat resitatè sa a? Sa pran anpil espas.",
+   "deleteAllQ": "Efase sourat ki telechaje pou resitatè sa a?",
+   "size": "Gwosè",
+   "allSurahsN": "Tout sourat yo",
+   "left": "Rete pou telechaje",
+   "sizeUnknown": "Gwosè a pa t ka jwenn",
+   "noNet": "Pa gen koneksyon entènèt",
+   "noNetHint": "San entènèt, se sèlman sourat ki telechaje yo ki disponib",
+   "more": "Plis"
+  },
+  "premium": {
+   "title": "Premium ak asistan IA",
+   "perDay": "Kesyon pa jou",
+   "period": "PERYÒD",
+   "p_day": "Jou",
+   "p_week": "Semèn",
+   "p_2weeks": "2 semèn",
+   "p_month": "Mwa",
+   "p_6months": "6 mwa",
+   "p_year": "Ane",
+   "per_week": "pa semèn",
+   "per_month": "pa mwa",
+   "per_6months": "pa 6 mwa",
+   "per_year": "pa ane",
+   "total": "{n} kesyon antou · {p} pou chak 100 kesyon",
+   "buy": "Pran l pou {p}",
+   "renew": "Li renouvle otomatikman. Anile nenpòt lè nan Google Play.",
+   "pending": "Peman an ap trete. Premium ap limen otomatikman.",
+   "notDone": "Acha a pa fini",
+   "forAccount": "Premium ap mare ak kont lan:",
+   "transferTitle": "Abònman an sou yon lòt kont",
+   "transferText": "Abònman sa a peye, men li mare ak yon lòt kont aplikasyon an. Deplase Premium sou kont aktyèl la? Asistan IA a ap etenn sou lòt kont lan.",
+   "transferYes": "Deplase",
+   "transferNo": "Anile",
+   "linkHere": "Mare ak kont sa a",
+   "subscribed": "Abòne",
+   "alreadyOwned": "Ou gen plan sa a deja"
+  },
+  "profile": {
+   "signIn": "Konekte",
+   "profile": "Pwofil",
+   "guestTitle": "Ou pa konekte",
+   "guestText": "Konekte pou kenbe makpaj ak mo yo nan nwaj la epi debloke Premium ak IA",
+   "localOnly": "Pou kounye a tout bagay anrejistre sèlman sou telefòn sa a",
+   "linked": "Kont Google la konekte",
+   "ofAyahs": "sou {n} vèsè Koran an",
+   "surahsDone": "Sourat konplè: {n}",
+   "ayahsRead": "vèsè ki li",
+   "premText": "Ap vini byento",
+   "aiTitle": "Asistan IA",
+   "aiSub": "Eksplikasyon ak repons sou vèsè ak mo",
+   "aiSoon": "Ap disponib byento",
+   "cancelSub": "Anile abònman an",
+   "deleteProfile": "Efase pwofil la",
+   "deleteQ": "Efase pwofil la?",
+   "deleteText": "Kont ou ak tout done li yo (makpaj, mo ki anrejistre, pwogrè lekti ak istwa IA) ap efase sou sèvè a ak sou telefòn sa a. Sa pa ka defèt.\n\nSa pa anile abònman Google Play ou a.",
+   "cancelSubQ": "Anile abònman an?",
+   "cancelSubText": "Google Play ap louvri, se la ou ka anile abònman an. Premium ak asistan IA a ap mache jiska fen peryòd ki peye a.",
+   "keepSub": "Kenbe",
+   "toCancel": "Wi, anile",
+   "cancel": "Tounen",
+   "delete": "Efase",
+   "signOut": "Dekonekte",
+   "subBlockTitle": "Anile abònman ou an anvan",
+   "subBlockText": "Ou gen yon abònman Premium ki renouvle otomatikman. Efase kont ou pa anile l: Google Play ap kontinye pran lajan nan men ou. Anile abònman an nan Google Play, apre sa ou ka efase kont ou.",
+   "delWillTitle": "Sa ki ap efase pou tout tan:",
+   "delBookmarks": "Makpaj",
+   "delWords": "Mo ki anrejistre",
+   "delProgress": "Pwogrè lekti",
+   "delAiHistory": "Istwa IA",
+   "delSubNote": "Sa pa anile abònman Google Play ou a.",
+   "subNextTitle": "Sa ki ap pase apre:",
+   "subOpensPlay": "Google Play ap louvri",
+   "subWorksUntil": "Premium mache jiska fen peryòd la",
+   "subNoCharges": "Pa gen nouvo frè"
+  },
+  "onboarding": {
+   "lang": "LANG",
+   "syncTitle": "Konekte epi kenbe tout bagay",
+   "syncText": "Makpaj ak mo nan nwaj la, kote ou rive nan lekti a sou chak aparèy",
+   "premTitle": "Premium ak IA",
+   "premText": "Disponib apre koneksyon",
+   "google": "Konekte ak Google",
+   "skip": "Sote",
+   "terms": "Lè ou kontinye, ou aksepte Kondisyon yo ak Règleman sou Vi Prive a",
+   "soon": "Koneksyon ak Google ap vini byento",
+   "netError": "Pa gen entènèt. Lang lan pa telechaje. Konekte epi eseye ankò",
+   "retry": "Eseye ankò",
+   "loading": "Lang lan ap chaje…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Fichye lang lan pa jwenn sou GitHub (404). Verifye non kont lan, si depo a piblik epi si fichye yo nan rasin li",
+   "failed": "Koneksyon an pa mache. Tanpri eseye ankò"
+  },
+  "legal": {
+   "terms": "Kondisyon",
+   "privacy": "Vi prive",
+   "offline": "Li pa t ka chaje. Verifye koneksyon entènèt ou epi eseye ankò."
+  },
+  "recite": {
+   "mode_voice": "Resite",
+   "voiceTap": "Peze epi resite",
+   "voiceListening": "M ap koute",
+   "voiceLoading": "Modèl la ap chaje…",
+   "voiceNoStt": "Rekonesans lapawòl pa disponib. Telechaje modèl la anba a.",
+   "voiceNoArabic": "Antre vwa an arab pa enstale. Telechaje modèl la anba a.",
+   "voiceMic": "Pa gen aksè ak mikwofòn nan. Otorize l nan paramèt telefòn nan.",
+   "voiceLoad": "Rekonesans lan pa t ka kòmanse. Tanpri eseye ankò.",
+   "voiceUseSystem": "Sèvi ak rekonesans sistèm nan",
+   "voiceErr": "Erè",
+   "voiceDone": "Fini",
+   "tileErr": "erè",
+   "tileTime": "tan",
+   "tileHints": "endis",
+   "repeat": "Revizyon",
+   "asrLog": "Jounal rekonesans",
+   "asrCopy": "Kopye",
+   "modelTitle": "Rekonesans egzak resitasyon an",
+   "modelSub": "Modèl Koran, 60 MB. Li mache san entènèt",
+   "modelDownload": "Telechaje",
+   "modelCancel": "Anile",
+   "modelDelete": "Efase",
+   "modelReady": "Modèl la enstale",
+   "modelError": "Telechajman an pa mache. Verifye koneksyon ou",
+   "surahOf": "Sourat {n} sou {t}",
+   "pageOf": "Paj {p} sou {n}",
+   "voiceNoNet": "Pa gen entènèt. Telechaje modèl Koran an nan Paramèt: li mache san entènèt.",
+   "reciteClose": "Fèmen",
+   "hint_read": "Resite byen fò",
+   "hint_readSub": "Tèks la kache. Mo yo parèt pandan w ap resite yo.",
+   "hint_hint": "Peze sou nimewo yon vèsè",
+   "hint_hintSub": "Yon endis: pwochen mo a parèt pou yon ti moman.",
+   "hint_err": "Erè: vèsè a ankò",
+   "hint_errSub": "Vèsè a kache ankò. Resite l depi nan kòmansman.",
+   "hint_start": "Kòmanse"
+  },
+  "rate": {
+   "title": "Bay aplikasyon 114 la yon nòt",
+   "cancel": "Anile"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

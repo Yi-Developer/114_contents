@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "sm",
+ "groups": {
+  "app": {
+   "subtitle": "114 · UPU MA LE UPU",
+   "search": "Saili se sura…",
+   "prev": "‹  Muamua",
+   "next": "Sosoo ai  ›",
+   "surah": "SURA",
+   "meaning": "Uiga",
+   "ayahs": "Fuaiupu",
+   "ayah": "Fuaiupu",
+   "settings": "Faatulagaga",
+   "display": "Faaaliga",
+   "showTranslation": "Faaali le faaliliuga",
+   "showTranslit": "Faaali le tusiga o le faaleoga",
+   "arFontSize": "Telē o mataitusi Arapi",
+   "trFontSize": "Telē o mataitusi o le faaliliuga",
+   "translitSize": "Telē o le tusiga o le faaleoga",
+   "sidebarColor": "Lanu o le itulau o le sura",
+   "parchment": "Paʻu tusitusi",
+   "white": "Paʻepaʻe",
+   "dark": "Pogisa",
+   "wordAlign": "Faatulagaga o upu",
+   "center": "Ogatotonu",
+   "rtlAlign": "Taumatau i le agavale",
+   "appLang": "Gagana a le polokalama",
+   "langSoon": "E lē o toe umi",
+   "arFont": "Ituaiga mataitusi o le sura",
+   "trFont": "Ituaiga mataitusi o le faaliliuga",
+   "both": "Uma e lua",
+   "fullMeaning": "UIGA ATOA",
+   "noTranslation": "O le a faaopoopo mulimuli ane le faaliliuga mo lenei gagana.",
+   "done": "Ua uma",
+   "notes": "Faamatalaga puupuu",
+   "noNotes": "E leai ni faamatalaga i le taimi nei",
+   "offlineTitle": "Faaliliuga e aunoa ma le initaneti",
+   "offlineHint": "E aumai faaliliuga o upu mai le initaneti. Download ina ia faitau e aunoa ma le initaneti.",
+   "offlineDownload": "Download",
+   "offlineReady": "Ua download · e maua e aunoa ma le initaneti",
+   "offlineDelete": "Tape",
+   "offlineUpdate": "Faafou",
+   "offlineError": "Ua lē manuia le download. Siaki lau fesootaiga initaneti.",
+   "langLoading": "O loo uta le gagana…",
+   "wordsLoading": "O loo uta le faaliliuga…",
+   "wordsOffline": "E leai se initaneti: e lē o maua faaliliuga o upu. Download i totonu o Faatulagaga.",
+   "ayahOne": "fuaiupu",
+   "ayahFew": "fuaiupu",
+   "ayahMany": "fuaiupu",
+   "pluralRule": "none",
+   "contactDev": "Faafesootai le tagata na faia le polokalama",
+   "emailCopied": "Ua kopi le tuatusi imeli",
+   "downloadSize": "Telē o le download",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makka",
+   "Мединская": "Matina"
+  },
+  "reader": {
+   "note": "Faamatalaga puupuu",
+   "copy": "Kopi",
+   "audio": "Leo",
+   "noteAdded": "Ua faaopoopo le faamatalaga",
+   "noteRemoved": "Ua aveese le faamatalaga",
+   "copied": "Ua kopi le fuaiupu",
+   "audioSoon": "O loo tā le leo",
+   "notReady": "O loo saunia lenei sura",
+   "savedWords": "Upu ua teuina",
+   "ayahBg": "Talaaga o le fuaiupu",
+   "bg_white": "Paʻepaʻe",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Efuefu",
+   "bg_night": "Po",
+   "bg_black": "Uliuli",
+   "allSurahs": "Sura uma",
+   "bookmarks": "Faailoga itulau",
+   "wordSaved": "Ua teuina le upu",
+   "saveWord": "Teu le upu",
+   "empty": "E leai se mea iinei i le taimi nei",
+   "theme": "Autu o lanu",
+   "light": "Malamalama",
+   "darkMode": "Pogisa",
+   "auto": "Otometi",
+   "close": "Tapuni",
+   "bookmarkAdd": "Teu",
+   "unsaveWord": "Toe faafoi",
+   "wordRemoved": "Ua aveese le upu mai i upu ua teuina",
+   "readMode": "Auala e faitau ai",
+   "whole": "Faaauau",
+   "byPages": "I itulau",
+   "quranFull": "Kurano atoa",
+   "translationMode": "Faaliliuga",
+   "mode": "Auala",
+   "pages": "Itulau",
+   "font": "Ituaiga mataitusi",
+   "reciter": "Tagata faitau",
+   "bismillahTr": "I le suafa o Allah, le Alofa Mutimutivale, le Alofa Tunoa",
+   "all": "Uma",
+   "ready": "Ua saunia",
+   "withNotes": "E iai faamatalaga",
+   "juz": "Juz",
+   "continue": "Faaauau le faitau",
+   "startReading": "Amata ona faitau",
+   "bookmarksLow": "Faailoga itulau",
+   "wordsInList": "Upu",
+   "readOf": "Ua faitauina",
+   "preparing": "O loo saunia",
+   "home": "Amataga",
+   "words": "Upu",
+   "subtitle": "Uiga o upu o le Kurano Paia",
+   "audioError": "Ua lē mafai ona uta le leo",
+   "aaDownloadQ": "Download le leo o fuaiupu uma a lenei tagata faitau? E telē le avanoa e alu ai.",
+   "aaDeleteQ": "Tape le leo o fuaiupu ua download a lenei tagata faitau?",
+   "aaError": "Ua lē mafai ona download le leo. Siaki lau fesootaiga.",
+   "aaOffline": "e aunoa ma le initaneti",
+   "copyWord": "Kopi",
+   "copiedShort": "Ua kopi",
+   "showArExplain": "Faamatalaga i le gagana Arapi",
+   "hintWord": "Oomi se upu",
+   "hintWordSub": "Faaliliuga ma le faamatalaga",
+   "hintAyah": "Oomi le numera o le fuaiupu",
+   "hintAyahSub": "Faailoga, kopi, leo"
+  },
+  "ai_chat": {
+   "left": "E {n} fesili o totoe i le aso",
+   "hint": "Fesili",
+   "choose": "O le a le mea ou te faamatalaina i lenei fuaiupu?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Iloilo lenei fuaiupu e tusa ai ma tulafono o le tajwid: o a tulafono o loo iai, i upu fea, ma pe faapefea ona faitau saʻo.",
+   "q_explain": "Faamatala le uiga o lenei fuaiupu e faavae i tafsir faatuatuaina, ma taʻu mai punaoa o loo e faalagolago i ai.",
+   "c_explain": "Faamatala le fuaiupu",
+   "c_words": "Upu ma le upu",
+   "c_context": "Tulaga o loo siomia ai",
+   "c_surah": "E uiga i lenei sura",
+   "c_themes": "Autu taua",
+   "needPremium": "O le fesoasoani AI o se vaega o le Premium",
+   "subscribe": "Lesitala",
+   "copy": "Kopi",
+   "copied": "Ua kopi",
+   "error": "E leʻi maua se tali. Faamolemole toe taumafai.",
+   "leftShort": "O totoe: {n}",
+   "history": "Talaaga",
+   "backToChat": "Talanoaga",
+   "newChat": "Talanoaga fou",
+   "noChats": "E leai ni talanoaga ua teuina i le taimi nei",
+   "expand": "Lau atoa",
+   "collapse": "Faaitiiti",
+   "ayahWord": "fuaiupu"
+  },
+  "ai_history": {
+   "history": "Talaaga",
+   "bills": "Lisiti",
+   "deleteAll": "Tape uma",
+   "deleteAllText": "Tape le talaaga atoa o talosaga? E lē mafai ona toe faafoi lenei mea.",
+   "emptyHistory": "E leai ni talosaga AI i le taimi nei",
+   "emptyBills": "E leai ni totogi i le taimi nei",
+   "paid": "Ua totogi",
+   "managePlay": "Pulea i le Google Play"
+  },
+  "mp3": {
+   "reciters": "Tagata faitau",
+   "all": "Uma",
+   "listen": "Faalogo i sura",
+   "nowPlaying": "O loo tā nei",
+   "tapToListen": "MP3 o le sura",
+   "pickSurah": "Filifili se sura i lalo",
+   "notAvailable": "E lē o iai i lenei tagata faitau",
+   "loading": "O loo uta tagata faitau…",
+   "loadError": "Ua lē mafai ona uta tagata faitau. Siaki lau fesootaiga.",
+   "playError": "Ua lē mafai ona tā le leo",
+   "retry": "Toe taumafai",
+   "searchReciter": "Saili se tagata faitau",
+   "variants": "faitauga",
+   "shuffle": "Faafefiloi",
+   "repeat": "Toe tā le sura",
+   "download": "Download",
+   "downloadError": "Ua lē mafai ona download le sura",
+   "deleteDownload": "Aveese le sura ua download mai lenei telefoni?",
+   "delete": "Aveese",
+   "cancel": "Faaleaogā",
+   "surahsShort": "sura",
+   "reciter": "Tagata faitau",
+   "surahs": "Sura",
+   "downloadAllQ": "Download sura uma a lenei tagata faitau? E telē le avanoa e alu ai.",
+   "deleteAllQ": "Tape sura ua download a lenei tagata faitau?",
+   "size": "Telē",
+   "allSurahsN": "Sura uma",
+   "left": "O totoe e download",
+   "sizeUnknown": "Ua lē mafai ona iloa le telē",
+   "noNet": "E leai se fesootaiga initaneti",
+   "noNetHint": "A leai se initaneti, e na o sura ua download e maua",
+   "more": "Isi mea"
+  },
+  "premium": {
+   "title": "Premium ma le fesoasoani AI",
+   "perDay": "Fesili i le aso",
+   "period": "VAITAIMI",
+   "p_day": "Aso",
+   "p_week": "Vaiaso",
+   "p_2weeks": "2 vaiaso",
+   "p_month": "Masina",
+   "p_6months": "6 masina",
+   "p_year": "Tausaga",
+   "per_week": "i le vaiaso",
+   "per_month": "i le masina",
+   "per_6months": "i le 6 masina",
+   "per_year": "i le tausaga",
+   "total": "E {n} fesili i le aofaiga · {p} mo le 100 fesili",
+   "buy": "Maua i le {p}",
+   "renew": "E faafouina otometi. Faaleaogā i soo se taimi i le Google Play.",
+   "pending": "O loo faagasolo le totogi. O le a ola otometi le Premium.",
+   "notDone": "E leʻi maeʻa le faatauga",
+   "forAccount": "O le a fesootai le Premium ma le faamatalaga:",
+   "transferTitle": "O loo i se isi faamatalaga le lesitala",
+   "transferText": "Ua uma ona totogi lenei lesitala ae o loo fesootai ma se isi faamatalaga a le polokalama. Sii le Premium i le faamatalaga o loo iai nei? O le a tape le fesoasoani AI i le isi faamatalaga.",
+   "transferYes": "Sii",
+   "transferNo": "Faaleaogā",
+   "linkHere": "Fesootai ma lenei faamatalaga",
+   "subscribed": "Ua lesitala",
+   "alreadyOwned": "Ua uma ona e maua lenei fuafuaga"
+  },
+  "profile": {
+   "signIn": "Saini i totonu",
+   "profile": "Talaaga patino",
+   "guestTitle": "E te leʻi saini i totonu",
+   "guestText": "Saini i totonu e teu ai faailoga ma upu i le ao ma tatala le Premium ma le AI",
+   "localOnly": "Mo le taimi nei, o mea uma o loo teuina na o lenei telefoni",
+   "linked": "Ua fesootai le faamatalaga Google",
+   "ofAyahs": "mai i le {n} fuaiupu o le Kurano",
+   "surahsDone": "Sura atoa: {n}",
+   "ayahsRead": "fuaiupu ua faitauina",
+   "premText": "E lē o toe umi ona oo mai",
+   "aiTitle": "Fesoasoani AI",
+   "aiSub": "Faamatalaga ma tali e uiga i fuaiupu ma upu",
+   "aiSoon": "E lē o toe umi ona maua",
+   "cancelSub": "Faaleaogā le lesitala",
+   "deleteProfile": "Tape le talaaga patino",
+   "deleteQ": "Tape le talaaga patino?",
+   "deleteText": "O lau faamatalaga ma ana faamaumauga uma (faailoga, upu ua teuina, alualu i luma o le faitau ma le talaaga AI) o le a tapeina mai le server ma lenei telefoni. E lē mafai ona toe faafoi lenei mea.\n\nE lē faaleaogāina ai lau lesitala i le Google Play.",
+   "cancelSubQ": "Faaleaogā le lesitala?",
+   "cancelSubText": "O le a tatala le Google Play, lea e mafai ona e faaleaogā ai le lesitala. O le a galulue pea le Premium ma le fesoasoani AI seia oo i le faaiuga o le vaitaimi ua totogi.",
+   "keepSub": "Taofi",
+   "toCancel": "Ioe, faaleaogā",
+   "cancel": "Toe foi",
+   "delete": "Tape",
+   "signOut": "Saini i fafo",
+   "subBlockTitle": "Faaleaogā muamua lau lesitala",
+   "subBlockText": "E iai lau lesitala Premium e faafouina otometi. O le tapeina o lau faamatalaga e lē faaleaogāina ai: o le a faaauau pea ona totogi oe e le Google Play. Faaleaogā le lesitala i le Google Play, ona mafai lea ona e tape lau faamatalaga.",
+   "delWillTitle": "O le a tapeina e faavavau:",
+   "delBookmarks": "Faailoga itulau",
+   "delWords": "Upu ua teuina",
+   "delProgress": "Alualu i luma o le faitau",
+   "delAiHistory": "Talaaga AI",
+   "delSubNote": "E lē faaleaogāina ai lau lesitala i le Google Play.",
+   "subNextTitle": "O le mea e sosoo ai:",
+   "subOpensPlay": "O le a tatala le Google Play",
+   "subWorksUntil": "E galue le Premium seia uma le vaitaimi",
+   "subNoCharges": "E leai ni totogi fou"
+  },
+  "onboarding": {
+   "lang": "GAGANA",
+   "syncTitle": "Saini i totonu ma teu mea uma",
+   "syncText": "Faailoga ma upu i le ao, nofoaga o loo e faitau ai i masini uma",
+   "premTitle": "Premium ma le AI",
+   "premText": "E maua pe a uma ona saini i totonu",
+   "google": "Saini i totonu i le Google",
+   "skip": "Misi",
+   "terms": "O lou faaauau, ua e talia ai Tuutuuga ma le Faiga Faavae mo Faamatalaga Patino",
+   "soon": "E lē o toe umi ona oo mai le saini i totonu i le Google",
+   "netError": "E leai se initaneti. E leʻi download le gagana. Fesootai ma toe taumafai",
+   "retry": "Toe taumafai",
+   "loading": "O loo uta le gagana…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "E leʻi maua le faila o le gagana i le GitHub (404). Siaki le igoa o le faamatalaga, o le fale teu oloa e tatala i tagata lautele, ma o loo i lona aʻa faila",
+   "failed": "Ua lē manuia le saini i totonu. Faamolemole toe taumafai"
+  },
+  "legal": {
+   "terms": "Tuutuuga",
+   "privacy": "Faamatalaga patino",
+   "offline": "Ua lē mafai ona uta. Siaki lau fesootaiga initaneti ma toe taumafai."
+  },
+  "recite": {
+   "mode_voice": "Tauloto",
+   "voiceTap": "Oomi ma tauloto",
+   "voiceListening": "O loo ou faalogo",
+   "voiceLoading": "O loo uta le faataitaiga…",
+   "voiceNoStt": "E lē o maua le iloaina o le tautala. Download le faataitaiga i lalo.",
+   "voiceNoArabic": "E leʻi faapipiiina le ulufale leo Arapi. Download le faataitaiga i lalo.",
+   "voiceMic": "E leai se faatagaga mo le masini faaleotele leo. Faataga i faatulagaga o le telefoni.",
+   "voiceLoad": "Ua lē mafai ona amata le iloaina. Faamolemole toe taumafai.",
+   "voiceUseSystem": "Faaaoga le iloaina a le masini",
+   "voiceErr": "Sesē",
+   "voiceDone": "Ua uma",
+   "tileErr": "mea sesē",
+   "tileTime": "taimi",
+   "tileHints": "fesoasoani",
+   "repeat": "Toe iloilo",
+   "asrLog": "Faamaumauga o le iloaina",
+   "asrCopy": "Kopi",
+   "modelTitle": "Iloaina saʻo o le taulotoga",
+   "modelSub": "Faataitaiga o le Kurano, 60 MB. E galue e aunoa ma le initaneti",
+   "modelDownload": "Download",
+   "modelCancel": "Faaleaogā",
+   "modelDelete": "Tape",
+   "modelReady": "Ua faapipiiina le faataitaiga",
+   "modelError": "Ua lē manuia le download. Siaki lau fesootaiga",
+   "surahOf": "Sura {n} mai le {t}",
+   "pageOf": "Itulau {p} mai le {n}",
+   "voiceNoNet": "E leai se initaneti. Download le faataitaiga o le Kurano i Faatulagaga: e galue e aunoa ma le initaneti.",
+   "reciteClose": "Tapuni",
+   "hint_read": "Tauloto leotele",
+   "hint_readSub": "Ua natia le tusitusiga. E aliali mai upu a o e taulotoina.",
+   "hint_hint": "Oomi le numera o se fuaiupu",
+   "hint_hintSub": "Fesoasoani: e faaali puupuu mai le upu e sosoo ai.",
+   "hint_err": "Sesē: toe fai le fuaiupu",
+   "hint_errSub": "E toe natia le fuaiupu. Tauloto mai le amataga.",
+   "hint_start": "Amata"
+  },
+  "rate": {
+   "title": "Faailoga le polokalama 114",
+   "cancel": "Faaleaogā"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

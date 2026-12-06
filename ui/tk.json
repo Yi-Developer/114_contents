@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "tk",
+ "groups": {
+  "app": {
+   "subtitle": "114 · SÖZME-SÖZ",
+   "search": "Süräni gözle…",
+   "prev": "‹  Öňki",
+   "next": "Indiki  ›",
+   "surah": "SÜRE",
+   "meaning": "Manysy",
+   "ayahs": "Aýatlar",
+   "ayah": "Aýat",
+   "settings": "Sazlamalar",
+   "display": "Görnüş",
+   "showTranslation": "Terjimäni görkez",
+   "showTranslit": "Transkripsiýany görkez",
+   "arFontSize": "Arap şriftiniň ölçegi",
+   "trFontSize": "Terjime şriftiniň ölçegi",
+   "translitSize": "Transkripsiýanyň ölçegi",
+   "sidebarColor": "Süre sahypasynyň reňki",
+   "parchment": "Pergament",
+   "white": "Ak",
+   "dark": "Garaňky",
+   "wordAlign": "Sözleriň deňlenişi",
+   "center": "Ortada",
+   "rtlAlign": "Sagdan çepe",
+   "appLang": "Programmanyň dili",
+   "langSoon": "Ýakynda",
+   "arFont": "Süre şrifti",
+   "trFont": "Terjime şrifti",
+   "both": "Ikisi hem",
+   "fullMeaning": "DOLY MANYSY",
+   "noTranslation": "Bu dil üçin terjime soňra goşular.",
+   "done": "Taýýar",
+   "notes": "Bellikler",
+   "noNotes": "Entek bellik ýok",
+   "offlineTitle": "Oflaýn terjimeler",
+   "offlineHint": "Sözleriň terjimeleri internetden ýüklenýär. Internetsiz okamak üçin olary ýükläp alyň.",
+   "offlineDownload": "Ýükläp al",
+   "offlineReady": "Ýüklenip alyndy · internetsiz elýeterli",
+   "offlineDelete": "Poz",
+   "offlineUpdate": "Täzele",
+   "offlineError": "Ýükläp almak başartmady. Internet birikmäňizi barlaň.",
+   "langLoading": "Dil ýüklenýär…",
+   "wordsLoading": "Terjime ýüklenýär…",
+   "wordsOffline": "Internet ýok: sözleriň terjimeleri elýeterli däl. Olary Sazlamalarda ýükläp alyň.",
+   "ayahOne": "aýat",
+   "ayahFew": "aýat",
+   "ayahMany": "aýat",
+   "pluralRule": "none",
+   "contactDev": "Işläp düzüji bilen habarlaşmak",
+   "emailCopied": "E-poçta salgysy göçürildi",
+   "downloadSize": "Ýükläp almagyň ölçegi",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Mekge",
+   "Мединская": "Medine"
+  },
+  "reader": {
+   "note": "Bellik",
+   "copy": "Göçür",
+   "audio": "Audio",
+   "noteAdded": "Bellik goşuldy",
+   "noteRemoved": "Bellik pozuldy",
+   "copied": "Aýat göçürildi",
+   "audioSoon": "Audio oýnadylýar",
+   "notReady": "Bu süre taýýarlanýar",
+   "savedWords": "Saklanan sözler",
+   "ayahBg": "Aýadyň fony",
+   "bg_white": "Ak",
+   "bg_sepia": "Sepiýa",
+   "bg_grey": "Çal",
+   "bg_night": "Gije",
+   "bg_black": "Gara",
+   "allSurahs": "Ähli süreler",
+   "bookmarks": "Hatjikler",
+   "wordSaved": "Söz saklandy",
+   "saveWord": "Sözi sakla",
+   "empty": "Bu ýerde entek hiç zat ýok",
+   "theme": "Tema",
+   "light": "Ýagty",
+   "darkMode": "Garaňky",
+   "auto": "Awto",
+   "close": "Ýap",
+   "bookmarkAdd": "Sakla",
+   "unsaveWord": "Yzyna al",
+   "wordRemoved": "Söz saklananlardan aýryldy",
+   "readMode": "Okamak tertibi",
+   "whole": "Üznüksiz",
+   "byPages": "Sahypalar boýunça",
+   "quranFull": "Gurhan dolulygyna",
+   "translationMode": "Terjime",
+   "mode": "Tertip",
+   "pages": "Sahypalar",
+   "font": "Şrift",
+   "reciter": "Kary",
+   "bismillahTr": "Rehimli we Merhemetli Allanyň ady bilen",
+   "all": "Ählisi",
+   "ready": "Taýýar",
+   "withNotes": "Bellikli",
+   "juz": "Jüz",
+   "continue": "Okamagy dowam et",
+   "startReading": "Okap başla",
+   "bookmarksLow": "Hatjikler",
+   "wordsInList": "Sözler",
+   "readOf": "Okaldy",
+   "preparing": "Taýýarlanýar",
+   "home": "Baş sahypa",
+   "words": "Sözler",
+   "subtitle": "Mukaddes Gurhanyň sözleriniň manylary",
+   "audioError": "Audio ýüklenmedi",
+   "aaDownloadQ": "Bu karynyň ähli aýatlarynyň audiosyny ýükläp almalymy? Bu köp ýer tutýar.",
+   "aaDeleteQ": "Bu karynyň ýüklenip alnan aýat audiosyny pozmalymy?",
+   "aaError": "Audiony ýükläp almak başartmady. Birikmäňizi barlaň.",
+   "aaOffline": "oflaýn",
+   "copyWord": "Göçür",
+   "copiedShort": "Göçürildi",
+   "showArExplain": "Arapça düşündiriş",
+   "hintWord": "Sözi basyň",
+   "hintWordSub": "Terjime we düşündiriş",
+   "hintAyah": "Aýadyň belgisini basyň",
+   "hintAyahSub": "Hatjik, göçürmek, audio"
+  },
+  "ai_chat": {
+   "left": "Şu gün {n} sorag galdy",
+   "hint": "Sora",
+   "choose": "Bu aýatda nämäni düşündireýin?",
+   "c_tafsir": "Tefsir",
+   "c_tajwid": "Tejwit",
+   "q_tajwid": "Bu aýady tejwit düzgünleri boýunça derňe: haýsy düzgünler duş gelýär, haýsy sözlerde we olary nädip dogry okamaly.",
+   "q_explain": "Bu aýadyň manysyny ygtybarly tefsirlere esaslanyp düşündir we daýanýan çeşmeleriňi görkez.",
+   "c_explain": "Aýady düşündir",
+   "c_words": "Sözme-söz",
+   "c_context": "Kontekst",
+   "c_surah": "Bu süre barada",
+   "c_themes": "Esasy temalar",
+   "needPremium": "EA kömekçisi Premiuma girýär",
+   "subscribe": "Abuna ýazyl",
+   "copy": "Göçür",
+   "copied": "Göçürildi",
+   "error": "Jogap almak başartmady. Gaýtadan synanyşyň.",
+   "leftShort": "Galdy: {n}",
+   "history": "Taryh",
+   "backToChat": "Çat",
+   "newChat": "Täze çat",
+   "noChats": "Entek saklanan çat ýok",
+   "expand": "Doly ekran",
+   "collapse": "Ýygna",
+   "ayahWord": "aýat"
+  },
+  "ai_history": {
+   "history": "Taryh",
+   "bills": "Kwitansiýalar",
+   "deleteAll": "Ählisini poz",
+   "deleteAllText": "Ähli soraglaryň taryhyny pozmalymy? Muny yzyna gaýtaryp bolmaýar.",
+   "emptyHistory": "Entek EA-a sorag ýok",
+   "emptyBills": "Entek töleg ýok",
+   "paid": "Tölendi",
+   "managePlay": "Google Play-de dolandyr"
+  },
+  "mp3": {
+   "reciters": "Karylar",
+   "all": "Ählisi",
+   "listen": "Süreleri diňle",
+   "nowPlaying": "Häzir oýnadylýar",
+   "tapToListen": "Süräniň MP3-i",
+   "pickSurah": "Aşakdan süre saýlaň",
+   "notAvailable": "Bu karyda ýok",
+   "loading": "Karylar ýüklenýär…",
+   "loadError": "Karylar ýüklenmedi. Birikmäňizi barlaň.",
+   "playError": "Audiony oýnatmak başartmady",
+   "retry": "Gaýtala",
+   "searchReciter": "Kary gözle",
+   "variants": "kyraat",
+   "shuffle": "Garyşyk",
+   "repeat": "Süräni gaýtala",
+   "download": "Ýükläp al",
+   "downloadError": "Süräni ýükläp almak başartmady",
+   "deleteDownload": "Ýüklenip alnan süräni bu telefondan aýyrmalymy?",
+   "delete": "Aýyr",
+   "cancel": "Ýatyr",
+   "surahsShort": "süre",
+   "reciter": "Kary",
+   "surahs": "Süreler",
+   "downloadAllQ": "Bu karynyň ähli sürelerini ýükläp almalymy? Bu köp ýer tutýar.",
+   "deleteAllQ": "Bu karynyň ýüklenip alnan sürelerini pozmalymy?",
+   "size": "Ölçegi",
+   "allSurahsN": "Ähli süreler",
+   "left": "Ýükläp almak galdy",
+   "sizeUnknown": "Ölçegini bilmek başartmady",
+   "noNet": "Internet birikmesi ýok",
+   "noNetHint": "Internetsiz diňe ýüklenip alnan süreler elýeterli",
+   "more": "Ýene"
+  },
+  "premium": {
+   "title": "EA kömekçili Premium",
+   "perDay": "Günde sorag sany",
+   "period": "DÖWÜR",
+   "p_day": "Gün",
+   "p_week": "Hepde",
+   "p_2weeks": "2 hepde",
+   "p_month": "Aý",
+   "p_6months": "6 aý",
+   "p_year": "Ýyl",
+   "per_week": "hepdede",
+   "per_month": "aýda",
+   "per_6months": "6 aýda",
+   "per_year": "ýylda",
+   "total": "Jemi {n} sorag · 100 sorag üçin {p}",
+   "buy": "{p} bahasyna al",
+   "renew": "Awtomatik uzaldylýar. Islendik wagt Google Play-de ýatyryp bilersiňiz.",
+   "pending": "Töleg işlenilýär. Premium awtomatik işjeňleşer.",
+   "notDone": "Satyn alyş tamamlanmady",
+   "forAccount": "Premium şu hasaba baglanar:",
+   "transferTitle": "Abunalyk başga hasapda",
+   "transferText": "Bu abunalyk tölenen, ýöne programmanyň başga hasabyna baglanan. Premiumy häzirki hasaba geçirmelimi? Beýleki hasapda EA kömekçisi öçüriler.",
+   "transferYes": "Geçir",
+   "transferNo": "Ýatyr",
+   "linkHere": "Şu hasaba bagla",
+   "subscribed": "Abuna ýazyldy",
+   "alreadyOwned": "Bu nyrhnama sizde eýýäm bar"
+  },
+  "profile": {
+   "signIn": "Gir",
+   "profile": "Profil",
+   "guestTitle": "Siz girmediňiz",
+   "guestText": "Hatjikleri we sözleri bulutda saklamak hem-de EA-ly Premiumy açmak üçin giriň",
+   "localOnly": "Häzirlikçe hemme zat diňe şu telefonda saklanýar",
+   "linked": "Google hasaby birikdirildi",
+   "ofAyahs": "Gurhanyň {n} aýadyndan",
+   "surahsDone": "Doly süreler: {n}",
+   "ayahsRead": "aýat okaldy",
+   "premText": "Ýakynda",
+   "aiTitle": "EA kömekçisi",
+   "aiSub": "Aýatlar we sözler barada düşündirişler we jogaplar",
+   "aiSoon": "Ýakynda elýeterli bolar",
+   "cancelSub": "Abunalygy ýatyr",
+   "deleteProfile": "Profili poz",
+   "deleteQ": "Profili pozmalymy?",
+   "deleteText": "Hasabyňyz we onuň ähli maglumatlary (hatjikler, saklanan sözler, okamak ösüşi we EA taryhy) serwerden we şu telefondan pozular. Muny yzyna gaýtaryp bolmaýar.\n\nGoogle Play abunalygyňyz munuň bilen ýatyrylmaýar.",
+   "cancelSubQ": "Abunalygy ýatyrmalymy?",
+   "cancelSubText": "Google Play açylar, şol ýerde abunalygy ýatyryp bilersiňiz. Premium we EA kömekçisi tölenen döwrüň ahyryna çenli işlär.",
+   "keepSub": "Galdyr",
+   "toCancel": "Hawa, ýatyr",
+   "cancel": "Goýbolsun et",
+   "delete": "Poz",
+   "signOut": "Çyk",
+   "subBlockTitle": "Ilki abunalygy ýatyryň",
+   "subBlockText": "Sizde awtomatik uzaldylýan Premium abunalygy bar. Hasaby pozmak ony ýatyrmaýar: Google Play pul almagy dowam eder. Abunalygy Google Play-de ýatyryň, soňra hasabyňyzy pozup bilersiňiz.",
+   "delWillTitle": "Hemişelik pozular:",
+   "delBookmarks": "Hatjikler",
+   "delWords": "Saklanan sözler",
+   "delProgress": "Okamak ösüşi",
+   "delAiHistory": "EA taryhy",
+   "delSubNote": "Google Play abunalygyňyz munuň bilen ýatyrylmaýar.",
+   "subNextTitle": "Soň näme bolar:",
+   "subOpensPlay": "Google Play açylar",
+   "subWorksUntil": "Premium döwrüň ahyryna çenli işleýär",
+   "subNoCharges": "Täze töleg alynmaz"
+  },
+  "onboarding": {
+   "lang": "DIL",
+   "syncTitle": "Giriň, hiç zat ýitmez",
+   "syncText": "Hatjikler we sözler bulutda, okaýan ýeriňiz ähli enjamlarda",
+   "premTitle": "EA-ly Premium",
+   "premText": "Gireniňizden soň elýeterli",
+   "google": "Google arkaly gir",
+   "skip": "Geç",
+   "terms": "Dowam etmek bilen siz Şertleri we Gizlinlik syýasatyny kabul edýärsiňiz",
+   "soon": "Google arkaly girmek ýakynda elýeterli bolar",
+   "netError": "Internet ýok. Dil ýüklenmedi. Birigiň we gaýtadan synanyşyň",
+   "retry": "Gaýtala",
+   "loading": "Dil ýüklenýär…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Dil faýly GitHub-da tapylmady (404). Hasabyň adyny, repozitoriýanyň açykdygyny we faýllaryň onuň düýbünde ýerleşýändigini barlaň",
+   "failed": "Girmek başartmady. Gaýtadan synanyşyň"
+  },
+  "legal": {
+   "terms": "Şertler",
+   "privacy": "Gizlinlik",
+   "offline": "Ýüklemek başartmady. Internet birikmäňizi barlaň we gaýtadan synanyşyň."
+  },
+  "recite": {
+   "mode_voice": "Ýatdan",
+   "voiceTap": "Basyň we okaň",
+   "voiceListening": "Diňleýärin",
+   "voiceLoading": "Model ýüklenýär…",
+   "voiceNoStt": "Sözleýşi tanamak elýeterli däl. Aşakdaky modeli ýükläp alyň.",
+   "voiceNoArabic": "Arapça ses bilen girizmek gurnalmadyk. Aşakdaky modeli ýükläp alyň.",
+   "voiceMic": "Mikrofona rugsat ýok. Telefonyň sazlamalarynda rugsat beriň.",
+   "voiceLoad": "Tanamagy işe girizmek başartmady. Gaýtadan synanyşyň.",
+   "voiceUseSystem": "Ulgamyň tanaýşyny ulan",
+   "voiceErr": "Ýalňyşlyk",
+   "voiceDone": "Okaldy",
+   "tileErr": "ýalňyşlyk",
+   "tileTime": "wagt",
+   "tileHints": "yşarat",
+   "repeat": "Gaýtala",
+   "asrLog": "Tanamak žurnaly",
+   "asrCopy": "Göçür",
+   "modelTitle": "Kyraaty takyk tanamak",
+   "modelSub": "Gurhan modeli, 60 MB. Internetsiz işleýär",
+   "modelDownload": "Ýükläp al",
+   "modelCancel": "Ýatyr",
+   "modelDelete": "Poz",
+   "modelReady": "Model gurnaldy",
+   "modelError": "Ýükläp almak başartmady. Birikmäňizi barlaň",
+   "surahOf": "Süre {n} / {t}",
+   "pageOf": "Sahypa {p} / {n}",
+   "voiceNoNet": "Internet ýok. Gurhan modelini Sazlamalarda ýükläp alyň: ol internetsiz işleýär.",
+   "reciteClose": "Ýap",
+   "hint_read": "Sesli okaň",
+   "hint_readSub": "Tekst gizlenen. Sözler siz okadygyňyzça peýda bolýar.",
+   "hint_hint": "Aýadyň belgisini basyň",
+   "hint_hintSub": "Yşarat: indiki söz bir salym görkezilýär.",
+   "hint_err": "Ýalňyşlyk: aýat başdan",
+   "hint_errSub": "Aýat ýene gizlenýär. Ony başdan okaň.",
+   "hint_start": "Başla"
+  },
+  "rate": {
+   "title": "114 programmasyna baha beriň",
+   "cancel": "Ýatyr"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

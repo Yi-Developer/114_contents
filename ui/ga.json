@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ga",
+ "groups": {
+  "app": {
+   "subtitle": "114 · FOCAL AR FHOCAL",
+   "search": "Cuardaigh súra…",
+   "prev": "‹  Roimhe",
+   "next": "Ar aghaidh  ›",
+   "surah": "SÚRA",
+   "meaning": "Brí",
+   "ayahs": "Véarsaí",
+   "ayah": "Véarsa",
+   "settings": "Socruithe",
+   "display": "Taispeáint",
+   "showTranslation": "Taispeáin an t-aistriúchán",
+   "showTranslit": "Taispeáin an tras-scríobh",
+   "arFontSize": "Méid an chló Araibise",
+   "trFontSize": "Méid chló an aistriúcháin",
+   "translitSize": "Méid an tras-scríofa",
+   "sidebarColor": "Dath leathanach an tsúra",
+   "parchment": "Pár",
+   "white": "Bán",
+   "dark": "Dorcha",
+   "wordAlign": "Ailíniú na bhfocal",
+   "center": "Sa lár",
+   "rtlAlign": "Ó dheis go clé",
+   "appLang": "Teanga na haipe",
+   "langSoon": "Go luath",
+   "arFont": "Cló an tsúra",
+   "trFont": "Cló an aistriúcháin",
+   "both": "An dá cheann",
+   "fullMeaning": "BRÍ IOMLÁN",
+   "noTranslation": "Cuirfear aistriúchán don teanga seo leis níos déanaí.",
+   "done": "Déanta",
+   "notes": "Nótaí",
+   "noNotes": "Níl aon nótaí ann fós",
+   "offlineTitle": "Aistriúcháin as líne",
+   "offlineHint": "Lódáiltear aistriúcháin na bhfocal ón idirlíon. Íoslódáil iad chun léamh as líne.",
+   "offlineDownload": "Íoslódáil",
+   "offlineReady": "Íoslódáilte · ar fáil as líne",
+   "offlineDelete": "Scrios",
+   "offlineUpdate": "Nuashonraigh",
+   "offlineError": "Theip ar an íoslódáil. Seiceáil do nasc idirlín.",
+   "langLoading": "Teanga á lódáil…",
+   "wordsLoading": "Aistriúchán á lódáil…",
+   "wordsOffline": "Gan idirlíon: níl aistriúcháin na bhfocal ar fáil. Íoslódáil iad sna Socruithe.",
+   "ayahOne": "véarsa",
+   "ayahFew": "véarsa",
+   "ayahMany": "véarsa",
+   "pluralRule": "none",
+   "contactDev": "Déan teagmháil leis an bhforbróir",
+   "emailCopied": "Cóipeáladh an seoladh ríomhphoist",
+   "downloadSize": "Méid na híoslódála",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meice",
+   "Мединская": "Meidíne"
+  },
+  "reader": {
+   "note": "Nóta",
+   "copy": "Cóipeáil",
+   "audio": "Fuaim",
+   "noteAdded": "Cuireadh nóta leis",
+   "noteRemoved": "Baineadh an nóta",
+   "copied": "Cóipeáladh an véarsa",
+   "audioSoon": "Fuaim á seinm",
+   "notReady": "Tá an súra seo á ullmhú",
+   "savedWords": "Focail shábháilte",
+   "ayahBg": "Cúlra an véarsa",
+   "bg_white": "Bán",
+   "bg_sepia": "Séipia",
+   "bg_grey": "Liath",
+   "bg_night": "Oíche",
+   "bg_black": "Dubh",
+   "allSurahs": "Gach súra",
+   "bookmarks": "Leabharmharcanna",
+   "wordSaved": "Sábháladh an focal",
+   "saveWord": "Sábháil an focal",
+   "empty": "Níl aon rud anseo fós",
+   "theme": "Téama",
+   "light": "Geal",
+   "darkMode": "Dorcha",
+   "auto": "Uathoibríoch",
+   "close": "Dún",
+   "bookmarkAdd": "Sábháil",
+   "unsaveWord": "Cealaigh",
+   "wordRemoved": "Baineadh an focal de na focail shábháilte",
+   "readMode": "Mód léitheoireachta",
+   "whole": "Leanúnach",
+   "byPages": "De réir leathanach",
+   "quranFull": "An Córán iomlán",
+   "translationMode": "Aistriúchán",
+   "mode": "Mód",
+   "pages": "Leathanaigh",
+   "font": "Cló",
+   "reciter": "Aithriseoir",
+   "bismillahTr": "In ainm Allah, an Lántrócaireach, an Trócaireach",
+   "all": "Gach ceann",
+   "ready": "Réidh",
+   "withNotes": "Le nótaí",
+   "juz": "Juz",
+   "continue": "Lean ort ag léamh",
+   "startReading": "Tosaigh ag léamh",
+   "bookmarksLow": "Leabharmharcanna",
+   "wordsInList": "Focail",
+   "readOf": "Léite",
+   "preparing": "Á ullmhú",
+   "home": "Baile",
+   "words": "Focail",
+   "subtitle": "Bríonna fhocail an Chóráin Naofa",
+   "audioError": "Níorbh fhéidir an fhuaim a lódáil",
+   "aaDownloadQ": "Íoslódáil fuaim na véarsaí uile ón aithriseoir seo? Tógann sé go leor spáis.",
+   "aaDeleteQ": "Scrios fuaim íoslódáilte véarsaí an aithriseora seo?",
+   "aaError": "Níorbh fhéidir an fhuaim a íoslódáil. Seiceáil do nasc.",
+   "aaOffline": "as líne",
+   "copyWord": "Cóipeáil",
+   "copiedShort": "Cóipeáilte",
+   "showArExplain": "Míniú Araibise",
+   "hintWord": "Tapáil focal",
+   "hintWordSub": "Aistriúchán agus míniú",
+   "hintAyah": "Tapáil uimhir an véarsa",
+   "hintAyahSub": "Leabharmharc, cóipeáil, fuaim"
+  },
+  "ai_chat": {
+   "left": "{n} ceist fágtha inniu",
+   "hint": "Cuir ceist",
+   "choose": "Cad ba cheart dom a mhíniú sa véarsa seo?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Déan anailís ar an véarsa seo de réir rialacha tajwid: cé na rialacha atá ann, i gcé na focail, agus conas iad a léamh i gceart.",
+   "q_explain": "Mínigh brí an véarsa seo bunaithe ar thafsirí iontaofa agus ainmnigh na foinsí a bhfuil tú ag brath orthu.",
+   "c_explain": "Mínigh an véarsa",
+   "c_words": "Focal ar fhocal",
+   "c_context": "Comhthéacs",
+   "c_surah": "Faoin súra seo",
+   "c_themes": "Príomhthéamaí",
+   "needPremium": "Is cuid de Premium é an cúntóir IS",
+   "subscribe": "Liostáil",
+   "copy": "Cóipeáil",
+   "copied": "Cóipeáilte",
+   "error": "Níorbh fhéidir freagra a fháil. Bain triail eile as.",
+   "leftShort": "Fágtha: {n}",
+   "history": "Stair",
+   "backToChat": "Comhrá",
+   "newChat": "Comhrá nua",
+   "noChats": "Níl aon chomhráite sábháilte ann fós",
+   "expand": "Lánscáileán",
+   "collapse": "Laghdaigh",
+   "ayahWord": "véarsa"
+  },
+  "ai_history": {
+   "history": "Stair",
+   "bills": "Admhálacha",
+   "deleteAll": "Scrios gach rud",
+   "deleteAllText": "Scrios stair iomlán na n-iarratas? Ní féidir é seo a chealú.",
+   "emptyHistory": "Níl aon iarratais IS ann fós",
+   "emptyBills": "Níl aon íocaíochtaí ann fós",
+   "paid": "Íoctha",
+   "managePlay": "Bainistigh in Google Play"
+  },
+  "mp3": {
+   "reciters": "Aithriseoirí",
+   "all": "Gach ceann",
+   "listen": "Éist le súraí",
+   "nowPlaying": "Á sheinm anois",
+   "tapToListen": "MP3 an tsúra",
+   "pickSurah": "Roghnaigh súra thíos",
+   "notAvailable": "Níl sé ag an aithriseoir seo",
+   "loading": "Aithriseoirí á lódáil…",
+   "loadError": "Níorbh fhéidir na haithriseoirí a lódáil. Seiceáil do nasc.",
+   "playError": "Níorbh fhéidir an fhuaim a sheinm",
+   "retry": "Arís",
+   "searchReciter": "Cuardaigh aithriseoir",
+   "variants": "aithrisí",
+   "shuffle": "Suaitheadh",
+   "repeat": "Athsheinn an súra",
+   "download": "Íoslódáil",
+   "downloadError": "Níorbh fhéidir an súra a íoslódáil",
+   "deleteDownload": "Bain an súra íoslódáilte den fhón seo?",
+   "delete": "Bain",
+   "cancel": "Cuir ar ceal",
+   "surahsShort": "súraí",
+   "reciter": "Aithriseoir",
+   "surahs": "Súraí",
+   "downloadAllQ": "Íoslódáil gach súra ón aithriseoir seo? Tógann sé go leor spáis.",
+   "deleteAllQ": "Scrios súraí íoslódáilte an aithriseora seo?",
+   "size": "Méid",
+   "allSurahsN": "Gach súra",
+   "left": "Fágtha le híoslódáil",
+   "sizeUnknown": "Níorbh fhéidir an méid a fháil",
+   "noNet": "Gan nasc idirlín",
+   "noNetHint": "Níl ach súraí íoslódáilte ar fáil as líne",
+   "more": "Tuilleadh"
+  },
+  "premium": {
+   "title": "Premium le cúntóir IS",
+   "perDay": "Ceisteanna in aghaidh an lae",
+   "period": "TRÉIMHSE",
+   "p_day": "Lá",
+   "p_week": "Seachtain",
+   "p_2weeks": "2 sheachtain",
+   "p_month": "Mí",
+   "p_6months": "6 mhí",
+   "p_year": "Bliain",
+   "per_week": "sa tseachtain",
+   "per_month": "sa mhí",
+   "per_6months": "in aghaidh 6 mhí",
+   "per_year": "sa bhliain",
+   "total": "{n} ceist san iomlán · {p} in aghaidh 100 ceist",
+   "buy": "Faigh é ar {p}",
+   "renew": "Athnuaitear go huathoibríoch é. Cuir ar ceal am ar bith in Google Play.",
+   "pending": "Tá an íocaíocht á próiseáil. Cuirfear Premium ar siúl go huathoibríoch.",
+   "notDone": "Níor críochnaíodh an ceannach",
+   "forAccount": "Nascfar Premium leis an gcuntas:",
+   "transferTitle": "Tá an síntiús ar chuntas eile",
+   "transferText": "Tá an síntiús seo íoctha ach tá sé nasctha le cuntas eile san aip. Bog Premium go dtí an cuntas reatha? Múchfar an cúntóir IS ar an gcuntas eile.",
+   "transferYes": "Bog",
+   "transferNo": "Cuir ar ceal",
+   "linkHere": "Nasc leis an gcuntas seo",
+   "subscribed": "Liostáilte",
+   "alreadyOwned": "Tá an plean seo agat cheana"
+  },
+  "profile": {
+   "signIn": "Sínigh isteach",
+   "profile": "Próifíl",
+   "guestTitle": "Níl tú sínithe isteach",
+   "guestText": "Sínigh isteach chun leabharmharcanna agus focail a choinneáil sa néal agus Premium le IS a dhíghlasáil",
+   "localOnly": "Faoi láthair ní stóráiltear gach rud ach ar an bhfón seo",
+   "linked": "Cuntas Google nasctha",
+   "ofAyahs": "as {n} véarsa an Chóráin",
+   "surahsDone": "Súraí iomlána: {n}",
+   "ayahsRead": "véarsaí léite",
+   "premText": "Ag teacht go luath",
+   "aiTitle": "Cúntóir IS",
+   "aiSub": "Mínithe agus freagraí faoi véarsaí agus focail",
+   "aiSoon": "Ar fáil go luath",
+   "cancelSub": "Cuir an síntiús ar ceal",
+   "deleteProfile": "Scrios an phróifíl",
+   "deleteQ": "Scrios an phróifíl?",
+   "deleteText": "Scriosfar do chuntas agus a chuid sonraí uile (leabharmharcanna, focail shábháilte, dul chun cinn léitheoireachta agus stair IS) ón bhfreastalaí agus ón bhfón seo. Ní féidir é seo a chealú.\n\nNí chuireann sé seo do shíntiús Google Play ar ceal.",
+   "cancelSubQ": "Cuir an síntiús ar ceal?",
+   "cancelSubText": "Osclófar Google Play, áit ar féidir leat an síntiús a chur ar ceal. Oibreoidh Premium agus an cúntóir IS go dtí deireadh na tréimhse íoctha.",
+   "keepSub": "Coinnigh",
+   "toCancel": "Sea, cuir ar ceal",
+   "cancel": "Ar ais",
+   "delete": "Scrios",
+   "signOut": "Sínigh amach",
+   "subBlockTitle": "Cuir do shíntiús ar ceal ar dtús",
+   "subBlockText": "Tá síntiús Premium agat a athnuaitear go huathoibríoch. Ní chuireann scriosadh do chuntais ar ceal é: leanfadh Google Play ar aghaidh ag gearradh táillí ort. Cuir an síntiús ar ceal in Google Play, ansin is féidir leat do chuntas a scriosadh.",
+   "delWillTitle": "Scriosfar go deo:",
+   "delBookmarks": "Leabharmharcanna",
+   "delWords": "Focail shábháilte",
+   "delProgress": "Dul chun cinn léitheoireachta",
+   "delAiHistory": "Stair IS",
+   "delSubNote": "Ní chuireann sé seo do shíntiús Google Play ar ceal.",
+   "subNextTitle": "Cad a tharlóidh ina dhiaidh sin:",
+   "subOpensPlay": "Osclófar Google Play",
+   "subWorksUntil": "Oibríonn Premium go dtí deireadh na tréimhse",
+   "subNoCharges": "Gan táillí nua"
+  },
+  "onboarding": {
+   "lang": "TEANGA",
+   "syncTitle": "Sínigh isteach agus coinnigh gach rud",
+   "syncText": "Leabharmharcanna agus focail sa néal, áit léitheoireachta ar gach gléas",
+   "premTitle": "Premium le IS",
+   "premText": "Ar fáil tar éis síniú isteach",
+   "google": "Sínigh isteach le Google",
+   "skip": "Scipeáil",
+   "terms": "Trí leanúint ar aghaidh glacann tú leis na Téarmaí agus leis an bPolasaí Príobháideachais",
+   "soon": "Tá síniú isteach le Google ag teacht go luath",
+   "netError": "Gan idirlíon. Níor íoslódáladh an teanga. Ceangail agus bain triail eile as",
+   "retry": "Arís",
+   "loading": "Teanga á lódáil…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Níor aimsíodh comhad na teanga ar GitHub (404). Seiceáil ainm an chuntais, go bhfuil an stór poiblí agus go bhfuil na comhaid ina fhréamh",
+   "failed": "Theip ar an síniú isteach. Bain triail eile as"
+  },
+  "legal": {
+   "terms": "Téarmaí",
+   "privacy": "Príobháideachas",
+   "offline": "Níorbh fhéidir é a lódáil. Seiceáil do nasc idirlín agus bain triail eile as."
+  },
+  "recite": {
+   "mode_voice": "Aithris",
+   "voiceTap": "Tapáil agus aithris",
+   "voiceListening": "Ag éisteacht",
+   "voiceLoading": "Múnla á lódáil…",
+   "voiceNoStt": "Níl aithint cainte ar fáil. Íoslódáil an múnla thíos.",
+   "voiceNoArabic": "Níl ionchur gutha Araibise suiteáilte. Íoslódáil an múnla thíos.",
+   "voiceMic": "Gan rochtain ar an micreafón. Ceadaigh é i socruithe an fhóin.",
+   "voiceLoad": "Níorbh fhéidir an aithint a thosú. Bain triail eile as.",
+   "voiceUseSystem": "Úsáid aithint an chórais",
+   "voiceErr": "Botún",
+   "voiceDone": "Déanta",
+   "tileErr": "botúin",
+   "tileTime": "am",
+   "tileHints": "leideanna",
+   "repeat": "Athbhreithniú",
+   "asrLog": "Loga aitheanta",
+   "asrCopy": "Cóipeáil",
+   "modelTitle": "Aithint chruinn aithrise",
+   "modelSub": "Múnla Córáin, 60 MB. Oibríonn sé as líne",
+   "modelDownload": "Íoslódáil",
+   "modelCancel": "Cuir ar ceal",
+   "modelDelete": "Scrios",
+   "modelReady": "Múnla suiteáilte",
+   "modelError": "Theip ar an íoslódáil. Seiceáil do nasc",
+   "surahOf": "Súra {n} as {t}",
+   "pageOf": "Leathanach {p} as {n}",
+   "voiceNoNet": "Gan idirlíon. Íoslódáil múnla an Chóráin sna Socruithe: oibríonn sé as líne.",
+   "reciteClose": "Dún",
+   "hint_read": "Aithris os ard",
+   "hint_readSub": "Tá an téacs i bhfolach. Taispeántar na focail de réir mar a aithrisíonn tú iad.",
+   "hint_hint": "Tapáil uimhir véarsa",
+   "hint_hintSub": "Leid: taispeántar an chéad fhocal eile ar feadh nóiméid bhig.",
+   "hint_err": "Botún: an véarsa arís",
+   "hint_errSub": "Téann an véarsa i bhfolach arís. Aithris é ón tús.",
+   "hint_start": "Tosaigh"
+  },
+  "rate": {
+   "title": "Tabhair rátáil don aip 114",
+   "cancel": "Cuir ar ceal"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "as",
+ "groups": {
+  "app": {
+   "subtitle": "114 · শব্দে শব্দে",
+   "search": "ছুৰা বিচাৰক…",
+   "prev": "‹  আগৰটো",
+   "next": "পিছৰটো  ›",
+   "surah": "ছুৰা",
+   "meaning": "অৰ্থ",
+   "ayahs": "আয়াতসমূহ",
+   "ayah": "আয়াত",
+   "settings": "ছেটিংছ",
+   "display": "প্ৰদৰ্শন",
+   "showTranslation": "অনুবাদ দেখুৱাওক",
+   "showTranslit": "লিপ্যন্তৰ দেখুৱাওক",
+   "arFontSize": "আৰবী আখৰৰ আকাৰ",
+   "trFontSize": "অনুবাদৰ আখৰৰ আকাৰ",
+   "translitSize": "লিপ্যন্তৰৰ আকাৰ",
+   "sidebarColor": "ছুৰাৰ পৃষ্ঠাৰ ৰং",
+   "parchment": "চৰ্মপত্ৰ",
+   "white": "বগা",
+   "dark": "গাঢ়",
+   "wordAlign": "শব্দৰ বিন্যাস",
+   "center": "মাজত",
+   "rtlAlign": "সোঁফালৰ পৰা বাওঁফালে",
+   "appLang": "এপৰ ভাষা",
+   "langSoon": "সোনকালে",
+   "arFont": "ছুৰাৰ ফণ্ট",
+   "trFont": "অনুবাদৰ ফণ্ট",
+   "both": "দুয়োটা",
+   "fullMeaning": "সম্পূৰ্ণ অৰ্থ",
+   "noTranslation": "এই ভাষাৰ অনুবাদ পিছত যোগ কৰা হ'ব।",
+   "done": "সম্পূৰ্ণ হ'ল",
+   "notes": "টোকা",
+   "noNotes": "এতিয়ালৈকে কোনো টোকা নাই",
+   "offlineTitle": "অফলাইন অনুবাদ",
+   "offlineHint": "শব্দৰ অনুবাদবোৰ ইণ্টাৰনেটৰ পৰা ল'ড হয়। অফলাইনত পঢ়িবলৈ সেইবোৰ ডাউনল'ড কৰক।",
+   "offlineDownload": "ডাউনল'ড কৰক",
+   "offlineReady": "ডাউনল'ড হ'ল · অফলাইনত উপলব্ধ",
+   "offlineDelete": "মচক",
+   "offlineUpdate": "আপডেট কৰক",
+   "offlineError": "ডাউনল'ড বিফল হ'ল। আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰক।",
+   "langLoading": "ভাষা ল'ড হৈ আছে…",
+   "wordsLoading": "অনুবাদ ল'ড হৈ আছে…",
+   "wordsOffline": "ইণ্টাৰনেট নাই: শব্দৰ অনুবাদ উপলব্ধ নহয়। সেইবোৰ ছেটিংছত ডাউনল'ড কৰক।",
+   "ayahOne": "আয়াত",
+   "ayahFew": "আয়াত",
+   "ayahMany": "আয়াত",
+   "pluralRule": "en",
+   "contactDev": "ডেভেলপাৰৰ সৈতে যোগাযোগ কৰক",
+   "emailCopied": "ইমেইল ঠিকনা কপি কৰা হ'ল",
+   "downloadSize": "ডাউনল'ডৰ আকাৰ",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "মক্কা",
+   "Мединская": "মদিনা"
+  },
+  "reader": {
+   "note": "টোকা",
+   "copy": "কপি কৰক",
+   "audio": "অডিঅ'",
+   "noteAdded": "টোকা যোগ কৰা হ'ল",
+   "noteRemoved": "টোকা আঁতৰোৱা হ'ল",
+   "copied": "আয়াত কপি কৰা হ'ল",
+   "audioSoon": "অডিঅ' বাজি আছে",
+   "notReady": "এই ছুৰাটো প্ৰস্তুত কৰি থকা হৈছে",
+   "savedWords": "সংৰক্ষিত শব্দ",
+   "ayahBg": "আয়াতৰ পটভূমি",
+   "bg_white": "বগা",
+   "bg_sepia": "ছেপিয়া",
+   "bg_grey": "ধূসৰ",
+   "bg_night": "ৰাতি",
+   "bg_black": "ক'লা",
+   "allSurahs": "সকলো ছুৰা",
+   "bookmarks": "বুকমাৰ্ক",
+   "wordSaved": "শব্দ সংৰক্ষণ কৰা হ'ল",
+   "saveWord": "শব্দ সংৰক্ষণ কৰক",
+   "empty": "ইয়াত এতিয়ালৈকে একো নাই",
+   "theme": "থীম",
+   "light": "পাতল",
+   "darkMode": "গাঢ়",
+   "auto": "স্বয়ংক্ৰিয়",
+   "close": "বন্ধ কৰক",
+   "bookmarkAdd": "সংৰক্ষণ কৰক",
+   "unsaveWord": "বাতিল কৰক",
+   "wordRemoved": "শব্দটো সংৰক্ষিতৰ পৰা আঁতৰোৱা হ'ল",
+   "readMode": "পঢ়াৰ ধৰণ",
+   "whole": "একেৰাহে",
+   "byPages": "পৃষ্ঠা অনুসৰি",
+   "quranFull": "সম্পূৰ্ণ কোৰআন",
+   "translationMode": "অনুবাদ",
+   "mode": "ধৰণ",
+   "pages": "পৃষ্ঠা",
+   "font": "ফণ্ট",
+   "reciter": "ক্বাৰী",
+   "bismillahTr": "পৰম কৰুণাময়, পৰম দয়ালু আল্লাহৰ নামত",
+   "all": "সকলো",
+   "ready": "প্ৰস্তুত",
+   "withNotes": "টোকা থকা",
+   "juz": "জুজ",
+   "continue": "পঢ়া অব্যাহত ৰাখক",
+   "startReading": "পঢ়া আৰম্ভ কৰক",
+   "bookmarksLow": "বুকমাৰ্ক",
+   "wordsInList": "শব্দ",
+   "readOf": "পঢ়া হ'ল",
+   "preparing": "প্ৰস্তুতি চলি আছে",
+   "home": "মুখ্য পৃষ্ঠা",
+   "words": "শব্দ",
+   "subtitle": "পবিত্ৰ কোৰআনৰ শব্দৰ অৰ্থ",
+   "audioError": "অডিঅ' ল'ড কৰিব পৰা নগ'ল",
+   "aaDownloadQ": "এই ক্বাৰীৰ সকলো আয়াতৰ অডিঅ' ডাউনল'ড কৰিবনে? ইয়াৰ বাবে বহুত ঠাই লাগিব।",
+   "aaDeleteQ": "এই ক্বাৰীৰ ডাউনল'ড কৰা আয়াতৰ অডিঅ' মচিবনে?",
+   "aaError": "অডিঅ' ডাউনল'ড কৰিব পৰা নগ'ল। আপোনাৰ সংযোগ পৰীক্ষা কৰক।",
+   "aaOffline": "অফলাইন",
+   "copyWord": "কপি কৰক",
+   "copiedShort": "কপি কৰা হ'ল",
+   "showArExplain": "আৰবী ব্যাখ্যা",
+   "hintWord": "এটা শব্দত টিপক",
+   "hintWordSub": "অনুবাদ আৰু ব্যাখ্যা",
+   "hintAyah": "আয়াতৰ নম্বৰত টিপক",
+   "hintAyahSub": "বুকমাৰ্ক, কপি, অডিঅ'"
+  },
+  "ai_chat": {
+   "left": "আজি {n} টা প্ৰশ্ন বাকী আছে",
+   "hint": "সোধক",
+   "choose": "এই আয়াতত মই কি ব্যাখ্যা কৰিম?",
+   "c_tafsir": "তাফছীৰ",
+   "c_tajwid": "তাজবীদ",
+   "q_tajwid": "এই আয়াতটো তাজবীদৰ নিয়ম অনুসৰি বিশ্লেষণ কৰা: কোনবোৰ নিয়ম আছে, কোন শব্দত, আৰু সেইবোৰ শুদ্ধকৈ কেনেকৈ পঢ়িব লাগে।",
+   "q_explain": "নিৰ্ভৰযোগ্য তাফছীৰৰ ভিত্তিত এই আয়াতৰ অৰ্থ ব্যাখ্যা কৰা আৰু তুমি নিৰ্ভৰ কৰা উৎসবোৰ উল্লেখ কৰা।",
+   "c_explain": "আয়াত ব্যাখ্যা কৰক",
+   "c_words": "শব্দে শব্দে",
+   "c_context": "প্ৰসংগ",
+   "c_surah": "এই ছুৰাৰ বিষয়ে",
+   "c_themes": "মূল বিষয়সমূহ",
+   "needPremium": "AI সহায়ক Premium ৰ অংশ",
+   "subscribe": "চাবস্ক্ৰাইব কৰক",
+   "copy": "কপি কৰক",
+   "copied": "কপি কৰা হ'ল",
+   "error": "উত্তৰ পোৱা নগ'ল। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক।",
+   "leftShort": "বাকী: {n}",
+   "history": "ইতিহাস",
+   "backToChat": "চ্যাট",
+   "newChat": "নতুন চ্যাট",
+   "noChats": "এতিয়ালৈকে কোনো সংৰক্ষিত চ্যাট নাই",
+   "expand": "সম্পূৰ্ণ পৰ্দা",
+   "collapse": "সৰু কৰক",
+   "ayahWord": "আয়াত"
+  },
+  "ai_history": {
+   "history": "ইতিহাস",
+   "bills": "ৰচিদ",
+   "deleteAll": "সকলো মচক",
+   "deleteAllText": "প্ৰশ্নৰ সম্পূৰ্ণ ইতিহাস মচিবনে? ইয়াক ঘূৰাই আনিব নোৱাৰি।",
+   "emptyHistory": "এতিয়ালৈকে কোনো AI প্ৰশ্ন নাই",
+   "emptyBills": "এতিয়ালৈকে কোনো পৰিশোধ নাই",
+   "paid": "পৰিশোধ কৰা হ'ল",
+   "managePlay": "Google Play ত পৰিচালনা কৰক"
+  },
+  "mp3": {
+   "reciters": "ক্বাৰীসকল",
+   "all": "সকলো",
+   "listen": "ছুৰা শুনক",
+   "nowPlaying": "এতিয়া বাজি আছে",
+   "tapToListen": "ছুৰাৰ MP3",
+   "pickSurah": "তলত এটা ছুৰা বাছক",
+   "notAvailable": "এই ক্বাৰীৰ ওচৰত নাই",
+   "loading": "ক্বাৰীসকল ল'ড হৈ আছে…",
+   "loadError": "ক্বাৰীসকল ল'ড কৰিব পৰা নগ'ল। আপোনাৰ সংযোগ পৰীক্ষা কৰক।",
+   "playError": "অডিঅ' বজাব পৰা নগ'ল",
+   "retry": "আকৌ চেষ্টা কৰক",
+   "searchReciter": "ক্বাৰী বিচাৰক",
+   "variants": "তিলাৱাত",
+   "shuffle": "মিহলাই বজাওক",
+   "repeat": "ছুৰা পুনৰ বজাওক",
+   "download": "ডাউনল'ড কৰক",
+   "downloadError": "ছুৰা ডাউনল'ড কৰিব পৰা নগ'ল",
+   "deleteDownload": "ডাউনল'ড কৰা ছুৰাটো এই ফোনৰ পৰা আঁতৰাবনে?",
+   "delete": "আঁতৰাওক",
+   "cancel": "বাতিল কৰক",
+   "surahsShort": "ছুৰা",
+   "reciter": "ক্বাৰী",
+   "surahs": "ছুৰা",
+   "downloadAllQ": "এই ক্বাৰীৰ সকলো ছুৰা ডাউনল'ড কৰিবনে? ইয়াৰ বাবে বহুত ঠাই লাগিব।",
+   "deleteAllQ": "এই ক্বাৰীৰ ডাউনল'ড কৰা ছুৰাবোৰ মচিবনে?",
+   "size": "আকাৰ",
+   "allSurahsN": "সকলো ছুৰা",
+   "left": "ডাউনল'ড কৰিবলৈ বাকী",
+   "sizeUnknown": "আকাৰ জানিব পৰা নগ'ল",
+   "noNet": "ইণ্টাৰনেট সংযোগ নাই",
+   "noNetHint": "অফলাইনত কেৱল ডাউনল'ড কৰা ছুৰাবোৰহে উপলব্ধ",
+   "more": "অধিক"
+  },
+  "premium": {
+   "title": "AI সহায়কৰ সৈতে Premium",
+   "perDay": "দৈনিক প্ৰশ্ন",
+   "period": "ম্যাদ",
+   "p_day": "দিন",
+   "p_week": "সপ্তাহ",
+   "p_2weeks": "2 সপ্তাহ",
+   "p_month": "মাহ",
+   "p_6months": "6 মাহ",
+   "p_year": "বছৰ",
+   "per_week": "সপ্তাহত",
+   "per_month": "মাহত",
+   "per_6months": "6 মাহৰ বাবে",
+   "per_year": "বছৰত",
+   "total": "মুঠ {n} টা প্ৰশ্ন · 100 টা প্ৰশ্নৰ বাবে {p}",
+   "buy": "{p} ত লওক",
+   "renew": "স্বয়ংক্ৰিয়ভাৱে নবীকৰণ হয়। Google Play ত যিকোনো সময়ত বাতিল কৰক।",
+   "pending": "পৰিশোধ প্ৰক্ৰিয়াধীন হৈ আছে। Premium স্বয়ংক্ৰিয়ভাৱে অন হ'ব।",
+   "notDone": "ক্ৰয় সম্পূৰ্ণ নহ'ল",
+   "forAccount": "Premium এই একাউণ্টৰ সৈতে সংযুক্ত কৰা হ'ব:",
+   "transferTitle": "চাবস্ক্ৰিপশ্বন আন এটা একাউণ্টত আছে",
+   "transferText": "এই চাবস্ক্ৰিপশ্বনৰ পৰিশোধ কৰা হৈছে, কিন্তু ই এপৰ আন এটা একাউণ্টৰ সৈতে সংযুক্ত। Premium বৰ্তমানৰ একাউণ্টলৈ স্থানান্তৰ কৰিবনে? আনটো একাউণ্টত AI সহায়ক বন্ধ হ'ব।",
+   "transferYes": "স্থানান্তৰ কৰক",
+   "transferNo": "বাতিল কৰক",
+   "linkHere": "এই একাউণ্টৰ সৈতে সংযুক্ত কৰক",
+   "subscribed": "চাবস্ক্ৰাইব কৰা হ'ল",
+   "alreadyOwned": "এই প্লেনখন আপোনাৰ ইতিমধ্যে আছে"
+  },
+  "profile": {
+   "signIn": "ছাইন ইন কৰক",
+   "profile": "প্ৰ'ফাইল",
+   "guestTitle": "আপুনি ছাইন ইন কৰা নাই",
+   "guestText": "বুকমাৰ্ক আৰু শব্দবোৰ ক্লাউডত ৰাখিবলৈ আৰু AI ৰ সৈতে Premium খুলিবলৈ ছাইন ইন কৰক",
+   "localOnly": "এতিয়া সকলো কেৱল এই ফোনত সংৰক্ষিত হৈ আছে",
+   "linked": "Google একাউণ্ট সংযুক্ত হ'ল",
+   "ofAyahs": "কোৰআনৰ {n} টা আয়াতৰ ভিতৰত",
+   "surahsDone": "সম্পূৰ্ণ ছুৰা: {n}",
+   "ayahsRead": "পঢ়া আয়াত",
+   "premText": "সোনকালে আহিব",
+   "aiTitle": "AI সহায়ক",
+   "aiSub": "আয়াত আৰু শব্দৰ বিষয়ে ব্যাখ্যা আৰু উত্তৰ",
+   "aiSoon": "সোনকালে উপলব্ধ হ'ব",
+   "cancelSub": "চাবস্ক্ৰিপশ্বন বাতিল কৰক",
+   "deleteProfile": "প্ৰ'ফাইল মচক",
+   "deleteQ": "প্ৰ'ফাইল মচিবনে?",
+   "deleteText": "আপোনাৰ একাউণ্ট আৰু ইয়াৰ সকলো ডাটা (বুকমাৰ্ক, সংৰক্ষিত শব্দ, পঢ়াৰ অগ্ৰগতি আৰু AI ইতিহাস) চাৰ্ভাৰৰ পৰা আৰু এই ফোনৰ পৰা মচি পেলোৱা হ'ব। ইয়াক ঘূৰাই আনিব নোৱাৰি।\n\nইয়াৰ ফলত আপোনাৰ Google Play চাবস্ক্ৰিপশ্বন বাতিল নহয়।",
+   "cancelSubQ": "চাবস্ক্ৰিপশ্বন বাতিল কৰিবনে?",
+   "cancelSubText": "Google Play খোল খাব, য'ত আপুনি চাবস্ক্ৰিপশ্বন বাতিল কৰিব পাৰিব। পৰিশোধ কৰা ম্যাদৰ শেষলৈকে Premium আৰু AI সহায়ক চলি থাকিব।",
+   "keepSub": "ৰাখক",
+   "toCancel": "হয়, বাতিল কৰক",
+   "cancel": "উভতি যাওক",
+   "delete": "মচক",
+   "signOut": "ছাইন আউট কৰক",
+   "subBlockTitle": "প্ৰথমে আপোনাৰ চাবস্ক্ৰিপশ্বন বাতিল কৰক",
+   "subBlockText": "আপোনাৰ স্বয়ংক্ৰিয়ভাৱে নবীকৰণ হোৱা Premium চাবস্ক্ৰিপশ্বন আছে। একাউণ্ট মচিলে ই বাতিল নহয়: Google Play য়ে আপোনাৰ পৰা টকা লৈ থাকিব। Google Play ত চাবস্ক্ৰিপশ্বন বাতিল কৰক, তাৰ পিছত আপুনি একাউণ্ট মচিব পাৰিব।",
+   "delWillTitle": "চিৰদিনৰ বাবে মচা হ'ব:",
+   "delBookmarks": "বুকমাৰ্ক",
+   "delWords": "সংৰক্ষিত শব্দ",
+   "delProgress": "পঢ়াৰ অগ্ৰগতি",
+   "delAiHistory": "AI ইতিহাস",
+   "delSubNote": "ইয়াৰ ফলত আপোনাৰ Google Play চাবস্ক্ৰিপশ্বন বাতিল নহয়।",
+   "subNextTitle": "ইয়াৰ পিছত কি হ'ব:",
+   "subOpensPlay": "Google Play খোল খাব",
+   "subWorksUntil": "ম্যাদৰ শেষলৈকে Premium চলি থাকিব",
+   "subNoCharges": "নতুনকৈ টকা কটা নহ'ব"
+  },
+  "onboarding": {
+   "lang": "ভাষা",
+   "syncTitle": "ছাইন ইন কৰক আৰু সকলো সংৰক্ষণ কৰক",
+   "syncText": "বুকমাৰ্ক আৰু শব্দ ক্লাউডত, পঢ়াৰ স্থান প্ৰতিটো ডিভাইচত",
+   "premTitle": "AI ৰ সৈতে Premium",
+   "premText": "ছাইন ইন কৰাৰ পিছত উপলব্ধ",
+   "google": "Google ৰ সৈতে ছাইন ইন কৰক",
+   "skip": "এৰি দিয়ক",
+   "terms": "আগবাঢ়ি গৈ আপুনি চৰ্তাৱলী আৰু গোপনীয়তা নীতি গ্ৰহণ কৰে",
+   "soon": "Google ৰ সৈতে ছাইন ইন সোনকালে আহিব",
+   "netError": "ইণ্টাৰনেট নাই। ভাষা ডাউনল'ড হোৱা নাই। সংযোগ কৰি আকৌ চেষ্টা কৰক",
+   "retry": "আকৌ চেষ্টা কৰক",
+   "loading": "ভাষা ল'ড হৈ আছে…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "ভাষাৰ ফাইলটো GitHub ত পোৱা নগ'ল (404). একাউণ্টৰ নাম, ৰিপ'জিটৰীটো ৰাজহুৱা নে নহয় আৰু ফাইলবোৰ ইয়াৰ মূলত আছে নে নাই পৰীক্ষা কৰক",
+   "failed": "ছাইন ইন বিফল হ'ল। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক"
+  },
+  "legal": {
+   "terms": "চৰ্তাৱলী",
+   "privacy": "গোপনীয়তা",
+   "offline": "ল'ড কৰিব পৰা নগ'ল। আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি আকৌ চেষ্টা কৰক।"
+  },
+  "recite": {
+   "mode_voice": "মুখস্থ তিলাৱাত",
+   "voiceTap": "টিপক আৰু তিলাৱাত কৰক",
+   "voiceListening": "শুনি আছে",
+   "voiceLoading": "মডেল ল'ড হৈ আছে…",
+   "voiceNoStt": "কথা চিনাক্তকৰণ উপলব্ধ নহয়। তলত মডেলটো ডাউনল'ড কৰক।",
+   "voiceNoArabic": "আৰবী ভইচ ইনপুট ইনষ্টল কৰা নাই। তলত মডেলটো ডাউনল'ড কৰক।",
+   "voiceMic": "মাইক্ৰ'ফোনৰ অনুমতি নাই। ফোনৰ ছেটিংছত অনুমতি দিয়ক।",
+   "voiceLoad": "চিনাক্তকৰণ আৰম্ভ কৰিব পৰা নগ'ল। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক।",
+   "voiceUseSystem": "ছিষ্টেমৰ চিনাক্তকৰণ ব্যৱহাৰ কৰক",
+   "voiceErr": "ভুল",
+   "voiceDone": "সম্পূৰ্ণ হ'ল",
+   "tileErr": "ভুল",
+   "tileTime": "সময়",
+   "tileHints": "ইংগিত",
+   "repeat": "পুনৰালোচনা",
+   "asrLog": "চিনাক্তকৰণৰ লগ",
+   "asrCopy": "কপি কৰক",
+   "modelTitle": "তিলাৱাতৰ সঠিক চিনাক্তকৰণ",
+   "modelSub": "কোৰআনৰ মডেল, 60 MB. অফলাইনত কাম কৰে",
+   "modelDownload": "ডাউনল'ড কৰক",
+   "modelCancel": "বাতিল কৰক",
+   "modelDelete": "মচক",
+   "modelReady": "মডেল ইনষ্টল কৰা হ'ল",
+   "modelError": "ডাউনল'ড বিফল হ'ল। আপোনাৰ সংযোগ পৰীক্ষা কৰক",
+   "surahOf": "ছুৰা {n} / {t}",
+   "pageOf": "পৃষ্ঠা {p} / {n}",
+   "voiceNoNet": "ইণ্টাৰনেট নাই। ছেটিংছত কোৰআনৰ মডেলটো ডাউনল'ড কৰক: ই অফলাইনত কাম কৰে।",
+   "reciteClose": "বন্ধ কৰক",
+   "hint_read": "ডাঙৰকৈ তিলাৱাত কৰক",
+   "hint_readSub": "পাঠ লুকুৱাই ৰখা হৈছে। আপুনি তিলাৱাত কৰাৰ লগে লগে শব্দবোৰ ওলাব।",
+   "hint_hint": "যিকোনো আয়াতৰ নম্বৰত টিপক",
+   "hint_hintSub": "ইংগিত: পিছৰ শব্দটো ক্ষন্তেকৰ বাবে ওলাব।",
+   "hint_err": "ভুল: আয়াতটো আকৌ এবাৰ",
+   "hint_errSub": "আয়াতটো আকৌ লুকাই যাব। ইয়াক আৰম্ভণিৰ পৰা পঢ়ক।",
+   "hint_start": "আৰম্ভ কৰক"
+  },
+  "rate": {
+   "title": "114 এপক ৰেটিং দিয়ক",
+   "cancel": "বাতিল কৰক"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

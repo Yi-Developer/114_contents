@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "et",
+ "groups": {
+  "app": {
+   "subtitle": "114 · SÕNA-SÕNALT",
+   "search": "Otsi suurat…",
+   "prev": "‹  Eelmine",
+   "next": "Järgmine  ›",
+   "surah": "SUURA",
+   "meaning": "Tähendus",
+   "ayahs": "Salme",
+   "ayah": "Salm",
+   "settings": "Seaded",
+   "display": "Kuva",
+   "showTranslation": "Näita tõlget",
+   "showTranslit": "Näita transkriptsiooni",
+   "arFontSize": "Araabia kirja suurus",
+   "trFontSize": "Tõlke kirja suurus",
+   "translitSize": "Transkriptsiooni suurus",
+   "sidebarColor": "Suura lehe värv",
+   "parchment": "Pärgament",
+   "white": "Valge",
+   "dark": "Tume",
+   "wordAlign": "Sõnade joondus",
+   "center": "Keskel",
+   "rtlAlign": "Paremalt vasakule",
+   "appLang": "Rakenduse keel",
+   "langSoon": "Varsti",
+   "arFont": "Suura font",
+   "trFont": "Tõlke font",
+   "both": "Mõlemad",
+   "fullMeaning": "TÄIELIK TÄHENDUS",
+   "noTranslation": "Selle keele tõlge lisatakse hiljem.",
+   "done": "Valmis",
+   "notes": "Märkmed",
+   "noNotes": "Märkmeid veel pole",
+   "offlineTitle": "Võrguühenduseta tõlked",
+   "offlineHint": "Sõnade tõlked laaditakse internetist. Laadi need alla, et lugeda ilma internetita.",
+   "offlineDownload": "Laadi alla",
+   "offlineReady": "Alla laaditud · saadaval ilma internetita",
+   "offlineDelete": "Kustuta",
+   "offlineUpdate": "Uuenda",
+   "offlineError": "Allalaadimine ebaõnnestus. Kontrolli internetiühendust.",
+   "langLoading": "Keele laadimine…",
+   "wordsLoading": "Tõlke laadimine…",
+   "wordsOffline": "Internetti pole: sõnade tõlked pole saadaval. Laadi need alla Seadetes.",
+   "ayahOne": "salm",
+   "ayahFew": "salmi",
+   "ayahMany": "salmi",
+   "pluralRule": "en",
+   "contactDev": "Võta arendajaga ühendust",
+   "emailCopied": "E-posti aadress kopeeritud",
+   "downloadSize": "Allalaadimise maht",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Mediina"
+  },
+  "reader": {
+   "note": "Märge",
+   "copy": "Kopeeri",
+   "audio": "Heli",
+   "noteAdded": "Märge lisatud",
+   "noteRemoved": "Märge eemaldatud",
+   "copied": "Salm kopeeritud",
+   "audioSoon": "Heli esitamine",
+   "notReady": "Seda suurat valmistatakse ette",
+   "savedWords": "Salvestatud sõnad",
+   "ayahBg": "Salmi taust",
+   "bg_white": "Valge",
+   "bg_sepia": "Seepia",
+   "bg_grey": "Hall",
+   "bg_night": "Öö",
+   "bg_black": "Must",
+   "allSurahs": "Kõik suurad",
+   "bookmarks": "Järjehoidjad",
+   "wordSaved": "Sõna salvestatud",
+   "saveWord": "Salvesta sõna",
+   "empty": "Siin pole veel midagi",
+   "theme": "Teema",
+   "light": "Hele",
+   "darkMode": "Tume",
+   "auto": "Automaatne",
+   "close": "Sule",
+   "bookmarkAdd": "Salvesta",
+   "unsaveWord": "Võta tagasi",
+   "wordRemoved": "Sõna eemaldati salvestatutest",
+   "readMode": "Lugemisrežiim",
+   "whole": "Järjest",
+   "byPages": "Lehekülgede kaupa",
+   "quranFull": "Kogu Koraan",
+   "translationMode": "Tõlge",
+   "mode": "Režiim",
+   "pages": "Leheküljed",
+   "font": "Font",
+   "reciter": "Retsiteerija",
+   "bismillahTr": "Jumala, Armulise, Halastaja nimel",
+   "all": "Kõik",
+   "ready": "Valmis",
+   "withNotes": "Märkmetega",
+   "juz": "Džuz",
+   "continue": "Jätka lugemist",
+   "startReading": "Alusta lugemist",
+   "bookmarksLow": "Järjehoidjad",
+   "wordsInList": "Sõnad",
+   "readOf": "Loetud",
+   "preparing": "Ettevalmistamisel",
+   "home": "Avaleht",
+   "words": "Sõnad",
+   "subtitle": "Püha Koraani sõnade tähendused",
+   "audioError": "Heli laadimine ebaõnnestus",
+   "aaDownloadQ": "Kas laadida alla selle retsiteerija kõigi salmide heli? See võtab palju ruumi.",
+   "aaDeleteQ": "Kas kustutada selle retsiteerija allalaaditud salmide heli?",
+   "aaError": "Heli allalaadimine ebaõnnestus. Kontrolli ühendust.",
+   "aaOffline": "ilma internetita",
+   "copyWord": "Kopeeri",
+   "copiedShort": "Kopeeritud",
+   "showArExplain": "Araabiakeelne selgitus",
+   "hintWord": "Puuduta sõna",
+   "hintWordSub": "Tõlge ja selgitus",
+   "hintAyah": "Puuduta salmi numbrit",
+   "hintAyahSub": "Järjehoidja, kopeerimine, heli"
+  },
+  "ai_chat": {
+   "left": "Täna on jäänud {n} küsimust",
+   "hint": "Küsi",
+   "choose": "Mida selles salmis selgitada?",
+   "c_tafsir": "Tafsiir",
+   "c_tajwid": "Tadžviid",
+   "q_tajwid": "Analüüsi seda salmi tadžviidi reeglite järgi: millised reeglid esinevad, millistes sõnades ja kuidas neid õigesti lugeda.",
+   "q_explain": "Selgita selle salmi tähendust usaldusväärsete tafsiiride põhjal ja nimeta allikad, millele toetud.",
+   "c_explain": "Selgita salmi",
+   "c_words": "Sõna-sõnalt",
+   "c_context": "Kontekst",
+   "c_surah": "Sellest suurast",
+   "c_themes": "Põhiteemad",
+   "needPremium": "Tehisaru abiline kuulub Premiumi juurde",
+   "subscribe": "Telli",
+   "copy": "Kopeeri",
+   "copied": "Kopeeritud",
+   "error": "Vastust ei õnnestunud saada. Proovi uuesti.",
+   "leftShort": "Jäänud: {n}",
+   "history": "Ajalugu",
+   "backToChat": "Vestlus",
+   "newChat": "Uus vestlus",
+   "noChats": "Salvestatud vestlusi veel pole",
+   "expand": "Täisekraan",
+   "collapse": "Ahenda",
+   "ayahWord": "salm"
+  },
+  "ai_history": {
+   "history": "Ajalugu",
+   "bills": "Kviitungid",
+   "deleteAll": "Kustuta kõik",
+   "deleteAllText": "Kas kustutada kogu päringute ajalugu? Seda ei saa tagasi võtta.",
+   "emptyHistory": "Tehisaru päringuid veel pole",
+   "emptyBills": "Makseid veel pole",
+   "paid": "Makstud",
+   "managePlay": "Halda Google Plays"
+  },
+  "mp3": {
+   "reciters": "Retsiteerijad",
+   "all": "Kõik",
+   "listen": "Kuula suurasid",
+   "nowPlaying": "Praegu esitatakse",
+   "tapToListen": "Suura MP3",
+   "pickSurah": "Vali allpool suura",
+   "notAvailable": "Sellel retsiteerijal puudub",
+   "loading": "Retsiteerijate laadimine…",
+   "loadError": "Retsiteerijate laadimine ebaõnnestus. Kontrolli ühendust.",
+   "playError": "Heli esitamine ebaõnnestus",
+   "retry": "Proovi uuesti",
+   "searchReciter": "Otsi retsiteerijat",
+   "variants": "retsitatsiooni",
+   "shuffle": "Juhuslik",
+   "repeat": "Korda suurat",
+   "download": "Laadi alla",
+   "downloadError": "Suura allalaadimine ebaõnnestus",
+   "deleteDownload": "Kas eemaldada allalaaditud suura sellest telefonist?",
+   "delete": "Eemalda",
+   "cancel": "Tühista",
+   "surahsShort": "suurat",
+   "reciter": "Retsiteerija",
+   "surahs": "Suurad",
+   "downloadAllQ": "Kas laadida alla selle retsiteerija kõik suurad? See võtab palju ruumi.",
+   "deleteAllQ": "Kas kustutada selle retsiteerija allalaaditud suurad?",
+   "size": "Maht",
+   "allSurahsN": "Kõik suurad",
+   "left": "Alla laadida jäänud",
+   "sizeUnknown": "Mahtu ei õnnestunud teada saada",
+   "noNet": "Internetiühendus puudub",
+   "noNetHint": "Ilma internetita on saadaval ainult allalaaditud suurad",
+   "more": "Veel"
+  },
+  "premium": {
+   "title": "Premium koos tehisaru abilisega",
+   "perDay": "Küsimusi päevas",
+   "period": "PERIOOD",
+   "p_day": "Päev",
+   "p_week": "Nädal",
+   "p_2weeks": "2 nädalat",
+   "p_month": "Kuu",
+   "p_6months": "6 kuud",
+   "p_year": "Aasta",
+   "per_week": "nädalas",
+   "per_month": "kuus",
+   "per_6months": "6 kuu kohta",
+   "per_year": "aastas",
+   "total": "Kokku {n} küsimust · {p} 100 küsimuse kohta",
+   "buy": "Hangi hinnaga {p}",
+   "renew": "Pikeneb automaatselt. Tühista igal ajal Google Plays.",
+   "pending": "Makset töödeldakse. Premium lülitub sisse automaatselt.",
+   "notDone": "Ost jäi lõpetamata",
+   "forAccount": "Premium seotakse kontoga:",
+   "transferTitle": "Tellimus on teisel kontol",
+   "transferText": "See tellimus on makstud, kuid seotud rakenduse teise kontoga. Kas viia Premium üle praegusele kontole? Teisel kontol lülitatakse tehisaru abiline välja.",
+   "transferYes": "Vii üle",
+   "transferNo": "Tühista",
+   "linkHere": "Seo selle kontoga",
+   "subscribed": "Tellitud",
+   "alreadyOwned": "Sul on see pakett juba olemas"
+  },
+  "profile": {
+   "signIn": "Logi sisse",
+   "profile": "Profiil",
+   "guestTitle": "Sa pole sisse logitud",
+   "guestText": "Logi sisse, et hoida järjehoidjaid ja sõnu pilves ning avada Premium koos tehisaruga",
+   "localOnly": "Praegu salvestatakse kõik ainult sellesse telefoni",
+   "linked": "Google'i konto ühendatud",
+   "ofAyahs": "Koraani {n} salmist",
+   "surahsDone": "Terveid suurasid: {n}",
+   "ayahsRead": "salmi loetud",
+   "premText": "Tulekul",
+   "aiTitle": "Tehisaru abiline",
+   "aiSub": "Selgitused ja vastused salmide ja sõnade kohta",
+   "aiSoon": "Varsti saadaval",
+   "cancelSub": "Tühista tellimus",
+   "deleteProfile": "Kustuta profiil",
+   "deleteQ": "Kas kustutada profiil?",
+   "deleteText": "Sinu konto ja kõik selle andmed (järjehoidjad, salvestatud sõnad, lugemise edenemine ja tehisaru ajalugu) kustutatakse serverist ja sellest telefonist. Seda ei saa tagasi võtta.\n\nSinu Google Play tellimust see ei tühista.",
+   "cancelSubQ": "Kas tühistada tellimus?",
+   "cancelSubText": "Avaneb Google Play, kus saad tellimuse tühistada. Premium ja tehisaru abiline töötavad makstud perioodi lõpuni.",
+   "keepSub": "Jäta alles",
+   "toCancel": "Jah, tühista",
+   "cancel": "Tagasi",
+   "delete": "Kustuta",
+   "signOut": "Logi välja",
+   "subBlockTitle": "Tühista kõigepealt tellimus",
+   "subBlockText": "Sul on Premiumi tellimus, mis pikeneb automaatselt. Konto kustutamine seda ei tühista: Google Play jätkaks tasu võtmist. Tühista tellimus Google Plays, seejärel saad konto kustutada.",
+   "delWillTitle": "Kustutatakse jäädavalt:",
+   "delBookmarks": "Järjehoidjad",
+   "delWords": "Salvestatud sõnad",
+   "delProgress": "Lugemise edenemine",
+   "delAiHistory": "Tehisaru ajalugu",
+   "delSubNote": "Sinu Google Play tellimust see ei tühista.",
+   "subNextTitle": "Mis edasi saab:",
+   "subOpensPlay": "Avaneb Google Play",
+   "subWorksUntil": "Premium töötab perioodi lõpuni",
+   "subNoCharges": "Uusi tasusid ei võeta"
+  },
+  "onboarding": {
+   "lang": "KEEL",
+   "syncTitle": "Logi sisse ja midagi ei lähe kaduma",
+   "syncText": "Järjehoidjad ja sõnad pilves, lugemiskoht kõigis seadmetes",
+   "premTitle": "Premium koos tehisaruga",
+   "premText": "Saadaval pärast sisselogimist",
+   "google": "Logi sisse Google'iga",
+   "skip": "Jäta vahele",
+   "terms": "Jätkates nõustud Tingimuste ja Privaatsuspoliitikaga",
+   "soon": "Google'iga sisselogimine tuleb varsti",
+   "netError": "Internetti pole. Keelt ei laaditud alla. Loo ühendus ja proovi uuesti",
+   "retry": "Proovi uuesti",
+   "loading": "Keele laadimine…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Keelefaili ei leitud GitHubist (404). Kontrolli konto nime, kas hoidla on avalik ja kas failid asuvad selle juurkaustas",
+   "failed": "Sisselogimine ebaõnnestus. Proovi uuesti"
+  },
+  "legal": {
+   "terms": "Tingimused",
+   "privacy": "Privaatsus",
+   "offline": "Laadimine ebaõnnestus. Kontrolli internetiühendust ja proovi uuesti."
+  },
+  "recite": {
+   "mode_voice": "Peast",
+   "voiceTap": "Puuduta ja retsiteeri",
+   "voiceListening": "Kuulan",
+   "voiceLoading": "Mudeli laadimine…",
+   "voiceNoStt": "Kõnetuvastus pole saadaval. Laadi allpool mudel alla.",
+   "voiceNoArabic": "Araabiakeelne häälsisestus pole paigaldatud. Laadi allpool mudel alla.",
+   "voiceMic": "Mikrofonile puudub juurdepääs. Luba see telefoni seadetes.",
+   "voiceLoad": "Tuvastuse käivitamine ebaõnnestus. Proovi uuesti.",
+   "voiceUseSystem": "Kasuta süsteemi tuvastust",
+   "voiceErr": "Viga",
+   "voiceDone": "Valmis",
+   "tileErr": "vead",
+   "tileTime": "aeg",
+   "tileHints": "vihjed",
+   "repeat": "Korda",
+   "asrLog": "Tuvastuse logi",
+   "asrCopy": "Kopeeri",
+   "modelTitle": "Retsiteerimise täpne tuvastus",
+   "modelSub": "Koraani mudel, 60 MB. Töötab ilma internetita",
+   "modelDownload": "Laadi alla",
+   "modelCancel": "Tühista",
+   "modelDelete": "Kustuta",
+   "modelReady": "Mudel paigaldatud",
+   "modelError": "Allalaadimine ebaõnnestus. Kontrolli ühendust",
+   "surahOf": "Suura {n} / {t}",
+   "pageOf": "Lehekülg {p} / {n}",
+   "voiceNoNet": "Internetti pole. Laadi Koraani mudel alla Seadetes: see töötab ilma internetita.",
+   "reciteClose": "Sule",
+   "hint_read": "Retsiteeri valjult",
+   "hint_readSub": "Tekst on peidetud. Sõnad ilmuvad siis, kui sa neid retsiteerid.",
+   "hint_hint": "Puuduta salmi numbrit",
+   "hint_hintSub": "Vihje: järgmist sõna näidatakse hetkeks.",
+   "hint_err": "Viga: salm uuesti",
+   "hint_errSub": "Salm peidetakse uuesti. Retsiteeri see algusest.",
+   "hint_start": "Alusta"
+  },
+  "rate": {
+   "title": "Hinda rakendust 114",
+   "cancel": "Tühista"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

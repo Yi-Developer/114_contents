@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "sw",
+ "groups": {
+  "app": {
+   "subtitle": "114 · NENO KWA NENO",
+   "search": "Tafuta sura…",
+   "prev": "‹  Iliyotangulia",
+   "next": "Inayofuata  ›",
+   "surah": "SURA",
+   "meaning": "Maana",
+   "ayahs": "Aya",
+   "ayah": "Aya",
+   "settings": "Mipangilio",
+   "display": "Mwonekano",
+   "showTranslation": "Onyesha tafsiri",
+   "showTranslit": "Onyesha matamshi",
+   "arFontSize": "Ukubwa wa herufi za Kiarabu",
+   "trFontSize": "Ukubwa wa herufi za tafsiri",
+   "translitSize": "Ukubwa wa matamshi",
+   "sidebarColor": "Rangi ya ukurasa wa sura",
+   "parchment": "Ngozi",
+   "white": "Nyeupe",
+   "dark": "Nyeusi",
+   "wordAlign": "Mpangilio wa maneno",
+   "center": "Katikati",
+   "rtlAlign": "Kulia kwenda kushoto",
+   "appLang": "Lugha ya programu",
+   "langSoon": "Hivi karibuni",
+   "arFont": "Herufi za sura",
+   "trFont": "Herufi za tafsiri",
+   "both": "Zote mbili",
+   "fullMeaning": "MAANA KAMILI",
+   "noTranslation": "Tafsiri ya lugha hii itaongezwa baadaye.",
+   "done": "Tayari",
+   "notes": "Maelezo",
+   "noNotes": "Bado hakuna maelezo",
+   "offlineTitle": "Tafsiri za nje ya mtandao",
+   "offlineHint": "Tafsiri za maneno hupakiwa kutoka mtandaoni. Zipakue ili usome bila mtandao.",
+   "offlineDownload": "Pakua",
+   "offlineReady": "Imepakuliwa · inapatikana bila mtandao",
+   "offlineDelete": "Futa",
+   "offlineUpdate": "Sasisha",
+   "offlineError": "Upakuaji umeshindwa. Angalia muunganisho wako wa intaneti.",
+   "langLoading": "Lugha inapakiwa…",
+   "wordsLoading": "Tafsiri inapakiwa…",
+   "wordsOffline": "Hakuna intaneti: tafsiri za maneno hazipatikani. Zipakue kwenye Mipangilio.",
+   "ayahOne": "aya",
+   "ayahFew": "aya",
+   "ayahMany": "aya",
+   "pluralRule": "none",
+   "contactDev": "Wasiliana na msanidi",
+   "emailCopied": "Barua pepe imenakiliwa",
+   "downloadSize": "Ukubwa wa upakuaji",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makka",
+   "Мединская": "Madina"
+  },
+  "reader": {
+   "note": "Maelezo",
+   "copy": "Nakili",
+   "audio": "Sauti",
+   "noteAdded": "Maelezo yameongezwa",
+   "noteRemoved": "Maelezo yameondolewa",
+   "copied": "Aya imenakiliwa",
+   "audioSoon": "Sauti inachezwa",
+   "notReady": "Sura hii inaandaliwa",
+   "savedWords": "Maneno yaliyohifadhiwa",
+   "ayahBg": "Mandharinyuma ya aya",
+   "bg_white": "Nyeupe",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Kijivu",
+   "bg_night": "Usiku",
+   "bg_black": "Nyeusi",
+   "allSurahs": "Sura zote",
+   "bookmarks": "Alamisho",
+   "wordSaved": "Neno limehifadhiwa",
+   "saveWord": "Hifadhi neno",
+   "empty": "Bado hakuna kitu hapa",
+   "theme": "Mandhari",
+   "light": "Angavu",
+   "darkMode": "Nyeusi",
+   "auto": "Otomatiki",
+   "close": "Funga",
+   "bookmarkAdd": "Hifadhi",
+   "unsaveWord": "Tendua",
+   "wordRemoved": "Neno limeondolewa kwenye yaliyohifadhiwa",
+   "readMode": "Hali ya kusoma",
+   "whole": "Mfululizo",
+   "byPages": "Kwa kurasa",
+   "quranFull": "Kurani nzima",
+   "translationMode": "Tafsiri",
+   "mode": "Hali",
+   "pages": "Kurasa",
+   "font": "Herufi",
+   "reciter": "Msomaji",
+   "bismillahTr": "Kwa jina la Mwenyezi Mungu, Mwingi wa Rehema, Mwenye Kurehemu",
+   "all": "Zote",
+   "ready": "Tayari",
+   "withNotes": "Zenye maelezo",
+   "juz": "Juzuu",
+   "continue": "Endelea kusoma",
+   "startReading": "Anza kusoma",
+   "bookmarksLow": "Alamisho",
+   "wordsInList": "Maneno",
+   "readOf": "Zimesomwa",
+   "preparing": "Inaandaliwa",
+   "home": "Mwanzo",
+   "words": "Maneno",
+   "subtitle": "Maana za maneno ya Kurani Tukufu",
+   "audioError": "Imeshindwa kupakia sauti",
+   "aaDownloadQ": "Pakua sauti ya aya zote za msomaji huyu? Inachukua nafasi kubwa.",
+   "aaDeleteQ": "Futa sauti ya aya iliyopakuliwa ya msomaji huyu?",
+   "aaError": "Imeshindwa kupakua sauti. Angalia muunganisho wako.",
+   "aaOffline": "nje ya mtandao",
+   "copyWord": "Nakili",
+   "copiedShort": "Imenakiliwa",
+   "showArExplain": "Maelezo ya Kiarabu",
+   "hintWord": "Gusa neno",
+   "hintWordSub": "Tafsiri na maelezo",
+   "hintAyah": "Gusa namba ya aya",
+   "hintAyahSub": "Alamisho, nakili, sauti"
+  },
+  "ai_chat": {
+   "left": "Maswali {n} yamebaki leo",
+   "hint": "Uliza",
+   "choose": "Nieleze nini katika aya hii?",
+   "c_tafsir": "Tafsiri",
+   "c_tajwid": "Tajwidi",
+   "q_tajwid": "Chambua aya hii kwa kanuni za tajwidi: ni kanuni zipi zinajitokeza, katika maneno yapi, na jinsi ya kuzisoma kwa usahihi.",
+   "q_explain": "Eleza maana ya aya hii kwa kutegemea tafsiri zinazoaminika na utaje vyanzo unavyovitegemea.",
+   "c_explain": "Eleza aya",
+   "c_words": "Neno kwa neno",
+   "c_context": "Muktadha",
+   "c_surah": "Kuhusu sura hii",
+   "c_themes": "Mada kuu",
+   "needPremium": "Msaidizi wa AI ni sehemu ya Premium",
+   "subscribe": "Jisajili",
+   "copy": "Nakili",
+   "copied": "Imenakiliwa",
+   "error": "Imeshindwa kupata jibu. Tafadhali jaribu tena.",
+   "leftShort": "Yamebaki: {n}",
+   "history": "Historia",
+   "backToChat": "Gumzo",
+   "newChat": "Gumzo jipya",
+   "noChats": "Bado hakuna gumzo zilizohifadhiwa",
+   "expand": "Skrini nzima",
+   "collapse": "Kunja",
+   "ayahWord": "aya"
+  },
+  "ai_history": {
+   "history": "Historia",
+   "bills": "Stakabadhi",
+   "deleteAll": "Futa zote",
+   "deleteAllText": "Futa historia yote ya maombi? Hili haliwezi kutenduliwa.",
+   "emptyHistory": "Bado hakuna maombi ya AI",
+   "emptyBills": "Bado hakuna malipo",
+   "paid": "Imelipwa",
+   "managePlay": "Dhibiti kwenye Google Play"
+  },
+  "mp3": {
+   "reciters": "Wasomaji",
+   "all": "Zote",
+   "listen": "Sikiliza sura",
+   "nowPlaying": "Inachezwa sasa",
+   "tapToListen": "MP3 ya sura",
+   "pickSurah": "Chagua sura hapa chini",
+   "notAvailable": "Haipo kwa msomaji huyu",
+   "loading": "Wasomaji wanapakiwa…",
+   "loadError": "Imeshindwa kupakia wasomaji. Angalia muunganisho wako.",
+   "playError": "Imeshindwa kucheza sauti",
+   "retry": "Jaribu tena",
+   "searchReciter": "Tafuta msomaji",
+   "variants": "visomo",
+   "shuffle": "Changanya",
+   "repeat": "Rudia sura",
+   "download": "Pakua",
+   "downloadError": "Imeshindwa kupakua sura",
+   "deleteDownload": "Ondoa sura iliyopakuliwa kwenye simu hii?",
+   "delete": "Ondoa",
+   "cancel": "Ghairi",
+   "surahsShort": "sura",
+   "reciter": "Msomaji",
+   "surahs": "Sura",
+   "downloadAllQ": "Pakua sura zote za msomaji huyu? Inachukua nafasi kubwa.",
+   "deleteAllQ": "Futa sura zilizopakuliwa za msomaji huyu?",
+   "size": "Ukubwa",
+   "allSurahsN": "Sura zote",
+   "left": "Zimebaki kupakuliwa",
+   "sizeUnknown": "Imeshindwa kupata ukubwa",
+   "noNet": "Hakuna muunganisho wa intaneti",
+   "noNetHint": "Bila mtandao ni sura zilizopakuliwa tu zinazopatikana",
+   "more": "Zaidi"
+  },
+  "premium": {
+   "title": "Premium yenye msaidizi wa AI",
+   "perDay": "Maswali kwa siku",
+   "period": "KIPINDI",
+   "p_day": "Siku",
+   "p_week": "Wiki",
+   "p_2weeks": "Wiki 2",
+   "p_month": "Mwezi",
+   "p_6months": "Miezi 6",
+   "p_year": "Mwaka",
+   "per_week": "kwa wiki",
+   "per_month": "kwa mwezi",
+   "per_6months": "kwa miezi 6",
+   "per_year": "kwa mwaka",
+   "total": "Jumla ya maswali {n} · {p} kwa maswali 100",
+   "buy": "Pata kwa {p}",
+   "renew": "Husasishwa kiotomatiki. Ghairi wakati wowote kwenye Google Play.",
+   "pending": "Malipo yanashughulikiwa. Premium itawashwa kiotomatiki.",
+   "notDone": "Ununuzi haujakamilika",
+   "forAccount": "Premium itaunganishwa na akaunti:",
+   "transferTitle": "Usajili uko kwenye akaunti nyingine",
+   "transferText": "Usajili huu umelipiwa lakini umeunganishwa na akaunti nyingine ya programu. Hamisha Premium kwenye akaunti ya sasa? Msaidizi wa AI atazimwa kwenye akaunti nyingine.",
+   "transferYes": "Hamisha",
+   "transferNo": "Ghairi",
+   "linkHere": "Unganisha na akaunti hii",
+   "subscribed": "Umejisajili",
+   "alreadyOwned": "Tayari una mpango huu"
+  },
+  "profile": {
+   "signIn": "Ingia",
+   "profile": "Wasifu",
+   "guestTitle": "Hujaingia",
+   "guestText": "Ingia ili kuhifadhi alamisho na maneno kwenye wingu na kufungua Premium yenye AI",
+   "localOnly": "Kwa sasa kila kitu kinahifadhiwa kwenye simu hii tu",
+   "linked": "Akaunti ya Google imeunganishwa",
+   "ofAyahs": "kati ya aya {n} za Kurani",
+   "surahsDone": "Sura kamili: {n}",
+   "ayahsRead": "aya zimesomwa",
+   "premText": "Inakuja hivi karibuni",
+   "aiTitle": "Msaidizi wa AI",
+   "aiSub": "Maelezo na majibu kuhusu aya na maneno",
+   "aiSoon": "Itapatikana hivi karibuni",
+   "cancelSub": "Ghairi usajili",
+   "deleteProfile": "Futa wasifu",
+   "deleteQ": "Futa wasifu?",
+   "deleteText": "Akaunti yako na data zake zote (alamisho, maneno yaliyohifadhiwa, maendeleo ya kusoma na historia ya AI) zitafutwa kwenye seva na kwenye simu hii. Hili haliwezi kutenduliwa.\n\nUsajili wako wa Google Play haughairiwi kwa hili.",
+   "cancelSubQ": "Ghairi usajili?",
+   "cancelSubText": "Google Play itafunguka, ambapo unaweza kughairi usajili. Premium na msaidizi wa AI vitafanya kazi hadi mwisho wa kipindi kilicholipiwa.",
+   "keepSub": "Bakiza",
+   "toCancel": "Ndiyo, ghairi",
+   "cancel": "Rudi",
+   "delete": "Futa",
+   "signOut": "Ondoka",
+   "subBlockTitle": "Ghairi usajili wako kwanza",
+   "subBlockText": "Una usajili wa Premium unaosasishwa kiotomatiki. Kufuta akaunti yako hakuughairi: Google Play itaendelea kukutoza. Ghairi usajili kwenye Google Play, kisha unaweza kufuta akaunti yako.",
+   "delWillTitle": "Zitafutwa milele:",
+   "delBookmarks": "Alamisho",
+   "delWords": "Maneno yaliyohifadhiwa",
+   "delProgress": "Maendeleo ya kusoma",
+   "delAiHistory": "Historia ya AI",
+   "delSubNote": "Usajili wako wa Google Play haughairiwi kwa hili.",
+   "subNextTitle": "Kitakachofuata:",
+   "subOpensPlay": "Google Play itafunguka",
+   "subWorksUntil": "Premium inafanya kazi hadi kipindi kiishe",
+   "subNoCharges": "Hakuna makato mapya"
+  },
+  "onboarding": {
+   "lang": "LUGHA",
+   "syncTitle": "Ingia na uhifadhi kila kitu",
+   "syncText": "Alamisho na maneno kwenye wingu, mahali pa kusoma kwenye kila kifaa",
+   "premTitle": "Premium yenye AI",
+   "premText": "Inapatikana baada ya kuingia",
+   "google": "Ingia kwa Google",
+   "skip": "Ruka",
+   "terms": "Kwa kuendelea unakubali Masharti na Sera ya Faragha",
+   "soon": "Kuingia kwa Google kunakuja hivi karibuni",
+   "netError": "Hakuna intaneti. Lugha haikupakuliwa. Unganisha kisha ujaribu tena",
+   "retry": "Jaribu tena",
+   "loading": "Lugha inapakiwa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Faili la lugha halikupatikana kwenye GitHub (404). Angalia jina la akaunti, kwamba hazina ni ya umma na kwamba faili ziko kwenye mzizi wake",
+   "failed": "Kuingia kumeshindwa. Tafadhali jaribu tena"
+  },
+  "legal": {
+   "terms": "Masharti",
+   "privacy": "Faragha",
+   "offline": "Imeshindwa kupakia. Angalia muunganisho wako wa intaneti kisha ujaribu tena."
+  },
+  "recite": {
+   "mode_voice": "Soma kwa moyo",
+   "voiceTap": "Gusa kisha usome",
+   "voiceListening": "Ninasikiliza",
+   "voiceLoading": "Modeli inapakiwa…",
+   "voiceNoStt": "Utambuzi wa sauti haupatikani. Pakua modeli hapa chini.",
+   "voiceNoArabic": "Uingizaji wa sauti wa Kiarabu haujasakinishwa. Pakua modeli hapa chini.",
+   "voiceMic": "Hakuna ruhusa ya maikrofoni. Iruhusu kwenye mipangilio ya simu.",
+   "voiceLoad": "Imeshindwa kuanza utambuzi. Tafadhali jaribu tena.",
+   "voiceUseSystem": "Tumia utambuzi wa mfumo",
+   "voiceErr": "Kosa",
+   "voiceDone": "Tayari",
+   "tileErr": "makosa",
+   "tileTime": "muda",
+   "tileHints": "vidokezo",
+   "repeat": "Rudia",
+   "asrLog": "Kumbukumbu ya utambuzi",
+   "asrCopy": "Nakili",
+   "modelTitle": "Utambuzi sahihi wa kisomo",
+   "modelSub": "Modeli ya Kurani, MB 60. Inafanya kazi bila mtandao",
+   "modelDownload": "Pakua",
+   "modelCancel": "Ghairi",
+   "modelDelete": "Futa",
+   "modelReady": "Modeli imesakinishwa",
+   "modelError": "Upakuaji umeshindwa. Angalia muunganisho wako",
+   "surahOf": "Sura {n} kati ya {t}",
+   "pageOf": "Ukurasa {p} kati ya {n}",
+   "voiceNoNet": "Hakuna intaneti. Pakua modeli ya Kurani kwenye Mipangilio: inafanya kazi bila mtandao.",
+   "reciteClose": "Funga",
+   "hint_read": "Soma kwa sauti",
+   "hint_readSub": "Maandishi yamefichwa. Maneno hujitokeza unapoyasoma.",
+   "hint_hint": "Gusa namba ya aya",
+   "hint_hintSub": "Kidokezo: neno linalofuata huonekana kwa muda mfupi.",
+   "hint_err": "Kosa: aya tena",
+   "hint_errSub": "Aya inafichwa tena. Isome tangu mwanzo.",
+   "hint_start": "Anza"
+  },
+  "rate": {
+   "title": "Kadiria programu ya 114",
+   "cancel": "Ghairi"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "tpi",
+ "groups": {
+  "app": {
+   "subtitle": "114 · WAN WAN TOKTOK",
+   "search": "Painim sura…",
+   "prev": "‹  Bipo",
+   "next": "Neks  ›",
+   "surah": "SURA",
+   "meaning": "Mining",
+   "ayahs": "Ol ves",
+   "ayah": "Ves",
+   "settings": "Ol seting",
+   "display": "Lukluk",
+   "showTranslation": "Soim tanim tok",
+   "showTranslit": "Soim rait bilong kolim",
+   "arFontSize": "Sais bilong rait Arab",
+   "trFontSize": "Sais bilong rait bilong tanim tok",
+   "translitSize": "Sais bilong rait bilong kolim",
+   "sidebarColor": "Kala bilong pes bilong sura",
+   "parchment": "Skin pepa",
+   "white": "Waitpela",
+   "dark": "Tudak",
+   "wordAlign": "Lain bilong ol toktok",
+   "center": "Namel",
+   "rtlAlign": "Han sut i go long han kais",
+   "appLang": "Tok ples bilong app",
+   "langSoon": "Klostu nau",
+   "arFont": "Font bilong sura",
+   "trFont": "Font bilong tanim tok",
+   "both": "Tupela wantaim",
+   "fullMeaning": "MINING OLGETA",
+   "noTranslation": "Tanim tok bilong dispela tok ples bai kam bihain.",
+   "done": "Pinis",
+   "notes": "Ol nota",
+   "noNotes": "I no gat nota yet",
+   "offlineTitle": "Tanim tok i no nidim intanet",
+   "offlineHint": "Tanim tok bilong ol toktok i kam long intanet. Daunlodim ol bilong ritim taim i no gat intanet.",
+   "offlineDownload": "Daunlodim",
+   "offlineReady": "Daunlot pinis · i stap taim i no gat intanet",
+   "offlineDelete": "Rausim",
+   "offlineUpdate": "Nupela vesen",
+   "offlineError": "Daunlot i no wok. Sekim intanet bilong yu.",
+   "langLoading": "Tok ples i lod i stap…",
+   "wordsLoading": "Tanim tok i lod i stap…",
+   "wordsOffline": "I no gat intanet: tanim tok bilong ol toktok i no stap. Daunlodim ol long Ol seting.",
+   "ayahOne": "ves",
+   "ayahFew": "ves",
+   "ayahMany": "ves",
+   "pluralRule": "none",
+   "contactDev": "Toktok wantaim man i wokim app",
+   "emailCopied": "Email adres i kopi pinis",
+   "downloadSize": "Sais bilong daunlot",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Meka",
+   "Мединская": "Medina"
+  },
+  "reader": {
+   "note": "Nota",
+   "copy": "Kopi",
+   "audio": "Nek",
+   "noteAdded": "Nota i go insait pinis",
+   "noteRemoved": "Nota i raus pinis",
+   "copied": "Ves i kopi pinis",
+   "audioSoon": "Nek i pilai i stap",
+   "notReady": "Ol i redim dispela sura yet",
+   "savedWords": "Ol toktok yu seivim",
+   "ayahBg": "Baksait bilong ves",
+   "bg_white": "Waitpela",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Gre",
+   "bg_night": "Nait",
+   "bg_black": "Blakpela",
+   "allSurahs": "Olgeta sura",
+   "bookmarks": "Ol mak bilong pes",
+   "wordSaved": "Toktok i seiv pinis",
+   "saveWord": "Seivim toktok",
+   "empty": "I no gat samting long hia yet",
+   "theme": "Kala stail",
+   "light": "Lait",
+   "darkMode": "Tudak",
+   "auto": "Em yet",
+   "close": "Pasim",
+   "bookmarkAdd": "Seivim",
+   "unsaveWord": "Stretim bek",
+   "wordRemoved": "Toktok i raus long ol yu seivim",
+   "readMode": "Rot bilong ritim",
+   "whole": "I go yet",
+   "byPages": "Wan wan pes",
+   "quranFull": "Koran olgeta",
+   "translationMode": "Tanim tok",
+   "mode": "Rot",
+   "pages": "Ol pes",
+   "font": "Font",
+   "reciter": "Man bilong ritim",
+   "bismillahTr": "Long nem bilong Allah, Man bilong Marimari, Man bilong Sori",
+   "all": "Olgeta",
+   "ready": "Redi",
+   "withNotes": "I gat nota",
+   "juz": "Juz",
+   "continue": "Ritim i go yet",
+   "startReading": "Stat long ritim",
+   "bookmarksLow": "Ol mak bilong pes",
+   "wordsInList": "Ol toktok",
+   "readOf": "Ritim pinis",
+   "preparing": "Ol i redim yet",
+   "home": "Hom",
+   "words": "Ol toktok",
+   "subtitle": "Mining bilong ol toktok bilong Holi Koran",
+   "audioError": "Nek i no inap lod",
+   "aaDownloadQ": "Daunlodim nek bilong olgeta ves bilong dispela man bilong ritim? Em i kisim bikpela spes.",
+   "aaDeleteQ": "Rausim nek bilong ol ves yu daunlodim bilong dispela man bilong ritim?",
+   "aaError": "Nek i no inap daunlot. Sekim intanet bilong yu.",
+   "aaOffline": "i no gat intanet",
+   "copyWord": "Kopi",
+   "copiedShort": "Kopi pinis",
+   "showArExplain": "Tok klia long tok Arab",
+   "hintWord": "Presim wanpela toktok",
+   "hintWordSub": "Tanim tok na tok klia",
+   "hintAyah": "Presim namba bilong ves",
+   "hintAyahSub": "Mak, kopi, nek"
+  },
+  "ai_chat": {
+   "left": "{n} askim i stap yet tude",
+   "hint": "Askim",
+   "choose": "Mi mas tok klia long wanem samting long dispela ves?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Skelim dispela ves long ol lo bilong tajwid: wanem ol lo i stap, long wanem ol toktok, na olsem wanem long ritim stret.",
+   "q_explain": "Tok klia long mining bilong dispela ves long ol tafsir yumi ken bilipim, na kolim ol as bilong tok yu yusim.",
+   "c_explain": "Tok klia long ves",
+   "c_words": "Wan wan toktok",
+   "c_context": "Stori i raunim",
+   "c_surah": "Long dispela sura",
+   "c_themes": "Ol bikpela het tok",
+   "needPremium": "Helpim bilong AI em i hap bilong Premium",
+   "subscribe": "Putim nem",
+   "copy": "Kopi",
+   "copied": "Kopi pinis",
+   "error": "I no kisim bekim. Plis traim gen.",
+   "leftShort": "I stap yet: {n}",
+   "history": "Stori bilong bipo",
+   "backToChat": "Toktok",
+   "newChat": "Nupela toktok",
+   "noChats": "I no gat toktok yu seivim yet",
+   "expand": "Skrin olgeta",
+   "collapse": "Liklikim",
+   "ayahWord": "ves"
+  },
+  "ai_history": {
+   "history": "Stori bilong bipo",
+   "bills": "Ol risit",
+   "deleteAll": "Rausim olgeta",
+   "deleteAllText": "Rausim olgeta stori bilong ol askim? Yu no inap kisim bek.",
+   "emptyHistory": "I no gat askim bilong AI yet",
+   "emptyBills": "I no gat pe yet",
+   "paid": "Baim pinis",
+   "managePlay": "Bosim long Google Play"
+  },
+  "mp3": {
+   "reciters": "Ol man bilong ritim",
+   "all": "Olgeta",
+   "listen": "Harim ol sura",
+   "nowPlaying": "I pilai nau",
+   "tapToListen": "MP3 bilong sura",
+   "pickSurah": "Makim wanpela sura daunbilo",
+   "notAvailable": "Dispela man bilong ritim i no gat",
+   "loading": "Ol man bilong ritim i lod i stap…",
+   "loadError": "Ol man bilong ritim i no inap lod. Sekim intanet bilong yu.",
+   "playError": "Nek i no inap pilai",
+   "retry": "Traim gen",
+   "searchReciter": "Painim man bilong ritim",
+   "variants": "pasin bilong ritim",
+   "shuffle": "Miksim",
+   "repeat": "Pilai sura gen",
+   "download": "Daunlodim",
+   "downloadError": "Sura i no inap daunlot",
+   "deleteDownload": "Rausim sura yu daunlodim long dispela fon?",
+   "delete": "Rausim",
+   "cancel": "Lusim",
+   "surahsShort": "sura",
+   "reciter": "Man bilong ritim",
+   "surahs": "Ol sura",
+   "downloadAllQ": "Daunlodim olgeta sura bilong dispela man bilong ritim? Em i kisim bikpela spes.",
+   "deleteAllQ": "Rausim ol sura yu daunlodim bilong dispela man bilong ritim?",
+   "size": "Sais",
+   "allSurahsN": "Olgeta sura",
+   "left": "I stap yet bilong daunlot",
+   "sizeUnknown": "I no inap save long sais",
+   "noNet": "I no gat intanet",
+   "noNetHint": "Taim i no gat intanet, ol sura yu daunlodim tasol i stap",
+   "more": "Sampela moa"
+  },
+  "premium": {
+   "title": "Premium wantaim helpim bilong AI",
+   "perDay": "Ol askim long wanpela de",
+   "period": "TAIM",
+   "p_day": "De",
+   "p_week": "Wik",
+   "p_2weeks": "2 wik",
+   "p_month": "Mun",
+   "p_6months": "6 mun",
+   "p_year": "Yia",
+   "per_week": "long wanpela wik",
+   "per_month": "long wanpela mun",
+   "per_6months": "long 6 mun",
+   "per_year": "long wanpela yia",
+   "total": "{n} askim olgeta · {p} long 100 askim",
+   "buy": "Kisim long {p}",
+   "renew": "Em yet i kamap nupela. Yu ken pasim long wanem taim long Google Play.",
+   "pending": "Pe i wok i stap. Premium bai op em yet.",
+   "notDone": "Baim i no pinis",
+   "forAccount": "Premium bai pas wantaim akaun:",
+   "transferTitle": "Sabskripsen i stap long narapela akaun",
+   "transferText": "Dispela sabskripsen yu baim pinis, tasol em i pas wantaim narapela akaun bilong app. Surikim Premium i go long akaun bilong nau? Helpim bilong AI bai pas long narapela akaun.",
+   "transferYes": "Surikim",
+   "transferNo": "Lusim",
+   "linkHere": "Pasim wantaim dispela akaun",
+   "subscribed": "Putim nem pinis",
+   "alreadyOwned": "Yu gat dispela plen pinis"
+  },
+  "profile": {
+   "signIn": "Go insait",
+   "profile": "Profail",
+   "guestTitle": "Yu no go insait yet",
+   "guestText": "Go insait bilong holim ol mak na ol toktok long klaut na opim Premium wantaim AI",
+   "localOnly": "Long nau olgeta samting i stap long dispela fon tasol",
+   "linked": "Google akaun i pas pinis",
+   "ofAyahs": "long {n} ves bilong Koran",
+   "surahsDone": "Ol sura i pinis olgeta: {n}",
+   "ayahsRead": "ol ves yu ritim pinis",
+   "premText": "Bai kam klostu nau",
+   "aiTitle": "Helpim bilong AI",
+   "aiSub": "Tok klia na bekim long ol ves na ol toktok",
+   "aiSoon": "Bai i stap klostu nau",
+   "cancelSub": "Pasim sabskripsen",
+   "deleteProfile": "Rausim profail",
+   "deleteQ": "Rausim profail?",
+   "deleteText": "Akaun bilong yu na olgeta data bilong en (ol mak, ol toktok yu seivim, wokabaut bilong ritim na stori bilong AI) bai raus long seva na long dispela fon. Yu no inap kisim bek.\n\nDispela i no pasim sabskripsen bilong yu long Google Play.",
+   "cancelSubQ": "Pasim sabskripsen?",
+   "cancelSubText": "Google Play bai op, na long hap yu ken pasim sabskripsen. Premium na helpim bilong AI bai wok i go inap long pinis bilong taim yu baim.",
+   "keepSub": "Holim",
+   "toCancel": "Yes, pasim",
+   "cancel": "Go bek",
+   "delete": "Rausim",
+   "signOut": "Go ausait",
+   "subBlockTitle": "Pasim sabskripsen bilong yu pastaim",
+   "subBlockText": "Yu gat Premium sabskripsen i save kamap nupela em yet. Taim yu rausim akaun, dispela i no pasim sabskripsen: Google Play bai kisim mani long yu yet. Pasim sabskripsen long Google Play, bihain yu ken rausim akaun bilong yu.",
+   "delWillTitle": "Bai raus olgeta:",
+   "delBookmarks": "Ol mak bilong pes",
+   "delWords": "Ol toktok yu seivim",
+   "delProgress": "Wokabaut bilong ritim",
+   "delAiHistory": "Stori bilong AI",
+   "delSubNote": "Dispela i no pasim sabskripsen bilong yu long Google Play.",
+   "subNextTitle": "Wanem samting bai kamap bihain:",
+   "subOpensPlay": "Google Play bai op",
+   "subWorksUntil": "Premium i wok inap taim i pinis",
+   "subNoCharges": "I no gat nupela pe"
+  },
+  "onboarding": {
+   "lang": "TOK PLES",
+   "syncTitle": "Go insait na holim olgeta samting",
+   "syncText": "Ol mak na ol toktok long klaut, ples yu ritim long olgeta masin",
+   "premTitle": "Premium wantaim AI",
+   "premText": "I stap bihain long yu go insait",
+   "google": "Go insait wantaim Google",
+   "skip": "Kalapim",
+   "terms": "Taim yu go yet, yu orait long Ol Lo na Lo bilong Tok Hait",
+   "soon": "Go insait wantaim Google bai kam klostu nau",
+   "netError": "I no gat intanet. Tok ples i no daunlot. Joinim na traim gen",
+   "retry": "Traim gen",
+   "loading": "Tok ples i lod i stap…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Fail bilong tok ples i no stap long GitHub (404). Sekim nem bilong akaun, olsem ples bilong holim fail i op long olgeta, na ol fail i stap long as bilong en",
+   "failed": "Go insait i no wok. Plis traim gen"
+  },
+  "legal": {
+   "terms": "Ol Lo",
+   "privacy": "Tok Hait",
+   "offline": "I no inap lod. Sekim intanet bilong yu na traim gen."
+  },
+  "recite": {
+   "mode_voice": "Kolim long tingting",
+   "voiceTap": "Presim na kolim",
+   "voiceListening": "Mi harim i stap",
+   "voiceLoading": "Model i lod i stap…",
+   "voiceNoStt": "Pasin bilong luksave long toktok i no stap. Daunlodim model daunbilo.",
+   "voiceNoArabic": "Rot bilong putim nek long tok Arab i no stap long fon. Daunlodim model daunbilo.",
+   "voiceMic": "I no gat tok orait bilong maikrofon. Larim em long ol seting bilong fon.",
+   "voiceLoad": "Luksave i no inap stat. Plis traim gen.",
+   "voiceUseSystem": "Yusim luksave bilong fon",
+   "voiceErr": "Rong",
+   "voiceDone": "Pinis",
+   "tileErr": "ol rong",
+   "tileTime": "taim",
+   "tileHints": "ol liklik helpim",
+   "repeat": "Ritim gen",
+   "asrLog": "Rekot bilong luksave",
+   "asrCopy": "Kopi",
+   "modelTitle": "Stretpela luksave long ritim",
+   "modelSub": "Model bilong Koran, 60 MB. I wok taim i no gat intanet",
+   "modelDownload": "Daunlodim",
+   "modelCancel": "Lusim",
+   "modelDelete": "Rausim",
+   "modelReady": "Model i stap pinis",
+   "modelError": "Daunlot i no wok. Sekim intanet bilong yu",
+   "surahOf": "Sura {n} long {t}",
+   "pageOf": "Pes {p} long {n}",
+   "voiceNoNet": "I no gat intanet. Daunlodim model bilong Koran long Ol seting: em i wok taim i no gat intanet.",
+   "reciteClose": "Pasim",
+   "hint_read": "Kolim strong",
+   "hint_readSub": "Rait i hait. Ol toktok i kamap ples klia taim yu kolim ol.",
+   "hint_hint": "Presim namba bilong wanpela ves",
+   "hint_hintSub": "Liklik helpim: toktok i kam bihain bai kamap sotpela taim.",
+   "hint_err": "Rong: ves gen",
+   "hint_errSub": "Ves bai hait gen. Kolim em long stat.",
+   "hint_start": "Stat"
+  },
+  "rate": {
+   "title": "Givim mak long app 114",
+   "cancel": "Lusim"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

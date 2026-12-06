@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "ny",
+ "groups": {
+  "app": {
+   "subtitle": "114 · MAWU NDI MAWU",
+   "search": "Sakani sura…",
+   "prev": "‹  Yapita",
+   "next": "Yotsatira  ›",
+   "surah": "SURA",
+   "meaning": "Tanthauzo",
+   "ayahs": "Ndime",
+   "ayah": "Ndime",
+   "settings": "Zokonda",
+   "display": "Maonekedwe",
+   "showTranslation": "Onetsani matanthauzidwe",
+   "showTranslit": "Onetsani katchulidwe",
+   "arFontSize": "Kukula kwa zilembo za Chiarabu",
+   "trFontSize": "Kukula kwa zilembo za matanthauzidwe",
+   "translitSize": "Kukula kwa katchulidwe",
+   "sidebarColor": "Mtundu wa tsamba la sura",
+   "parchment": "Chikopa cholembapo",
+   "white": "Zoyera",
+   "dark": "Mdima",
+   "wordAlign": "Kayalidwe ka mawu",
+   "center": "Pakati",
+   "rtlAlign": "Kumanja kupita kumanzere",
+   "appLang": "Chilankhulo cha pulogalamu",
+   "langSoon": "Posachedwa",
+   "arFont": "Fonti ya sura",
+   "trFont": "Fonti ya matanthauzidwe",
+   "both": "Zonse ziwiri",
+   "fullMeaning": "TANTHAUZO LONSE",
+   "noTranslation": "Matanthauzidwe a chilankhulo ichi adzawonjezedwa pambuyo pake.",
+   "done": "Zatheka",
+   "notes": "Zolemba",
+   "noNotes": "Palibe zolemba pakadali pano",
+   "offlineTitle": "Matanthauzidwe opanda intaneti",
+   "offlineHint": "Matanthauzidwe a mawu amachokera pa intaneti. Atsitseni kuti muwerenge opanda intaneti.",
+   "offlineDownload": "Tsitsani",
+   "offlineReady": "Zatsitsidwa · zikupezeka opanda intaneti",
+   "offlineDelete": "Fufutani",
+   "offlineUpdate": "Sinthani",
+   "offlineError": "Kutsitsa kwalephereka. Onani intaneti yanu.",
+   "langLoading": "Chilankhulo chikutsegulidwa…",
+   "wordsLoading": "Matanthauzidwe akutsegulidwa…",
+   "wordsOffline": "Palibe intaneti: matanthauzidwe a mawu sakupezeka. Atsitseni mu Zokonda.",
+   "ayahOne": "ndime",
+   "ayahFew": "ndime",
+   "ayahMany": "ndime",
+   "pluralRule": "none",
+   "contactDev": "Lumikizanani ndi wopanga pulogalamu",
+   "emailCopied": "Adilesi ya imelo yakopedwa",
+   "downloadSize": "Kukula kwa zotsitsa",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "Makka",
+   "Мединская": "Madina"
+  },
+  "reader": {
+   "note": "Cholemba",
+   "copy": "Koperani",
+   "audio": "Mawu omvera",
+   "noteAdded": "Cholemba chawonjezedwa",
+   "noteRemoved": "Cholemba chachotsedwa",
+   "copied": "Ndime yakopedwa",
+   "audioSoon": "Mawu omvera akusewera",
+   "notReady": "Sura iyi ikukonzedwa",
+   "savedWords": "Mawu osungidwa",
+   "ayahBg": "Kumbuyo kwa ndime",
+   "bg_white": "Zoyera",
+   "bg_sepia": "Sepia",
+   "bg_grey": "Zotuwa",
+   "bg_night": "Usiku",
+   "bg_black": "Zakuda",
+   "allSurahs": "Sura zonse",
+   "bookmarks": "Zizindikiro za masamba",
+   "wordSaved": "Mawu asungidwa",
+   "saveWord": "Sungani mawu",
+   "empty": "Palibe chilichonse pano pakadali pano",
+   "theme": "Mutu wa mitundu",
+   "light": "Kuwala",
+   "darkMode": "Mdima",
+   "auto": "Zokha",
+   "close": "Tsekani",
+   "bookmarkAdd": "Sungani",
+   "unsaveWord": "Bwezani",
+   "wordRemoved": "Mawu achotsedwa pa osungidwa",
+   "readMode": "Njira yowerengera",
+   "whole": "Mosalekeza",
+   "byPages": "Tsamba ndi tsamba",
+   "quranFull": "Korani yonse",
+   "translationMode": "Matanthauzidwe",
+   "mode": "Njira",
+   "pages": "Masamba",
+   "font": "Fonti",
+   "reciter": "Wowerenga",
+   "bismillahTr": "M'dzina la Allah, Wachifundo Chambiri, Wachisoni",
+   "all": "Zonse",
+   "ready": "Zakonzeka",
+   "withNotes": "Zokhala ndi zolemba",
+   "juz": "Juz",
+   "continue": "Pitirizani kuwerenga",
+   "startReading": "Yambani kuwerenga",
+   "bookmarksLow": "Zizindikiro za masamba",
+   "wordsInList": "Mawu",
+   "readOf": "Zawerengedwa",
+   "preparing": "Zikukonzedwa",
+   "home": "Kunyumba",
+   "words": "Mawu",
+   "subtitle": "Matanthauzo a mawu a Korani Yolemekezeka",
+   "audioError": "Mawu omvera alephera kutseguka",
+   "aaDownloadQ": "Tsitsani mawu omvera a ndime zonse za wowerenga uyu? Zimatenga malo ambiri.",
+   "aaDeleteQ": "Fufutani mawu omvera a ndime otsitsidwa a wowerenga uyu?",
+   "aaError": "Mawu omvera alephera kutsitsidwa. Onani intaneti yanu.",
+   "aaOffline": "opanda intaneti",
+   "copyWord": "Koperani",
+   "copiedShort": "Zakopedwa",
+   "showArExplain": "Kufotokoza m'Chiarabu",
+   "hintWord": "Dinani mawu",
+   "hintWordSub": "Matanthauzidwe ndi kufotokoza",
+   "hintAyah": "Dinani nambala ya ndime",
+   "hintAyahSub": "Chizindikiro, koperani, mawu omvera"
+  },
+  "ai_chat": {
+   "left": "Kwatsala mafunso {n} lero",
+   "hint": "Funsani",
+   "choose": "Ndifotokoze chiyani m'ndime iyi?",
+   "c_tafsir": "Tafsir",
+   "c_tajwid": "Tajwid",
+   "q_tajwid": "Unikani ndime iyi motsatira malamulo a tajwid: ndi malamulo ati amene alipo, m'mawu ati, ndi mmene amawerengedwera molondola.",
+   "q_explain": "Fotokozani tanthauzo la ndime iyi potengera ma tafsir odalirika, ndipo tchulani magwero amene mwadalira.",
+   "c_explain": "Fotokozani ndime",
+   "c_words": "Mawu ndi mawu",
+   "c_context": "Nkhani yozungulira",
+   "c_surah": "Za sura iyi",
+   "c_themes": "Mitu ikuluikulu",
+   "needPremium": "Wothandizira wa AI ndi gawo la Premium",
+   "subscribe": "Lembetsani",
+   "copy": "Koperani",
+   "copied": "Zakopedwa",
+   "error": "Yankho silinapezeke. Chonde yesaninso.",
+   "leftShort": "Kwatsala: {n}",
+   "history": "Mbiri",
+   "backToChat": "Macheza",
+   "newChat": "Macheza atsopano",
+   "noChats": "Palibe macheza osungidwa pakadali pano",
+   "expand": "Sikirini yonse",
+   "collapse": "Chepetsani",
+   "ayahWord": "ndime"
+  },
+  "ai_history": {
+   "history": "Mbiri",
+   "bills": "Malisiti",
+   "deleteAll": "Fufutani zonse",
+   "deleteAllText": "Fufutani mbiri yonse ya zopempha? Izi sizingabwezedwe.",
+   "emptyHistory": "Palibe zopempha za AI pakadali pano",
+   "emptyBills": "Palibe malipiro pakadali pano",
+   "paid": "Zalipiridwa",
+   "managePlay": "Yang'anirani mu Google Play"
+  },
+  "mp3": {
+   "reciters": "Owerenga",
+   "all": "Onse",
+   "listen": "Mverani sura",
+   "nowPlaying": "Ikusewera tsopano",
+   "tapToListen": "MP3 ya sura",
+   "pickSurah": "Sankhani sura pansipa",
+   "notAvailable": "Wowerenga uyu alibe",
+   "loading": "Owerenga akutsegulidwa…",
+   "loadError": "Owerenga alephera kutseguka. Onani intaneti yanu.",
+   "playError": "Mawu omvera alephera kusewera",
+   "retry": "Yesaninso",
+   "searchReciter": "Sakani wowerenga",
+   "variants": "mawerengedwe",
+   "shuffle": "Sakanizani",
+   "repeat": "Bwerezani sura",
+   "download": "Tsitsani",
+   "downloadError": "Sura yalephera kutsitsidwa",
+   "deleteDownload": "Chotsani sura yotsitsidwa pa foni iyi?",
+   "delete": "Chotsani",
+   "cancel": "Letsani",
+   "surahsShort": "sura",
+   "reciter": "Wowerenga",
+   "surahs": "Sura",
+   "downloadAllQ": "Tsitsani sura zonse za wowerenga uyu? Zimatenga malo ambiri.",
+   "deleteAllQ": "Fufutani sura zotsitsidwa za wowerenga uyu?",
+   "size": "Kukula",
+   "allSurahsN": "Sura zonse",
+   "left": "Zotsala kutsitsidwa",
+   "sizeUnknown": "Kukula sikunapezeke",
+   "noNet": "Palibe intaneti",
+   "noNetHint": "Opanda intaneti, sura zotsitsidwa zokha ndi zimene zikupezeka",
+   "more": "Zina"
+  },
+  "premium": {
+   "title": "Premium yokhala ndi wothandizira wa AI",
+   "perDay": "Mafunso patsiku",
+   "period": "NTHAWI",
+   "p_day": "Tsiku",
+   "p_week": "Sabata",
+   "p_2weeks": "Masabata 2",
+   "p_month": "Mwezi",
+   "p_6months": "Miyezi 6",
+   "p_year": "Chaka",
+   "per_week": "pa sabata",
+   "per_month": "pa mwezi",
+   "per_6months": "pa miyezi 6",
+   "per_year": "pa chaka",
+   "total": "Mafunso {n} onse pamodzi · {p} pa mafunso 100",
+   "buy": "Pezani pa {p}",
+   "renew": "Imadzikonzanso yokha. Letsani nthawi iliyonse mu Google Play.",
+   "pending": "Malipiro akukonzedwa. Premium idzatseguka yokha.",
+   "notDone": "Kugula sikunathe",
+   "forAccount": "Premium idzalumikizidwa ndi akaunti:",
+   "transferTitle": "Kulembetsa kuli pa akaunti ina",
+   "transferText": "Kulembetsa uku kwalipiridwa koma kwalumikizidwa ndi akaunti ina ya pulogalamu. Samutsirani Premium ku akaunti yapano? Wothandizira wa AI adzazimitsidwa pa akaunti inayo.",
+   "transferYes": "Samutsani",
+   "transferNo": "Letsani",
+   "linkHere": "Lumikizani ndi akaunti iyi",
+   "subscribed": "Mwalembetsa",
+   "alreadyOwned": "Muli nayo kale ndondomeko iyi"
+  },
+  "profile": {
+   "signIn": "Lowani",
+   "profile": "Mbiri yanu",
+   "guestTitle": "Simunalowe",
+   "guestText": "Lowani kuti musunge zizindikiro ndi mawu mu mtambo ndi kutsegula Premium yokhala ndi AI",
+   "localOnly": "Pakadali pano zonse zimasungidwa pa foni iyi yokha",
+   "linked": "Akaunti ya Google yalumikizidwa",
+   "ofAyahs": "pa ndime {n} za Korani",
+   "surahsDone": "Sura zathunthu: {n}",
+   "ayahsRead": "ndime zowerengedwa",
+   "premText": "Zikubwera posachedwa",
+   "aiTitle": "Wothandizira wa AI",
+   "aiSub": "Kufotokoza ndi mayankho okhudza ndime ndi mawu",
+   "aiSoon": "Zidzapezeka posachedwa",
+   "cancelSub": "Letsani kulembetsa",
+   "deleteProfile": "Fufutani mbiri yanu",
+   "deleteQ": "Fufutani mbiri yanu?",
+   "deleteText": "Akaunti yanu ndi deta yake yonse (zizindikiro, mawu osungidwa, kupita patsogolo kwa kuwerenga ndi mbiri ya AI) zidzafufutidwa pa seva ndi pa foni iyi. Izi sizingabwezedwe.\n\nIzi sizikuletsa kulembetsa kwanu kwa Google Play.",
+   "cancelSubQ": "Letsani kulembetsa?",
+   "cancelSubText": "Google Play idzatseguka, kumene mungaletse kulembetsa. Premium ndi wothandizira wa AI zidzagwira ntchito mpaka kumapeto kwa nthawi yolipiridwa.",
+   "keepSub": "Sungani",
+   "toCancel": "Inde, letsani",
+   "cancel": "Bwererani",
+   "delete": "Fufutani",
+   "signOut": "Tulukani",
+   "subBlockTitle": "Yambani ndi kuletsa kulembetsa kwanu",
+   "subBlockText": "Muli ndi kulembetsa kwa Premium kumene kumadzikonzanso kokha. Kufufuta akaunti yanu sikukuletsa: Google Play idzapitiriza kukulipiritsani. Letsani kulembetsa mu Google Play, kenako mungafufute akaunti yanu.",
+   "delWillTitle": "Zidzafufutidwa kwamuyaya:",
+   "delBookmarks": "Zizindikiro za masamba",
+   "delWords": "Mawu osungidwa",
+   "delProgress": "Kupita patsogolo kwa kuwerenga",
+   "delAiHistory": "Mbiri ya AI",
+   "delSubNote": "Izi sizikuletsa kulembetsa kwanu kwa Google Play.",
+   "subNextTitle": "Zimene zidzachitike pambuyo pake:",
+   "subOpensPlay": "Google Play idzatseguka",
+   "subWorksUntil": "Premium imagwira ntchito mpaka nthawi itatha",
+   "subNoCharges": "Palibe malipiro atsopano"
+  },
+  "onboarding": {
+   "lang": "CHILANKHULO",
+   "syncTitle": "Lowani ndi kusunga zonse",
+   "syncText": "Zizindikiro ndi mawu mu mtambo, malo owerengera pa chipangizo chilichonse",
+   "premTitle": "Premium yokhala ndi AI",
+   "premText": "Zikupezeka mukalowa",
+   "google": "Lowani ndi Google",
+   "skip": "Dumphani",
+   "terms": "Mukapitiriza, mukuvomereza Malamulo ndi Ndondomeko ya Zachinsinsi",
+   "soon": "Kulowa ndi Google kukubwera posachedwa",
+   "netError": "Palibe intaneti. Chilankhulo sichinatsitsidwe. Lumikizani ndipo yesaninso",
+   "retry": "Yesaninso",
+   "loading": "Chilankhulo chikutsegulidwa…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Fayilo ya chilankhulo siinapezeke pa GitHub (404). Onani dzina la akaunti, kuti nkhokwe ndi ya anthu onse ndi kuti mafayilo ali mu muzu wake",
+   "failed": "Kulowa kwalephereka. Chonde yesaninso"
+  },
+  "legal": {
+   "terms": "Malamulo",
+   "privacy": "Zachinsinsi",
+   "offline": "Zalephera kutseguka. Onani intaneti yanu ndipo yesaninso."
+  },
+  "recite": {
+   "mode_voice": "Werengani pamtima",
+   "voiceTap": "Dinani ndipo werengani",
+   "voiceListening": "Ndikumvetsera",
+   "voiceLoading": "Modelo ikutsegulidwa…",
+   "voiceNoStt": "Kuzindikira mawu olankhulidwa sikukupezeka. Tsitsani modelo pansipa.",
+   "voiceNoArabic": "Kulowetsa mawu a Chiarabu sikunaikidwe. Tsitsani modelo pansipa.",
+   "voiceMic": "Palibe chilolezo cha maikolofoni. Chiloleni mu zokonda za foni.",
+   "voiceLoad": "Kuzindikira kwalephera kuyamba. Chonde yesaninso.",
+   "voiceUseSystem": "Gwiritsani ntchito kuzindikira kwa foni",
+   "voiceErr": "Cholakwika",
+   "voiceDone": "Zatheka",
+   "tileErr": "zolakwika",
+   "tileTime": "nthawi",
+   "tileHints": "malangizo",
+   "repeat": "Bwerezani",
+   "asrLog": "Lipoti la kuzindikira",
+   "asrCopy": "Koperani",
+   "modelTitle": "Kuzindikira molondola kwa kuwerenga",
+   "modelSub": "Modelo ya Korani, 60 MB. Imagwira ntchito opanda intaneti",
+   "modelDownload": "Tsitsani",
+   "modelCancel": "Letsani",
+   "modelDelete": "Fufutani",
+   "modelReady": "Modelo yaikidwa",
+   "modelError": "Kutsitsa kwalephereka. Onani intaneti yanu",
+   "surahOf": "Sura {n} pa {t}",
+   "pageOf": "Tsamba {p} pa {n}",
+   "voiceNoNet": "Palibe intaneti. Tsitsani modelo ya Korani mu Zokonda: imagwira ntchito opanda intaneti.",
+   "reciteClose": "Tsekani",
+   "hint_read": "Werengani mokweza",
+   "hint_readSub": "Malemba abisidwa. Mawu amaonekera pamene mukuwawerenga.",
+   "hint_hint": "Dinani nambala ya ndime",
+   "hint_hintSub": "Langizo: mawu otsatira amaonetsedwa kwa kanthawi.",
+   "hint_err": "Cholakwika: ndime kachiwiri",
+   "hint_errSub": "Ndime imabisidwanso. Iwerengeni kuyambira pachiyambi.",
+   "hint_start": "Yambani"
+  },
+  "rate": {
+   "title": "Perekani mavoti ku pulogalamu ya 114",
+   "cancel": "Letsani"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

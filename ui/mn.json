@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "mn",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ҮГ БҮРЭЭР",
+   "search": "Сүрэ хайх…",
+   "prev": "‹  Өмнөх",
+   "next": "Дараах  ›",
+   "surah": "СҮРЭ",
+   "meaning": "Утга",
+   "ayahs": "Аятын тоо",
+   "ayah": "Аят",
+   "settings": "Тохиргоо",
+   "display": "Харагдац",
+   "showTranslation": "Орчуулгыг харуулах",
+   "showTranslit": "Галигийг харуулах",
+   "arFontSize": "Араб үсгийн хэмжээ",
+   "trFontSize": "Орчуулгын үсгийн хэмжээ",
+   "translitSize": "Галигийн хэмжээ",
+   "sidebarColor": "Сүрэгийн хуудасны өнгө",
+   "parchment": "Илгэн цаас",
+   "white": "Цагаан",
+   "dark": "Бараан",
+   "wordAlign": "Үгийн зэрэгцүүлэлт",
+   "center": "Голлуулах",
+   "rtlAlign": "Баруунаас зүүн тийш",
+   "appLang": "Аппын хэл",
+   "langSoon": "Тун удахгүй",
+   "arFont": "Сүрэгийн фонт",
+   "trFont": "Орчуулгын фонт",
+   "both": "Хоёулаа",
+   "fullMeaning": "БҮРЭН УТГА",
+   "noTranslation": "Энэ хэлний орчуулгыг дараа нэмнэ.",
+   "done": "Болсон",
+   "notes": "Тэмдэглэл",
+   "noNotes": "Одоогоор тэмдэглэл алга",
+   "offlineTitle": "Офлайн орчуулга",
+   "offlineHint": "Үгийн орчуулгыг интернэтээс ачаална. Интернэтгүй уншихын тулд татаж авна уу.",
+   "offlineDownload": "Татах",
+   "offlineReady": "Татсан · интернэтгүй ашиглах боломжтой",
+   "offlineDelete": "Устгах",
+   "offlineUpdate": "Шинэчлэх",
+   "offlineError": "Татаж чадсангүй. Интернэт холболтоо шалгана уу.",
+   "langLoading": "Хэлийг ачаалж байна…",
+   "wordsLoading": "Орчуулгыг ачаалж байна…",
+   "wordsOffline": "Интернэт алга: үгийн орчуулга ашиглах боломжгүй. Тохиргооноос татаж авна уу.",
+   "ayahOne": "аят",
+   "ayahFew": "аят",
+   "ayahMany": "аят",
+   "pluralRule": "none",
+   "contactDev": "Хөгжүүлэгчтэй холбогдох",
+   "emailCopied": "Имэйл хаягийг хууллаа",
+   "downloadSize": "Татах хэмжээ",
+   "unitMB": "МБ",
+   "unitGB": "ГБ"
+  },
+  "place": {
+   "Мекканская": "Мекка",
+   "Мединская": "Мадина"
+  },
+  "reader": {
+   "note": "Тэмдэглэл",
+   "copy": "Хуулах",
+   "audio": "Аудио",
+   "noteAdded": "Тэмдэглэл нэмлээ",
+   "noteRemoved": "Тэмдэглэлийг хаслаа",
+   "copied": "Аятыг хууллаа",
+   "audioSoon": "Аудио тоглуулж байна",
+   "notReady": "Энэ сүрэг бэлтгэгдэж байна",
+   "savedWords": "Хадгалсан үгс",
+   "ayahBg": "Аятын дэвсгэр",
+   "bg_white": "Цагаан",
+   "bg_sepia": "Сепиа",
+   "bg_grey": "Саарал",
+   "bg_night": "Шөнийн",
+   "bg_black": "Хар",
+   "allSurahs": "Бүх сүрэ",
+   "bookmarks": "Хавчуурга",
+   "wordSaved": "Үгийг хадгаллаа",
+   "saveWord": "Үгийг хадгалах",
+   "empty": "Энд одоогоор юу ч алга",
+   "theme": "Загвар",
+   "light": "Цайвар",
+   "darkMode": "Бараан",
+   "auto": "Автомат",
+   "close": "Хаах",
+   "bookmarkAdd": "Хадгалах",
+   "unsaveWord": "Буцаах",
+   "wordRemoved": "Үгийг хадгалснаас хаслаа",
+   "readMode": "Унших горим",
+   "whole": "Үргэлжилсэн",
+   "byPages": "Хуудсаар",
+   "quranFull": "Коран бүтнээр",
+   "translationMode": "Орчуулга",
+   "mode": "Горим",
+   "pages": "Хуудас",
+   "font": "Фонт",
+   "reciter": "Уншигч",
+   "bismillahTr": "Нигүүлсэнгүй, Өршөөлт Аллахын нэрээр",
+   "all": "Бүгд",
+   "ready": "Бэлэн",
+   "withNotes": "Тэмдэглэлтэй",
+   "juz": "Жүз",
+   "continue": "Үргэлжлүүлэн унших",
+   "startReading": "Уншиж эхлэх",
+   "bookmarksLow": "Хавчуурга",
+   "wordsInList": "Үгс",
+   "readOf": "Уншсан",
+   "preparing": "Бэлтгэгдэж байна",
+   "home": "Нүүр",
+   "words": "Үгс",
+   "subtitle": "Ариун Кораны үгсийн утга",
+   "audioError": "Аудиог ачаалж чадсангүй",
+   "aaDownloadQ": "Энэ уншигчийн бүх аятын аудиог татах уу? Их зай эзэлнэ.",
+   "aaDeleteQ": "Энэ уншигчийн татсан аятын аудиог устгах уу?",
+   "aaError": "Аудиог татаж чадсангүй. Холболтоо шалгана уу.",
+   "aaOffline": "офлайн",
+   "copyWord": "Хуулах",
+   "copiedShort": "Хууллаа",
+   "showArExplain": "Араб тайлбар",
+   "hintWord": "Үг дээр дарна уу",
+   "hintWordSub": "Орчуулга ба тайлбар",
+   "hintAyah": "Аятын дугаар дээр дарна уу",
+   "hintAyahSub": "Хавчуурга, хуулах, аудио"
+  },
+  "ai_chat": {
+   "left": "Өнөөдөр {n} асуулт үлдсэн",
+   "hint": "Асуух",
+   "choose": "Энэ аятаас юуг тайлбарлах вэ?",
+   "c_tafsir": "Тафсир",
+   "c_tajwid": "Тажвид",
+   "q_tajwid": "Энэ аятыг тажвидын дүрмээр задлан шинжил: ямар дүрмүүд, аль үгэнд байгаа, тэдгээрийг хэрхэн зөв унших вэ.",
+   "q_explain": "Энэ аятын утгыг найдвартай тафсирт тулгуурлан тайлбарлаж, түшиглэсэн эх сурвалжуудаа нэрлэ.",
+   "c_explain": "Аятыг тайлбарлах",
+   "c_words": "Үг бүрээр",
+   "c_context": "Агуулга",
+   "c_surah": "Энэ сүрэгийн тухай",
+   "c_themes": "Гол сэдвүүд",
+   "needPremium": "Хиймэл оюуны туслах нь Премиумын хэсэг",
+   "subscribe": "Захиалах",
+   "copy": "Хуулах",
+   "copied": "Хууллаа",
+   "error": "Хариулт авч чадсангүй. Дахин оролдоно уу.",
+   "leftShort": "Үлдсэн: {n}",
+   "history": "Түүх",
+   "backToChat": "Чат",
+   "newChat": "Шинэ чат",
+   "noChats": "Одоогоор хадгалсан чат алга",
+   "expand": "Бүтэн дэлгэц",
+   "collapse": "Хураах",
+   "ayahWord": "аят"
+  },
+  "ai_history": {
+   "history": "Түүх",
+   "bills": "Баримт",
+   "deleteAll": "Бүгдийг устгах",
+   "deleteAllText": "Хүсэлтийн түүхийг бүхэлд нь устгах уу? Үүнийг буцаах боломжгүй.",
+   "emptyHistory": "Одоогоор хиймэл оюунд хандсан хүсэлт алга",
+   "emptyBills": "Одоогоор төлбөр алга",
+   "paid": "Төлсөн",
+   "managePlay": "Google Play-д удирдах"
+  },
+  "mp3": {
+   "reciters": "Уншигчид",
+   "all": "Бүгд",
+   "listen": "Сүрэ сонсох",
+   "nowPlaying": "Одоо тоглож байна",
+   "tapToListen": "Сүрэгийн MP3",
+   "pickSurah": "Доороос сүрэ сонгоно уу",
+   "notAvailable": "Энэ уншигчид байхгүй",
+   "loading": "Уншигчдыг ачаалж байна…",
+   "loadError": "Уншигчдыг ачаалж чадсангүй. Холболтоо шалгана уу.",
+   "playError": "Аудиог тоглуулж чадсангүй",
+   "retry": "Дахин оролдох",
+   "searchReciter": "Уншигч хайх",
+   "variants": "уншлага",
+   "shuffle": "Холимог",
+   "repeat": "Сүрэг давтах",
+   "download": "Татах",
+   "downloadError": "Сүрэг татаж чадсангүй",
+   "deleteDownload": "Татсан сүрэг энэ утаснаас хасах уу?",
+   "delete": "Хасах",
+   "cancel": "Цуцлах",
+   "surahsShort": "сүрэ",
+   "reciter": "Уншигч",
+   "surahs": "Сүрэнүүд",
+   "downloadAllQ": "Энэ уншигчийн бүх сүрэг татах уу? Их зай эзэлнэ.",
+   "deleteAllQ": "Энэ уншигчийн татсан сүрэнүүдийг устгах уу?",
+   "size": "Хэмжээ",
+   "allSurahsN": "Бүх сүрэ",
+   "left": "Татахаар үлдсэн",
+   "sizeUnknown": "Хэмжээг мэдэж чадсангүй",
+   "noNet": "Интернэт холболт алга",
+   "noNetHint": "Интернэтгүй үед зөвхөн татсан сүрэнүүд боломжтой",
+   "more": "Цааш"
+  },
+  "premium": {
+   "title": "Хиймэл оюуны туслахтай Премиум",
+   "perDay": "Өдөрт асуух асуулт",
+   "period": "ХУГАЦАА",
+   "p_day": "Өдөр",
+   "p_week": "Долоо хоног",
+   "p_2weeks": "2 долоо хоног",
+   "p_month": "Сар",
+   "p_6months": "6 сар",
+   "p_year": "Жил",
+   "per_week": "долоо хоногт",
+   "per_month": "сард",
+   "per_6months": "6 сард",
+   "per_year": "жилд",
+   "total": "Нийт {n} асуулт · 100 асуулт тутамд {p}",
+   "buy": "{p}-өөр авах",
+   "renew": "Автоматаар сунгагдана. Google Play-д хүссэн үедээ цуцална уу.",
+   "pending": "Төлбөрийг боловсруулж байна. Премиум автоматаар идэвхжинэ.",
+   "notDone": "Худалдан авалт дуусаагүй",
+   "forAccount": "Премиум дараах бүртгэлд холбогдоно:",
+   "transferTitle": "Захиалга өөр бүртгэл дээр байна",
+   "transferText": "Энэ захиалгын төлбөр төлөгдсөн боловч аппын өөр бүртгэлд холбоотой байна. Премиумыг одоогийн бүртгэл рүү шилжүүлэх үү? Нөгөө бүртгэл дээр хиймэл оюуны туслах унтарна.",
+   "transferYes": "Шилжүүлэх",
+   "transferNo": "Цуцлах",
+   "linkHere": "Энэ бүртгэлд холбох",
+   "subscribed": "Захиалсан",
+   "alreadyOwned": "Танд энэ багц аль хэдийн байна"
+  },
+  "profile": {
+   "signIn": "Нэвтрэх",
+   "profile": "Профайл",
+   "guestTitle": "Та нэвтрээгүй байна",
+   "guestText": "Хавчуурга, үгсээ үүлэнд хадгалж, хиймэл оюунтай Премиумыг нээхийн тулд нэвтэрнэ үү",
+   "localOnly": "Одоогоор бүх зүйл зөвхөн энэ утсанд хадгалагдаж байна",
+   "linked": "Google бүртгэл холбогдлоо",
+   "ofAyahs": "Кораны {n} аятаас",
+   "surahsDone": "Бүтэн сүрэ: {n}",
+   "ayahsRead": "аят уншсан",
+   "premText": "Тун удахгүй",
+   "aiTitle": "Хиймэл оюуны туслах",
+   "aiSub": "Аят, үгсийн тухай тайлбар ба хариулт",
+   "aiSoon": "Удахгүй боломжтой болно",
+   "cancelSub": "Захиалгыг цуцлах",
+   "deleteProfile": "Профайлыг устгах",
+   "deleteQ": "Профайлыг устгах уу?",
+   "deleteText": "Таны бүртгэл болон түүний бүх өгөгдөл (хавчуурга, хадгалсан үгс, уншлагын явц, хиймэл оюуны түүх) серверээс болон энэ утаснаас устгагдана. Үүнийг буцаах боломжгүй.\n\nТаны Google Play захиалга үүгээр цуцлагдахгүй.",
+   "cancelSubQ": "Захиалгыг цуцлах уу?",
+   "cancelSubText": "Google Play нээгдэх бөгөөд тэндээс захиалгаа цуцалж болно. Премиум болон хиймэл оюуны туслах төлбөр төлсөн хугацааны эцэс хүртэл ажиллана.",
+   "keepSub": "Үлдээх",
+   "toCancel": "Тийм, цуцлах",
+   "cancel": "Буцах",
+   "delete": "Устгах",
+   "signOut": "Гарах",
+   "subBlockTitle": "Эхлээд захиалгаа цуцална уу",
+   "subBlockText": "Танд автоматаар сунгагддаг Премиум захиалга байна. Бүртгэлийг устгаснаар захиалга цуцлагдахгүй: Google Play төлбөрийг үргэлжлүүлэн авна. Захиалгаа Google Play-д цуцалсны дараа бүртгэлээ устгаж болно.",
+   "delWillTitle": "Бүрмөсөн устгагдана:",
+   "delBookmarks": "Хавчуурга",
+   "delWords": "Хадгалсан үгс",
+   "delProgress": "Уншлагын явц",
+   "delAiHistory": "Хиймэл оюуны түүх",
+   "delSubNote": "Таны Google Play захиалга үүгээр цуцлагдахгүй.",
+   "subNextTitle": "Дараа нь юу болох вэ:",
+   "subOpensPlay": "Google Play нээгдэнэ",
+   "subWorksUntil": "Премиум хугацаа дуустал ажиллана",
+   "subNoCharges": "Шинэ төлбөр авахгүй"
+  },
+  "onboarding": {
+   "lang": "ХЭЛ",
+   "syncTitle": "Нэвтэрвэл юу ч алдагдахгүй",
+   "syncText": "Хавчуурга, үгс үүлэнд, уншсан газар бүх төхөөрөмж дээр",
+   "premTitle": "Хиймэл оюунтай Премиум",
+   "premText": "Нэвтэрсний дараа боломжтой",
+   "google": "Google-ээр нэвтрэх",
+   "skip": "Алгасах",
+   "terms": "Үргэлжлүүлснээр та Нөхцөл болон Нууцлалын бодлогыг зөвшөөрч байна",
+   "soon": "Google-ээр нэвтрэх боломж тун удахгүй нэмэгдэнэ",
+   "netError": "Интернэт алга. Хэл татагдсангүй. Холбогдоод дахин оролдоно уу",
+   "retry": "Дахин оролдох",
+   "loading": "Хэлийг ачаалж байна…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "Хэлний файл GitHub дээр олдсонгүй (404). Бүртгэлийн нэр, репозитор нээлттэй эсэх, файлууд үндсэн хавтаст байгаа эсэхийг шалгана уу",
+   "failed": "Нэвтэрч чадсангүй. Дахин оролдоно уу"
+  },
+  "legal": {
+   "terms": "Нөхцөл",
+   "privacy": "Нууцлал",
+   "offline": "Ачаалж чадсангүй. Интернэт холболтоо шалгаад дахин оролдоно уу."
+  },
+  "recite": {
+   "mode_voice": "Цээжээр",
+   "voiceTap": "Дараад уншина уу",
+   "voiceListening": "Сонсож байна",
+   "voiceLoading": "Загварыг ачаалж байна…",
+   "voiceNoStt": "Яриа таних боломжгүй байна. Доорх загварыг татаж авна уу.",
+   "voiceNoArabic": "Араб хэлний дуут оролт суулгагдаагүй байна. Доорх загварыг татаж авна уу.",
+   "voiceMic": "Микрофон ашиглах зөвшөөрөл алга. Утасны тохиргооноос зөвшөөрнө үү.",
+   "voiceLoad": "Танилтыг эхлүүлж чадсангүй. Дахин оролдоно уу.",
+   "voiceUseSystem": "Системийн танилтыг ашиглах",
+   "voiceErr": "Алдаа",
+   "voiceDone": "Уншсан",
+   "tileErr": "алдаа",
+   "tileTime": "хугацаа",
+   "tileHints": "сануулга",
+   "repeat": "Давтах",
+   "asrLog": "Танилтын бүртгэл",
+   "asrCopy": "Хуулах",
+   "modelTitle": "Уншлагыг нарийн таних",
+   "modelSub": "Кораны загвар, 60 МБ. Интернэтгүй ажиллана",
+   "modelDownload": "Татах",
+   "modelCancel": "Цуцлах",
+   "modelDelete": "Устгах",
+   "modelReady": "Загвар суулгагдлаа",
+   "modelError": "Татаж чадсангүй. Холболтоо шалгана уу",
+   "surahOf": "Сүрэ {n} / {t}",
+   "pageOf": "Хуудас {p} / {n}",
+   "voiceNoNet": "Интернэт алга. Кораны загварыг Тохиргооноос татаж авна уу: интернэтгүй ажиллана.",
+   "reciteClose": "Хаах",
+   "hint_read": "Чангаар уншина уу",
+   "hint_readSub": "Бичвэр нуугдсан байна. Таныг уншихад үгс гарч ирнэ.",
+   "hint_hint": "Аятын дугаар дээр дарна уу",
+   "hint_hintSub": "Сануулга: дараагийн үг хэсэг зуур харагдана.",
+   "hint_err": "Алдаа: аятыг дахин",
+   "hint_errSub": "Аят дахин нуугдана. Эхнээс нь уншина уу.",
+   "hint_start": "Эхлэх"
+  },
+  "rate": {
+   "title": "114 аппыг үнэлнэ үү",
+   "cancel": "Цуцлах"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}

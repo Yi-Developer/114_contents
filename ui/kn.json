@@ -1,0 +1,786 @@
+{
+ "v": 1,
+ "lang": "kn",
+ "groups": {
+  "app": {
+   "subtitle": "114 · ಪದದಿಂದ ಪದ",
+   "search": "ಸೂರಾ ಹುಡುಕಿ…",
+   "prev": "‹  ಹಿಂದಿನದು",
+   "next": "ಮುಂದಿನದು  ›",
+   "surah": "ಸೂರಾ",
+   "meaning": "ಅರ್ಥ",
+   "ayahs": "ಆಯತ್‌ಗಳು",
+   "ayah": "ಆಯತ್",
+   "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+   "display": "ಪ್ರದರ್ಶನ",
+   "showTranslation": "ಅನುವಾದ ತೋರಿಸಿ",
+   "showTranslit": "ಉಚ್ಚಾರಣಾ ಲಿಪಿ ತೋರಿಸಿ",
+   "arFontSize": "ಅರಬಿ ಅಕ್ಷರಗಳ ಗಾತ್ರ",
+   "trFontSize": "ಅನುವಾದದ ಅಕ್ಷರಗಳ ಗಾತ್ರ",
+   "translitSize": "ಉಚ್ಚಾರಣಾ ಲಿಪಿಯ ಗಾತ್ರ",
+   "sidebarColor": "ಸೂರಾ ಪುಟದ ಬಣ್ಣ",
+   "parchment": "ಚರ್ಮಪತ್ರ",
+   "white": "ಬಿಳಿ",
+   "dark": "ಗಾಢ",
+   "wordAlign": "ಪದಗಳ ಜೋಡಣೆ",
+   "center": "ಮಧ್ಯದಲ್ಲಿ",
+   "rtlAlign": "ಬಲದಿಂದ ಎಡಕ್ಕೆ",
+   "appLang": "ಆ್ಯಪ್‌ನ ಭಾಷೆ",
+   "langSoon": "ಶೀಘ್ರದಲ್ಲೇ",
+   "arFont": "ಸೂರಾ ಫಾಂಟ್",
+   "trFont": "ಅನುವಾದದ ಫಾಂಟ್",
+   "both": "ಎರಡೂ",
+   "fullMeaning": "ಪೂರ್ಣ ಅರ್ಥ",
+   "noTranslation": "ಈ ಭಾಷೆಯ ಅನುವಾದವನ್ನು ನಂತರ ಸೇರಿಸಲಾಗುವುದು.",
+   "done": "ಮುಗಿದಿದೆ",
+   "notes": "ಟಿಪ್ಪಣಿಗಳು",
+   "noNotes": "ಇನ್ನೂ ಟಿಪ್ಪಣಿಗಳಿಲ್ಲ",
+   "offlineTitle": "ಆಫ್‌ಲೈನ್ ಅನುವಾದಗಳು",
+   "offlineHint": "ಪದಗಳ ಅನುವಾದಗಳು ಇಂಟರ್ನೆಟ್‌ನಿಂದ ಲೋಡ್ ಆಗುತ್ತವೆ. ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಓದಲು ಅವುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+   "offlineDownload": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+   "offlineReady": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ · ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಲಭ್ಯ",
+   "offlineDelete": "ಅಳಿಸಿ",
+   "offlineUpdate": "ಅಪ್‌ಡೇಟ್ ಮಾಡಿ",
+   "offlineError": "ಡೌನ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+   "langLoading": "ಭಾಷೆ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+   "wordsLoading": "ಅನುವಾದ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+   "wordsOffline": "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ: ಪದಗಳ ಅನುವಾದಗಳು ಲಭ್ಯವಿಲ್ಲ. ಅವುಗಳನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+   "ayahOne": "ಆಯತ್",
+   "ayahFew": "ಆಯತ್‌ಗಳು",
+   "ayahMany": "ಆಯತ್‌ಗಳು",
+   "pluralRule": "en",
+   "contactDev": "ಡೆವಲಪರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ",
+   "emailCopied": "ಇಮೇಲ್ ವಿಳಾಸ ಕಾಪಿ ಆಗಿದೆ",
+   "downloadSize": "ಡೌನ್‌ಲೋಡ್ ಗಾತ್ರ",
+   "unitMB": "MB",
+   "unitGB": "GB"
+  },
+  "place": {
+   "Мекканская": "ಮಕ್ಕಾ",
+   "Мединская": "ಮದೀನಾ"
+  },
+  "reader": {
+   "note": "ಟಿಪ್ಪಣಿ",
+   "copy": "ಕಾಪಿ ಮಾಡಿ",
+   "audio": "ಆಡಿಯೊ",
+   "noteAdded": "ಟಿಪ್ಪಣಿ ಸೇರಿಸಲಾಗಿದೆ",
+   "noteRemoved": "ಟಿಪ್ಪಣಿ ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
+   "copied": "ಆಯತ್ ಕಾಪಿ ಆಗಿದೆ",
+   "audioSoon": "ಆಡಿಯೊ ಪ್ಲೇ ಆಗುತ್ತಿದೆ",
+   "notReady": "ಈ ಸೂರಾವನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ",
+   "savedWords": "ಉಳಿಸಿದ ಪದಗಳು",
+   "ayahBg": "ಆಯತ್‌ನ ಹಿನ್ನೆಲೆ",
+   "bg_white": "ಬಿಳಿ",
+   "bg_sepia": "ಸೆಪಿಯಾ",
+   "bg_grey": "ಬೂದು",
+   "bg_night": "ರಾತ್ರಿ",
+   "bg_black": "ಕಪ್ಪು",
+   "allSurahs": "ಎಲ್ಲಾ ಸೂರಾಗಳು",
+   "bookmarks": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು",
+   "wordSaved": "ಪದ ಉಳಿಸಲಾಗಿದೆ",
+   "saveWord": "ಪದವನ್ನು ಉಳಿಸಿ",
+   "empty": "ಇಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಇಲ್ಲ",
+   "theme": "ಥೀಮ್",
+   "light": "ತಿಳಿ",
+   "darkMode": "ಗಾಢ",
+   "auto": "ಸ್ವಯಂಚಾಲಿತ",
+   "close": "ಮುಚ್ಚಿ",
+   "bookmarkAdd": "ಉಳಿಸಿ",
+   "unsaveWord": "ರದ್ದುಮಾಡಿ",
+   "wordRemoved": "ಪದವನ್ನು ಉಳಿಸಿದವುಗಳಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
+   "readMode": "ಓದುವ ವಿಧಾನ",
+   "whole": "ನಿರಂತರ",
+   "byPages": "ಪುಟಗಳ ಪ್ರಕಾರ",
+   "quranFull": "ಪೂರ್ಣ ಕುರ್‌ಆನ್",
+   "translationMode": "ಅನುವಾದ",
+   "mode": "ವಿಧಾನ",
+   "pages": "ಪುಟಗಳು",
+   "font": "ಫಾಂಟ್",
+   "reciter": "ಖಾರಿ",
+   "bismillahTr": "ಪರಮ ದಯಾಮಯನೂ ಕರುಣಾನಿಧಿಯೂ ಆದ ಅಲ್ಲಾಹನ ನಾಮದಿಂದ",
+   "all": "ಎಲ್ಲಾ",
+   "ready": "ಸಿದ್ಧ",
+   "withNotes": "ಟಿಪ್ಪಣಿಗಳೊಂದಿಗೆ",
+   "juz": "ಜುಝ್",
+   "continue": "ಓದುವುದನ್ನು ಮುಂದುವರಿಸಿ",
+   "startReading": "ಓದಲು ಪ್ರಾರಂಭಿಸಿ",
+   "bookmarksLow": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು",
+   "wordsInList": "ಪದಗಳು",
+   "readOf": "ಓದಲಾಗಿದೆ",
+   "preparing": "ಸಿದ್ಧತೆಯಲ್ಲಿದೆ",
+   "home": "ಮುಖಪುಟ",
+   "words": "ಪದಗಳು",
+   "subtitle": "ಪವಿತ್ರ ಕುರ್‌ಆನ್‌ನ ಪದಗಳ ಅರ್ಥಗಳು",
+   "audioError": "ಆಡಿಯೊ ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ",
+   "aaDownloadQ": "ಈ ಖಾರಿಯ ಎಲ್ಲಾ ಆಯತ್‌ಗಳ ಆಡಿಯೊವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕೆ? ಇದಕ್ಕೆ ಬಹಳ ಸ್ಥಳ ಬೇಕಾಗುತ್ತದೆ.",
+   "aaDeleteQ": "ಈ ಖಾರಿಯ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಆಯತ್‌ಗಳ ಆಡಿಯೊವನ್ನು ಅಳಿಸಬೇಕೆ?",
+   "aaError": "ಆಡಿಯೊ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+   "aaOffline": "ಆಫ್‌ಲೈನ್",
+   "copyWord": "ಕಾಪಿ ಮಾಡಿ",
+   "copiedShort": "ಕಾಪಿ ಆಗಿದೆ",
+   "showArExplain": "ಅರಬಿ ವಿವರಣೆ",
+   "hintWord": "ಒಂದು ಪದದ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+   "hintWordSub": "ಅನುವಾದ ಮತ್ತು ವಿವರಣೆ",
+   "hintAyah": "ಆಯತ್‌ನ ಸಂಖ್ಯೆಯ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+   "hintAyahSub": "ಬುಕ್‌ಮಾರ್ಕ್, ಕಾಪಿ, ಆಡಿಯೊ"
+  },
+  "ai_chat": {
+   "left": "ಇಂದು {n} ಪ್ರಶ್ನೆಗಳು ಉಳಿದಿವೆ",
+   "hint": "ಕೇಳಿ",
+   "choose": "ಈ ಆಯತ್‌ನಲ್ಲಿ ನಾನು ಏನನ್ನು ವಿವರಿಸಬೇಕು?",
+   "c_tafsir": "ತಫ್ಸೀರ್",
+   "c_tajwid": "ತಜ್ವೀದ್",
+   "q_tajwid": "ಈ ಆಯತ್ ಅನ್ನು ತಜ್ವೀದ್ ನಿಯಮಗಳ ಪ್ರಕಾರ ವಿಶ್ಲೇಷಿಸು: ಯಾವ ನಿಯಮಗಳು ಬರುತ್ತವೆ, ಯಾವ ಪದಗಳಲ್ಲಿ, ಮತ್ತು ಅವುಗಳನ್ನು ಸರಿಯಾಗಿ ಹೇಗೆ ಓದಬೇಕು.",
+   "q_explain": "ವಿಶ್ವಾಸಾರ್ಹ ತಫ್ಸೀರ್‌ಗಳ ಆಧಾರದಲ್ಲಿ ಈ ಆಯತ್‌ನ ಅರ್ಥವನ್ನು ವಿವರಿಸು ಮತ್ತು ನೀನು ಅವಲಂಬಿಸಿರುವ ಮೂಲಗಳನ್ನು ತಿಳಿಸು.",
+   "c_explain": "ಆಯತ್ ಅನ್ನು ವಿವರಿಸಿ",
+   "c_words": "ಪದದಿಂದ ಪದ",
+   "c_context": "ಸಂದರ್ಭ",
+   "c_surah": "ಈ ಸೂರಾ ಬಗ್ಗೆ",
+   "c_themes": "ಮುಖ್ಯ ವಿಷಯಗಳು",
+   "needPremium": "AI ಸಹಾಯಕ Premium ನ ಭಾಗವಾಗಿದೆ",
+   "subscribe": "ಚಂದಾದಾರರಾಗಿ",
+   "copy": "ಕಾಪಿ ಮಾಡಿ",
+   "copied": "ಕಾಪಿ ಆಗಿದೆ",
+   "error": "ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+   "leftShort": "ಉಳಿದಿವೆ: {n}",
+   "history": "ಇತಿಹಾಸ",
+   "backToChat": "ಚಾಟ್",
+   "newChat": "ಹೊಸ ಚಾಟ್",
+   "noChats": "ಇನ್ನೂ ಉಳಿಸಿದ ಚಾಟ್‌ಗಳಿಲ್ಲ",
+   "expand": "ಪೂರ್ಣ ಪರದೆ",
+   "collapse": "ಚಿಕ್ಕದಾಗಿಸಿ",
+   "ayahWord": "ಆಯತ್"
+  },
+  "ai_history": {
+   "history": "ಇತಿಹಾಸ",
+   "bills": "ರಸೀದಿಗಳು",
+   "deleteAll": "ಎಲ್ಲವನ್ನೂ ಅಳಿಸಿ",
+   "deleteAllText": "ವಿನಂತಿಗಳ ಸಂಪೂರ್ಣ ಇತಿಹಾಸವನ್ನು ಅಳಿಸಬೇಕೆ? ಇದನ್ನು ರದ್ದುಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+   "emptyHistory": "ಇನ್ನೂ AI ವಿನಂತಿಗಳಿಲ್ಲ",
+   "emptyBills": "ಇನ್ನೂ ಪಾವತಿಗಳಿಲ್ಲ",
+   "paid": "ಪಾವತಿಸಲಾಗಿದೆ",
+   "managePlay": "Google Play ನಲ್ಲಿ ನಿರ್ವಹಿಸಿ"
+  },
+  "mp3": {
+   "reciters": "ಖಾರಿಗಳು",
+   "all": "ಎಲ್ಲರೂ",
+   "listen": "ಸೂರಾಗಳನ್ನು ಕೇಳಿ",
+   "nowPlaying": "ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ",
+   "tapToListen": "ಸೂರಾದ MP3",
+   "pickSurah": "ಕೆಳಗೆ ಒಂದು ಸೂರಾವನ್ನು ಆರಿಸಿ",
+   "notAvailable": "ಈ ಖಾರಿಯ ಬಳಿ ಇಲ್ಲ",
+   "loading": "ಖಾರಿಗಳು ಲೋಡ್ ಆಗುತ್ತಿದ್ದಾರೆ…",
+   "loadError": "ಖಾರಿಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+   "playError": "ಆಡಿಯೊ ಪ್ಲೇ ಮಾಡಲಾಗಲಿಲ್ಲ",
+   "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+   "searchReciter": "ಖಾರಿಯನ್ನು ಹುಡುಕಿ",
+   "variants": "ಪಠಣಗಳು",
+   "shuffle": "ಮಿಶ್ರವಾಗಿ ಪ್ಲೇ ಮಾಡಿ",
+   "repeat": "ಸೂರಾವನ್ನು ಪುನರಾವರ್ತಿಸಿ",
+   "download": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+   "downloadError": "ಸೂರಾ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ",
+   "deleteDownload": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಸೂರಾವನ್ನು ಈ ಫೋನ್‌ನಿಂದ ತೆಗೆದುಹಾಕಬೇಕೆ?",
+   "delete": "ತೆಗೆದುಹಾಕಿ",
+   "cancel": "ರದ್ದುಮಾಡಿ",
+   "surahsShort": "ಸೂರಾಗಳು",
+   "reciter": "ಖಾರಿ",
+   "surahs": "ಸೂರಾಗಳು",
+   "downloadAllQ": "ಈ ಖಾರಿಯ ಎಲ್ಲಾ ಸೂರಾಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕೆ? ಇದಕ್ಕೆ ಬಹಳ ಸ್ಥಳ ಬೇಕಾಗುತ್ತದೆ.",
+   "deleteAllQ": "ಈ ಖಾರಿಯ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಸೂರಾಗಳನ್ನು ಅಳಿಸಬೇಕೆ?",
+   "size": "ಗಾತ್ರ",
+   "allSurahsN": "ಎಲ್ಲಾ ಸೂರಾಗಳು",
+   "left": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಉಳಿದಿದೆ",
+   "sizeUnknown": "ಗಾತ್ರವನ್ನು ಪಡೆಯಲಾಗಲಿಲ್ಲ",
+   "noNet": "ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ",
+   "noNetHint": "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಸೂರಾಗಳು ಮಾತ್ರ ಲಭ್ಯ",
+   "more": "ಇನ್ನಷ್ಟು"
+  },
+  "premium": {
+   "title": "AI ಸಹಾಯಕನೊಂದಿಗೆ Premium",
+   "perDay": "ದಿನಕ್ಕೆ ಪ್ರಶ್ನೆಗಳು",
+   "period": "ಅವಧಿ",
+   "p_day": "ದಿನ",
+   "p_week": "ವಾರ",
+   "p_2weeks": "2 ವಾರಗಳು",
+   "p_month": "ತಿಂಗಳು",
+   "p_6months": "6 ತಿಂಗಳು",
+   "p_year": "ವರ್ಷ",
+   "per_week": "ವಾರಕ್ಕೆ",
+   "per_month": "ತಿಂಗಳಿಗೆ",
+   "per_6months": "6 ತಿಂಗಳಿಗೆ",
+   "per_year": "ವರ್ಷಕ್ಕೆ",
+   "total": "ಒಟ್ಟು {n} ಪ್ರಶ್ನೆಗಳು · 100 ಪ್ರಶ್ನೆಗಳಿಗೆ {p}",
+   "buy": "{p} ಗೆ ಪಡೆಯಿರಿ",
+   "renew": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಣಗೊಳ್ಳುತ್ತದೆ. Google Play ನಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದುಮಾಡಿ.",
+   "pending": "ಪಾವತಿ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿದೆ. Premium ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆನ್ ಆಗುತ್ತದೆ.",
+   "notDone": "ಖರೀದಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ",
+   "forAccount": "Premium ಅನ್ನು ಈ ಖಾತೆಗೆ ಲಿಂಕ್ ಮಾಡಲಾಗುವುದು:",
+   "transferTitle": "ಚಂದಾದಾರಿಕೆ ಬೇರೆ ಖಾತೆಯಲ್ಲಿದೆ",
+   "transferText": "ಈ ಚಂದಾದಾರಿಕೆಗೆ ಪಾವತಿಸಲಾಗಿದೆ, ಆದರೆ ಅದು ಆ್ಯಪ್‌ನ ಬೇರೆ ಖಾತೆಗೆ ಲಿಂಕ್ ಆಗಿದೆ. Premium ಅನ್ನು ಪ್ರಸ್ತುತ ಖಾತೆಗೆ ಸರಿಸಬೇಕೆ? ಬೇರೆ ಖಾತೆಯಲ್ಲಿ AI ಸಹಾಯಕ ಆಫ್ ಆಗುತ್ತದೆ.",
+   "transferYes": "ಸರಿಸಿ",
+   "transferNo": "ರದ್ದುಮಾಡಿ",
+   "linkHere": "ಈ ಖಾತೆಗೆ ಲಿಂಕ್ ಮಾಡಿ",
+   "subscribed": "ಚಂದಾದಾರರಾಗಿದ್ದೀರಿ",
+   "alreadyOwned": "ಈ ಯೋಜನೆ ನಿಮ್ಮ ಬಳಿ ಈಗಾಗಲೇ ಇದೆ"
+  },
+  "profile": {
+   "signIn": "ಸೈನ್ ಇನ್ ಮಾಡಿ",
+   "profile": "ಪ್ರೊಫೈಲ್",
+   "guestTitle": "ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿಲ್ಲ",
+   "guestText": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು ಮತ್ತು ಪದಗಳನ್ನು ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಇರಿಸಲು ಮತ್ತು AI ಯೊಂದಿಗೆ Premium ತೆರೆಯಲು ಸೈನ್ ಇನ್ ಮಾಡಿ",
+   "localOnly": "ಸದ್ಯಕ್ಕೆ ಎಲ್ಲವೂ ಈ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತದೆ",
+   "linked": "Google ಖಾತೆ ಸಂಪರ್ಕಗೊಂಡಿದೆ",
+   "ofAyahs": "ಕುರ್‌ಆನ್‌ನ {n} ಆಯತ್‌ಗಳಲ್ಲಿ",
+   "surahsDone": "ಪೂರ್ಣ ಸೂರಾಗಳು: {n}",
+   "ayahsRead": "ಓದಿದ ಆಯತ್‌ಗಳು",
+   "premText": "ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ",
+   "aiTitle": "AI ಸಹಾಯಕ",
+   "aiSub": "ಆಯತ್‌ಗಳು ಮತ್ತು ಪದಗಳ ಬಗ್ಗೆ ವಿವರಣೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು",
+   "aiSoon": "ಶೀಘ್ರದಲ್ಲೇ ಲಭ್ಯ",
+   "cancelSub": "ಚಂದಾದಾರಿಕೆ ರದ್ದುಮಾಡಿ",
+   "deleteProfile": "ಪ್ರೊಫೈಲ್ ಅಳಿಸಿ",
+   "deleteQ": "ಪ್ರೊಫೈಲ್ ಅಳಿಸಬೇಕೆ?",
+   "deleteText": "ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಅದರ ಎಲ್ಲಾ ಡೇಟಾ (ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು, ಉಳಿಸಿದ ಪದಗಳು, ಓದಿನ ಪ್ರಗತಿ ಮತ್ತು AI ಇತಿಹಾಸ) ಸರ್ವರ್‌ನಿಂದ ಮತ್ತು ಈ ಫೋನ್‌ನಿಂದ ಅಳಿಸಲ್ಪಡುತ್ತದೆ. ಇದನ್ನು ರದ್ದುಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.\n\nಇದರಿಂದ ನಿಮ್ಮ Google Play ಚಂದಾದಾರಿಕೆ ರದ್ದಾಗುವುದಿಲ್ಲ.",
+   "cancelSubQ": "ಚಂದಾದಾರಿಕೆ ರದ್ದುಮಾಡಬೇಕೆ?",
+   "cancelSubText": "Google Play ತೆರೆಯುತ್ತದೆ, ಅಲ್ಲಿ ನೀವು ಚಂದಾದಾರಿಕೆಯನ್ನು ರದ್ದುಮಾಡಬಹುದು. Premium ಮತ್ತು AI ಸಹಾಯಕ ಪಾವತಿಸಿದ ಅವಧಿಯ ಅಂತ್ಯದವರೆಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ.",
+   "keepSub": "ಇರಿಸಿಕೊಳ್ಳಿ",
+   "toCancel": "ಹೌದು, ರದ್ದುಮಾಡಿ",
+   "cancel": "ಹಿಂದೆ",
+   "delete": "ಅಳಿಸಿ",
+   "signOut": "ಸೈನ್ ಔಟ್ ಮಾಡಿ",
+   "subBlockTitle": "ಮೊದಲು ನಿಮ್ಮ ಚಂದಾದಾರಿಕೆಯನ್ನು ರದ್ದುಮಾಡಿ",
+   "subBlockText": "ನಿಮ್ಮ ಬಳಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಣಗೊಳ್ಳುವ Premium ಚಂದಾದಾರಿಕೆ ಇದೆ. ಖಾತೆಯನ್ನು ಅಳಿಸುವುದರಿಂದ ಅದು ರದ್ದಾಗುವುದಿಲ್ಲ: Google Play ನಿಮ್ಮಿಂದ ಶುಲ್ಕ ಪಡೆಯುತ್ತಲೇ ಇರುತ್ತದೆ. Google Play ನಲ್ಲಿ ಚಂದಾದಾರಿಕೆಯನ್ನು ರದ್ದುಮಾಡಿ, ನಂತರ ನೀವು ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಳಿಸಬಹುದು.",
+   "delWillTitle": "ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲ್ಪಡುತ್ತದೆ:",
+   "delBookmarks": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು",
+   "delWords": "ಉಳಿಸಿದ ಪದಗಳು",
+   "delProgress": "ಓದಿನ ಪ್ರಗತಿ",
+   "delAiHistory": "AI ಇತಿಹಾಸ",
+   "delSubNote": "ಇದರಿಂದ ನಿಮ್ಮ Google Play ಚಂದಾದಾರಿಕೆ ರದ್ದಾಗುವುದಿಲ್ಲ.",
+   "subNextTitle": "ಮುಂದೆ ಏನಾಗುತ್ತದೆ:",
+   "subOpensPlay": "Google Play ತೆರೆಯುತ್ತದೆ",
+   "subWorksUntil": "Premium ಅವಧಿ ಮುಗಿಯುವವರೆಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+   "subNoCharges": "ಹೊಸ ಶುಲ್ಕಗಳಿಲ್ಲ"
+  },
+  "onboarding": {
+   "lang": "ಭಾಷೆ",
+   "syncTitle": "ಸೈನ್ ಇನ್ ಮಾಡಿ ಮತ್ತು ಎಲ್ಲವನ್ನೂ ಉಳಿಸಿಕೊಳ್ಳಿ",
+   "syncText": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು ಮತ್ತು ಪದಗಳು ಕ್ಲೌಡ್‌ನಲ್ಲಿ, ಓದುವ ಸ್ಥಳ ಪ್ರತಿ ಸಾಧನದಲ್ಲಿ",
+   "premTitle": "AI ಯೊಂದಿಗೆ Premium",
+   "premText": "ಸೈನ್ ಇನ್ ನಂತರ ಲಭ್ಯ",
+   "google": "Google ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ",
+   "skip": "ಬಿಟ್ಟುಬಿಡಿ",
+   "terms": "ಮುಂದುವರಿಯುವ ಮೂಲಕ ನೀವು ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು ಒಪ್ಪುತ್ತೀರಿ",
+   "soon": "Google ಮೂಲಕ ಸೈನ್ ಇನ್ ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ",
+   "netError": "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ. ಭಾಷೆ ಡೌನ್‌ಲೋಡ್ ಆಗಿಲ್ಲ. ಸಂಪರ್ಕಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+   "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+   "loading": "ಭಾಷೆ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+   "cfgError": "GitHub account not set: replace YOUR_GITHUB in lib/content/content_store.dart",
+   "notFound": "ಭಾಷಾ ಫೈಲ್ GitHub ನಲ್ಲಿ ಸಿಗಲಿಲ್ಲ (404). ಖಾತೆಯ ಹೆಸರು, ರೆಪೊಸಿಟರಿ ಸಾರ್ವಜನಿಕವಾಗಿದೆಯೇ ಮತ್ತು ಫೈಲ್‌ಗಳು ಅದರ ಮೂಲ ಫೋಲ್ಡರ್‌ನಲ್ಲಿವೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ",
+   "failed": "ಸೈನ್ ಇನ್ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "legal": {
+   "terms": "ನಿಯಮಗಳು",
+   "privacy": "ಗೌಪ್ಯತೆ",
+   "offline": "ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "recite": {
+   "mode_voice": "ಕಂಠಪಾಠ ಪಠಣ",
+   "voiceTap": "ಟ್ಯಾಪ್ ಮಾಡಿ ಪಠಿಸಿ",
+   "voiceListening": "ಕೇಳುತ್ತಿದೆ",
+   "voiceLoading": "ಮಾಡೆಲ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+   "voiceNoStt": "ಮಾತು ಗುರುತಿಸುವಿಕೆ ಲಭ್ಯವಿಲ್ಲ. ಕೆಳಗೆ ಮಾಡೆಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+   "voiceNoArabic": "ಅರಬಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿಲ್ಲ. ಕೆಳಗೆ ಮಾಡೆಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+   "voiceMic": "ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಇಲ್ಲ. ಫೋನ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅನುಮತಿಸಿ.",
+   "voiceLoad": "ಗುರುತಿಸುವಿಕೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+   "voiceUseSystem": "ಸಿಸ್ಟಂ ಗುರುತಿಸುವಿಕೆಯನ್ನು ಬಳಸಿ",
+   "voiceErr": "ತಪ್ಪು",
+   "voiceDone": "ಮುಗಿದಿದೆ",
+   "tileErr": "ತಪ್ಪುಗಳು",
+   "tileTime": "ಸಮಯ",
+   "tileHints": "ಸುಳಿವುಗಳು",
+   "repeat": "ಪುನರಾವಲೋಕನ",
+   "asrLog": "ಗುರುತಿಸುವಿಕೆಯ ಲಾಗ್",
+   "asrCopy": "ಕಾಪಿ ಮಾಡಿ",
+   "modelTitle": "ಪಠಣದ ನಿಖರ ಗುರುತಿಸುವಿಕೆ",
+   "modelSub": "ಕುರ್‌ಆನ್ ಮಾಡೆಲ್, 60 MB. ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+   "modelDownload": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+   "modelCancel": "ರದ್ದುಮಾಡಿ",
+   "modelDelete": "ಅಳಿಸಿ",
+   "modelReady": "ಮಾಡೆಲ್ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದೆ",
+   "modelError": "ಡೌನ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ",
+   "surahOf": "ಸೂರಾ {n} / {t}",
+   "pageOf": "ಪುಟ {p} / {n}",
+   "voiceNoNet": "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕುರ್‌ಆನ್ ಮಾಡೆಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ: ಅದು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.",
+   "reciteClose": "ಮುಚ್ಚಿ",
+   "hint_read": "ಗಟ್ಟಿಯಾಗಿ ಪಠಿಸಿ",
+   "hint_readSub": "ಪಠ್ಯವನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ. ನೀವು ಪಠಿಸಿದಂತೆ ಪದಗಳು ಕಾಣಿಸುತ್ತವೆ.",
+   "hint_hint": "ಯಾವುದಾದರೂ ಆಯತ್‌ನ ಸಂಖ್ಯೆಯ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ",
+   "hint_hintSub": "ಸುಳಿವು: ಮುಂದಿನ ಪದ ಕ್ಷಣಕಾಲ ಕಾಣಿಸುತ್ತದೆ.",
+   "hint_err": "ತಪ್ಪು: ಆಯತ್ ಮತ್ತೊಮ್ಮೆ",
+   "hint_errSub": "ಆಯತ್ ಮತ್ತೆ ಮರೆಯಾಗುತ್ತದೆ. ಅದನ್ನು ಆರಂಭದಿಂದ ಪಠಿಸಿ.",
+   "hint_start": "ಪ್ರಾರಂಭಿಸಿ"
+  },
+  "rate": {
+   "title": "114 ಆ್ಯಪ್‌ಗೆ ರೇಟಿಂಗ್ ನೀಡಿ",
+   "cancel": "ರದ್ದುಮಾಡಿ"
+  }
+ },
+ "surahs": {
+  "1": [
+   "Al-Fatihah",
+   "The Opening"
+  ],
+  "2": [
+   "Al-Baqarah",
+   "The Cow"
+  ],
+  "3": [
+   "Ali Imran",
+   "The Family of Imran"
+  ],
+  "4": [
+   "An-Nisa",
+   "The Women"
+  ],
+  "5": [
+   "Al-Maidah",
+   "The Table Spread"
+  ],
+  "6": [
+   "Al-Anam",
+   "The Cattle"
+  ],
+  "7": [
+   "Al-Araf",
+   "The Heights"
+  ],
+  "8": [
+   "Al-Anfal",
+   "Spoils of war"
+  ],
+  "9": [
+   "At-Tawbah",
+   "Repentance"
+  ],
+  "10": [
+   "Yunus",
+   "Yunus"
+  ],
+  "11": [
+   "Hud",
+   "Hud"
+  ],
+  "12": [
+   "Yusuf",
+   "Joseph"
+  ],
+  "13": [
+   "Ar-Rad",
+   "The Thunder"
+  ],
+  "14": [
+   "Ibrahim",
+   "Abraham"
+  ],
+  "15": [
+   "Al-Hijr",
+   "The Rocky Tract"
+  ],
+  "16": [
+   "An-Nahl",
+   "The Bees"
+  ],
+  "17": [
+   "Al-Isra",
+   "The Night Journey"
+  ],
+  "18": [
+   "Al-Kahf",
+   "The Cave"
+  ],
+  "19": [
+   "Maryam",
+   "Maryam"
+  ],
+  "20": [
+   "Ta Ha",
+   "Ta Ha"
+  ],
+  "21": [
+   "Al-Anbiya",
+   "The Prophets"
+  ],
+  "22": [
+   "Al-Hajj",
+   "The Pilgrimage"
+  ],
+  "23": [
+   "Al-Muminun",
+   "The Believers"
+  ],
+  "24": [
+   "An-Nur",
+   "The Light"
+  ],
+  "25": [
+   "Al-Furqan",
+   "The Criterion"
+  ],
+  "26": [
+   "Ash-Shu'ara",
+   "The Poets"
+  ],
+  "27": [
+   "An-Naml",
+   "The Ants"
+  ],
+  "28": [
+   "Al-Qasas",
+   "The Stories"
+  ],
+  "29": [
+   "Al-Ankabut",
+   "The Spider"
+  ],
+  "30": [
+   "Ar-Rum",
+   "The Romans"
+  ],
+  "31": [
+   "Luqman",
+   "Luqman"
+  ],
+  "32": [
+   "As-Sajdah",
+   "The Prostration"
+  ],
+  "33": [
+   "Al-Ahzab",
+   "The Confederates"
+  ],
+  "34": [
+   "Saba",
+   "Sheba"
+  ],
+  "35": [
+   "Fatir",
+   "The Originator"
+  ],
+  "36": [
+   "Ya-Sin",
+   "The Letters Ya and Sin"
+  ],
+  "37": [
+   "As-Saffat",
+   "Those Ranged in Rows"
+  ],
+  "38": [
+   "Sad",
+   "The Letter Sad"
+  ],
+  "39": [
+   "Az-Zumar",
+   "The Groups"
+  ],
+  "40": [
+   "Ghafir",
+   "The Forgiver"
+  ],
+  "41": [
+   "Fussilat",
+   "Explained in Detail"
+  ],
+  "42": [
+   "Ash-Shura",
+   "The Consultation"
+  ],
+  "43": [
+   "Az-Zukhruf",
+   "The Ornaments"
+  ],
+  "44": [
+   "Ad-Dukhan",
+   "The Smoke"
+  ],
+  "45": [
+   "Al-Jathiyah",
+   "The Kneeling"
+  ],
+  "46": [
+   "Al-Ahqaf",
+   "The Sand Dunes"
+  ],
+  "47": [
+   "Muhammad",
+   "Muhammad"
+  ],
+  "48": [
+   "Al-Fath",
+   "The Victory"
+  ],
+  "49": [
+   "Al-Hujurat",
+   "The Chambers"
+  ],
+  "50": [
+   "Qaf",
+   "The letter Qaf"
+  ],
+  "51": [
+   "Adh-Dhariyat",
+   "The Scatterers"
+  ],
+  "52": [
+   "At-Tur",
+   "The Mount"
+  ],
+  "53": [
+   "An-Najm",
+   "The Star"
+  ],
+  "54": [
+   "Al-Qamar",
+   "The Moon"
+  ],
+  "55": [
+   "Ar-Rahman",
+   "The Most Merciful"
+  ],
+  "56": [
+   "Al-Waqi‘ah",
+   "The Inevitable Event"
+  ],
+  "57": [
+   "Al-Hadid",
+   "The Iron"
+  ],
+  "58": [
+   "Al-Mujadila",
+   "The Pleading Woman"
+  ],
+  "59": [
+   "Al-Hashr",
+   "The Gathering"
+  ],
+  "60": [
+   "Al-Mumtahanah",
+   "The Woman to Be Examined"
+  ],
+  "61": [
+   "As-Saff",
+   "The Ranks"
+  ],
+  "62": [
+   "Al-Jumu‘ah",
+   "Friday"
+  ],
+  "63": [
+   "Al-Munafiqun",
+   "The Hypocrites"
+  ],
+  "64": [
+   "At-Taghabun",
+   "Mutual Loss and Gain"
+  ],
+  "65": [
+   "At-Talaq",
+   "The Divorce"
+  ],
+  "66": [
+   "At-Tahrim",
+   "The Prohibition"
+  ],
+  "67": [
+   "Al-Mulk",
+   "The Sovereignty"
+  ],
+  "68": [
+   "Al-Qalam",
+   "The Pen"
+  ],
+  "69": [
+   "Al-Haqqah",
+   "The Inevitable Reality"
+  ],
+  "70": [
+   "Al-Ma‘arij",
+   "The Ascending Stairways"
+  ],
+  "71": [
+   "Nuh",
+   "Noah"
+  ],
+  "72": [
+   "Al-Jinn",
+   "The Jinn"
+  ],
+  "73": [
+   "Al-Muzzammil",
+   "The Enwrapped One"
+  ],
+  "74": [
+   "Al-Muddaththir",
+   "The Cloaked One"
+  ],
+  "75": [
+   "Al-Qiyamah",
+   "The Resurrection"
+  ],
+  "76": [
+   "Al-Insan",
+   "Man"
+  ],
+  "77": [
+   "Al-Mursalat",
+   "Those Sent Forth"
+  ],
+  "78": [
+   "An-Naba’",
+   "The Great News"
+  ],
+  "79": [
+   "An-Nazi‘at",
+   "Those Who Extract"
+  ],
+  "80": [
+   "‘Abasa",
+   "He Frowned"
+  ],
+  "81": [
+   "At-Takwir",
+   "The Folding Up"
+  ],
+  "82": [
+   "Al-Infitar",
+   "The Cleaving"
+  ],
+  "83": [
+   "Al-Mutaffifin",
+   "The Defrauders"
+  ],
+  "84": [
+   "Al-Inshiqaq",
+   "The Splitting Open"
+  ],
+  "85": [
+   "Al-Buruj",
+   "The Constellations"
+  ],
+  "86": [
+   "At-Tariq",
+   "The Night-Comer"
+  ],
+  "87": [
+   "Al-A‘la",
+   "The Most High"
+  ],
+  "88": [
+   "Al-Ghashiyah",
+   "The Overwhelming"
+  ],
+  "89": [
+   "Al-Fajr",
+   "The Dawn"
+  ],
+  "90": [
+   "Al-Balad",
+   "The City"
+  ],
+  "91": [
+   "Ash-Shams",
+   "The Sun"
+  ],
+  "92": [
+   "Al-Layl",
+   "The Night"
+  ],
+  "93": [
+   "Ad-Duha",
+   "The Morning Brightness"
+  ],
+  "94": [
+   "Ash-Sharh",
+   "The Expansion"
+  ],
+  "95": [
+   "At-Tin",
+   "The Fig"
+  ],
+  "96": [
+   "Al-‘Alaq",
+   "The Clinging Clot"
+  ],
+  "97": [
+   "Al-Qadr",
+   "The Decree"
+  ],
+  "98": [
+   "Al-Bayyinah",
+   "The Clear Evidence"
+  ],
+  "99": [
+   "Az-Zalzalah",
+   "The Earthquake"
+  ],
+  "100": [
+   "Al-‘Adiyat",
+   "The Chargers"
+  ],
+  "101": [
+   "Al-Qari‘ah",
+   "The Striking Calamity"
+  ],
+  "102": [
+   "At-Takathur",
+   "The Rivalry in Increase"
+  ],
+  "103": [
+   "Al-‘Asr",
+   "The Time"
+  ],
+  "104": [
+   "Al-Humazah",
+   "The Slanderer"
+  ],
+  "105": [
+   "Al-Fil",
+   "The Elephant"
+  ],
+  "106": [
+   "Quraysh",
+   "Quraysh"
+  ],
+  "107": [
+   "Al-Ma‘un",
+   "Small Kindnesses"
+  ],
+  "108": [
+   "Al-Kawthar",
+   "The Abundance"
+  ],
+  "109": [
+   "Al-Kafirun",
+   "The Disbelievers"
+  ],
+  "110": [
+   "An-Nasr",
+   "The Help"
+  ],
+  "111": [
+   "Al-Masad",
+   "The Palm Fibre"
+  ],
+  "112": [
+   "Al-Ikhlas",
+   "The Sincerity"
+  ],
+  "113": [
+   "Al-Falaq",
+   "The Daybreak"
+  ],
+  "114": [
+   "An-Nas",
+   "Mankind"
+  ]
+ }
+}
