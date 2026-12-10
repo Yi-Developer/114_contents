@@ -334,39 +334,39 @@
  "surahs": {
   "1": [
    "Al-Fatihah",
-   "The Opening"
+   "Pembukaan"
   ],
   "2": [
    "Al-Baqarah",
-   "The Cow"
+   "Sapi Betina"
   ],
   "3": [
    "Ali Imran",
-   "The Family of Imran"
+   "Keluarga Imran"
   ],
   "4": [
    "An-Nisa",
-   "The Women"
+   "Perempuan"
   ],
   "5": [
    "Al-Maidah",
-   "The Table Spread"
+   "Hidangan"
   ],
   "6": [
    "Al-Anam",
-   "The Cattle"
+   "Hewan Ternak"
   ],
   "7": [
    "Al-Araf",
-   "The Heights"
+   "Tempat Tertinggi"
   ],
   "8": [
    "Al-Anfal",
-   "Spoils of war"
+   "Harta Rampasan Perang"
   ],
   "9": [
    "At-Tawbah",
-   "Repentance"
+   "Pengampunan"
   ],
   "10": [
    "Yunus",
@@ -378,31 +378,31 @@
   ],
   "12": [
    "Yusuf",
-   "Joseph"
+   "Yusuf"
   ],
   "13": [
    "Ar-Rad",
-   "The Thunder"
+   "Guruh"
   ],
   "14": [
    "Ibrahim",
-   "Abraham"
+   "Ibrahim"
   ],
   "15": [
    "Al-Hijr",
-   "The Rocky Tract"
+   "Hijr"
   ],
   "16": [
    "An-Nahl",
-   "The Bees"
+   "Lebah"
   ],
   "17": [
    "Al-Isra",
-   "The Night Journey"
+   "Perjalanan Malam"
   ],
   "18": [
    "Al-Kahf",
-   "The Cave"
+   "Gua"
   ],
   "19": [
    "Maryam",
@@ -414,43 +414,43 @@
   ],
   "21": [
    "Al-Anbiya",
-   "The Prophets"
+   "Para Nabi"
   ],
   "22": [
    "Al-Hajj",
-   "The Pilgrimage"
+   "Haji"
   ],
   "23": [
    "Al-Muminun",
-   "The Believers"
+   "Orang-Orang Mukmin"
   ],
   "24": [
    "An-Nur",
-   "The Light"
+   "Cahaya"
   ],
   "25": [
    "Al-Furqan",
-   "The Criterion"
+   "Pembeda"
   ],
   "26": [
    "Ash-Shu'ara",
-   "The Poets"
+   "Para Penyair"
   ],
   "27": [
    "An-Naml",
-   "The Ants"
+   "Semut"
   ],
   "28": [
    "Al-Qasas",
-   "The Stories"
+   "Kisah-Kisah"
   ],
   "29": [
    "Al-Ankabut",
-   "The Spider"
+   "Laba-Laba"
   ],
   "30": [
    "Ar-Rum",
-   "The Romans"
+   "Bangsa Romawi"
   ],
   "31": [
    "Luqman",
@@ -458,63 +458,63 @@
   ],
   "32": [
    "As-Sajdah",
-   "The Prostration"
+   "Sujud"
   ],
   "33": [
    "Al-Ahzab",
-   "The Confederates"
+   "Golongan yang Bersekutu"
   ],
   "34": [
    "Saba",
-   "Sheba"
+   "Saba'"
   ],
   "35": [
    "Fatir",
-   "The Originator"
+   "Pencipta"
   ],
   "36": [
    "Ya-Sin",
-   "The Letters Ya and Sin"
+   "Ya Sin"
   ],
   "37": [
    "As-Saffat",
-   "Those Ranged in Rows"
+   "Barisan-Barisan"
   ],
   "38": [
    "Sad",
-   "The Letter Sad"
+   "Sad"
   ],
   "39": [
    "Az-Zumar",
-   "The Groups"
+   "Rombongan-Rombongan"
   ],
   "40": [
    "Ghafir",
-   "The Forgiver"
+   "Yang Maha Pengampun"
   ],
   "41": [
    "Fussilat",
-   "Explained in Detail"
+   "Yang Dijelaskan"
   ],
   "42": [
    "Ash-Shura",
-   "The Consultation"
+   "Musyawarah"
   ],
   "43": [
    "Az-Zukhruf",
-   "The Ornaments"
+   "Perhiasan"
   ],
   "44": [
    "Ad-Dukhan",
-   "The Smoke"
+   "Kabut"
   ],
   "45": [
    "Al-Jathiyah",
-   "The Kneeling"
+   "Yang Berlutut"
   ],
   "46": [
    "Al-Ahqaf",
-   "The Sand Dunes"
+   "Bukit-Bukit Pasir"
   ],
   "47": [
    "Muhammad",
@@ -522,271 +522,271 @@
   ],
   "48": [
    "Al-Fath",
-   "The Victory"
+   "Kemenangan"
   ],
   "49": [
    "Al-Hujurat",
-   "The Chambers"
+   "Kamar-Kamar"
   ],
   "50": [
    "Qaf",
-   "The letter Qaf"
+   "Qaf"
   ],
   "51": [
    "Adh-Dhariyat",
-   "The Scatterers"
+   "Angin yang Menerbangkan"
   ],
   "52": [
    "At-Tur",
-   "The Mount"
+   "Bukit"
   ],
   "53": [
    "An-Najm",
-   "The Star"
+   "Bintang"
   ],
   "54": [
    "Al-Qamar",
-   "The Moon"
+   "Bulan"
   ],
   "55": [
    "Ar-Rahman",
-   "The Most Merciful"
+   "Yang Maha Pengasih"
   ],
   "56": [
    "Al-Waqi‘ah",
-   "The Inevitable Event"
+   "Hari Kiamat"
   ],
   "57": [
    "Al-Hadid",
-   "The Iron"
+   "Besi"
   ],
   "58": [
    "Al-Mujadila",
-   "The Pleading Woman"
+   "Gugatan"
   ],
   "59": [
    "Al-Hashr",
-   "The Gathering"
+   "Pengusiran"
   ],
   "60": [
    "Al-Mumtahanah",
-   "The Woman to Be Examined"
+   "Perempuan yang Diuji"
   ],
   "61": [
    "As-Saff",
-   "The Ranks"
+   "Barisan"
   ],
   "62": [
    "Al-Jumu‘ah",
-   "Friday"
+   "Jumat"
   ],
   "63": [
    "Al-Munafiqun",
-   "The Hypocrites"
+   "Orang-Orang Munafik"
   ],
   "64": [
    "At-Taghabun",
-   "Mutual Loss and Gain"
+   "Hari Ditampakkan Kesalahan"
   ],
   "65": [
    "At-Talaq",
-   "The Divorce"
+   "Talak"
   ],
   "66": [
    "At-Tahrim",
-   "The Prohibition"
+   "Pengharaman"
   ],
   "67": [
    "Al-Mulk",
-   "The Sovereignty"
+   "Kerajaan"
   ],
   "68": [
    "Al-Qalam",
-   "The Pen"
+   "Pena"
   ],
   "69": [
    "Al-Haqqah",
-   "The Inevitable Reality"
+   "Hari Kiamat"
   ],
   "70": [
    "Al-Ma‘arij",
-   "The Ascending Stairways"
+   "Tempat-Tempat Naik"
   ],
   "71": [
    "Nuh",
-   "Noah"
+   "Nuh"
   ],
   "72": [
    "Al-Jinn",
-   "The Jinn"
+   "Jin"
   ],
   "73": [
    "Al-Muzzammil",
-   "The Enwrapped One"
+   "Orang yang Berselimut"
   ],
   "74": [
    "Al-Muddaththir",
-   "The Cloaked One"
+   "Orang yang Berkemul"
   ],
   "75": [
    "Al-Qiyamah",
-   "The Resurrection"
+   "Hari Kiamat"
   ],
   "76": [
    "Al-Insan",
-   "Man"
+   "Manusia"
   ],
   "77": [
    "Al-Mursalat",
-   "Those Sent Forth"
+   "Malaikat-Malaikat yang Diutus"
   ],
   "78": [
    "An-Naba’",
-   "The Great News"
+   "Berita Besar"
   ],
   "79": [
    "An-Nazi‘at",
-   "Those Who Extract"
+   "Malaikat-Malaikat yang Mencabut"
   ],
   "80": [
    "‘Abasa",
-   "He Frowned"
+   "Ia Bermuka Masam"
   ],
   "81": [
    "At-Takwir",
-   "The Folding Up"
+   "Menggulung"
   ],
   "82": [
    "Al-Infitar",
-   "The Cleaving"
+   "Terbelah"
   ],
   "83": [
    "Al-Mutaffifin",
-   "The Defrauders"
+   "Orang-Orang yang Curang"
   ],
   "84": [
    "Al-Inshiqaq",
-   "The Splitting Open"
+   "Terbelah"
   ],
   "85": [
    "Al-Buruj",
-   "The Constellations"
+   "Gugusan Bintang"
   ],
   "86": [
    "At-Tariq",
-   "The Night-Comer"
+   "Yang Datang di Malam Hari"
   ],
   "87": [
    "Al-A‘la",
-   "The Most High"
+   "Yang Mahatinggi"
   ],
   "88": [
    "Al-Ghashiyah",
-   "The Overwhelming"
+   "Hari Pembalasan"
   ],
   "89": [
    "Al-Fajr",
-   "The Dawn"
+   "Fajar"
   ],
   "90": [
    "Al-Balad",
-   "The City"
+   "Negeri"
   ],
   "91": [
    "Ash-Shams",
-   "The Sun"
+   "Matahari"
   ],
   "92": [
    "Al-Layl",
-   "The Night"
+   "Malam"
   ],
   "93": [
    "Ad-Duha",
-   "The Morning Brightness"
+   "Waktu Duha"
   ],
   "94": [
    "Ash-Sharh",
-   "The Expansion"
+   "Lapang"
   ],
   "95": [
    "At-Tin",
-   "The Fig"
+   "Buah Tin"
   ],
   "96": [
    "Al-‘Alaq",
-   "The Clinging Clot"
+   "Segumpal Darah"
   ],
   "97": [
    "Al-Qadr",
-   "The Decree"
+   "Kemuliaan"
   ],
   "98": [
    "Al-Bayyinah",
-   "The Clear Evidence"
+   "Bukti yang Nyata"
   ],
   "99": [
    "Az-Zalzalah",
-   "The Earthquake"
+   "Guncangan"
   ],
   "100": [
    "Al-‘Adiyat",
-   "The Chargers"
+   "Kuda Perang yang Berlari Kencang"
   ],
   "101": [
    "Al-Qari‘ah",
-   "The Striking Calamity"
+   "Hari Kiamat"
   ],
   "102": [
    "At-Takathur",
-   "The Rivalry in Increase"
+   "Bermegah-megahan"
   ],
   "103": [
    "Al-‘Asr",
-   "The Time"
+   "Masa"
   ],
   "104": [
    "Al-Humazah",
-   "The Slanderer"
+   "Pengumpat"
   ],
   "105": [
    "Al-Fil",
-   "The Elephant"
+   "Gajah"
   ],
   "106": [
    "Quraysh",
-   "Quraysh"
+   "Suku Quraisy"
   ],
   "107": [
    "Al-Ma‘un",
-   "Small Kindnesses"
+   "Barang yang Berguna"
   ],
   "108": [
    "Al-Kawthar",
-   "The Abundance"
+   "Nikmat yang Berlimpah"
   ],
   "109": [
    "Al-Kafirun",
-   "The Disbelievers"
+   "Orang-Orang Kafir"
   ],
   "110": [
    "An-Nasr",
-   "The Help"
+   "Pertolongan"
   ],
   "111": [
    "Al-Masad",
-   "The Palm Fibre"
+   "Sabut"
   ],
   "112": [
    "Al-Ikhlas",
-   "The Sincerity"
+   "Ikhlas"
   ],
   "113": [
    "Al-Falaq",
-   "The Daybreak"
+   "Waktu Subuh"
   ],
   "114": [
    "An-Nas",
-   "Mankind"
+   "Manusia"
   ]
  }
 }
