@@ -50,6 +50,8 @@
    "ayahMany": "vers",
    "pluralRule": "none",
    "contactDev": "Kontakt udvikleren",
+   "contactMail": "E-mail",
+   "contactTelegram": "Telegram",
    "emailCopied": "E-mailadressen er kopieret",
    "downloadSize": "Downloadstørrelse",
    "unitMB": "MB",

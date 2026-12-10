@@ -50,6 +50,8 @@
    "ayahMany": "আয়াত",
    "pluralRule": "none",
    "contactDev": "ডেভেলপারের সাথে যোগাযোগ",
+   "contactMail": "ইমেইল",
+   "contactTelegram": "টেলিগ্রাম",
    "emailCopied": "ইমেইল কপি হয়েছে",
    "downloadSize": "ডাউনলোডের আকার",
    "unitMB": "MB",

@@ -50,6 +50,8 @@
    "ayahMany": "ayahs",
    "pluralRule": "en",
    "contactDev": "Contact the developer",
+   "contactMail": "Email",
+   "contactTelegram": "Telegram",
    "emailCopied": "Email copied",
    "downloadSize": "Download size",
    "unitMB": "MB",

@@ -50,6 +50,8 @@
    "ayahMany": "ayet",
    "pluralRule": "none",
    "contactDev": "Geliştiriciyle iletişime geçin",
+   "contactMail": "E-posta",
+   "contactTelegram": "Telegram",
    "emailCopied": "E-posta kopyalandı",
    "downloadSize": "İndirme boyutu",
    "unitMB": "MB",

@@ -50,6 +50,8 @@
    "ayahMany": "pantu",
    "pluralRule": "lt",
    "contactDev": "Sazināties ar izstrādātāju",
+   "contactMail": "E-pasts",
+   "contactTelegram": "Telegram",
    "emailCopied": "E-pasta adrese nokopēta",
    "downloadSize": "Lejupielādes lielums",
    "unitMB": "MB",

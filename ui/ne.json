@@ -50,6 +50,8 @@
    "ayahMany": "आयत",
    "pluralRule": "none",
    "contactDev": "विकासकर्तालाई सम्पर्क गर्नुहोस्",
+   "contactMail": "इमेल",
+   "contactTelegram": "टेलिग्राम",
    "emailCopied": "इमेल ठेगाना कपी भयो",
    "downloadSize": "डाउनलोडको आकार",
    "unitMB": "MB",

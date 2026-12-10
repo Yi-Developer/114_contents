@@ -50,6 +50,8 @@
    "ayahMany": "節",
    "pluralRule": "none",
    "contactDev": "開発者に連絡",
+   "contactMail": "メール",
+   "contactTelegram": "テレグラム",
    "emailCopied": "メールアドレスをコピーしました",
    "downloadSize": "ダウンロードサイズ",
    "unitMB": "MB",

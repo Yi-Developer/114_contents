@@ -50,6 +50,8 @@
    "ayahMany": "salmi",
    "pluralRule": "en",
    "contactDev": "Võta arendajaga ühendust",
+   "contactMail": "E-post",
+   "contactTelegram": "Telegram",
    "emailCopied": "E-posti aadress kopeeritud",
    "downloadSize": "Allalaadimise maht",
    "unitMB": "MB",

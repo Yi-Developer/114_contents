@@ -50,6 +50,8 @@
    "ayahMany": "jaetta",
    "pluralRule": "en",
    "contactDev": "Ota yhteyttä kehittäjään",
+   "contactMail": "Sähköposti",
+   "contactTelegram": "Telegram",
    "emailCopied": "Sähköpostiosoite kopioitu",
    "downloadSize": "Latauksen koko",
    "unitMB": "Mt",

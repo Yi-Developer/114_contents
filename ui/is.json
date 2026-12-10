@@ -50,6 +50,8 @@
    "ayahMany": "vers",
    "pluralRule": "none",
    "contactDev": "Hafa samband við þróunaraðila",
+   "contactMail": "Tölvupóstur",
+   "contactTelegram": "Telegram",
    "emailCopied": "Netfang afritað",
    "downloadSize": "Stærð niðurhals",
    "unitMB": "MB",

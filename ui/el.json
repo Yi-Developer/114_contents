@@ -50,6 +50,8 @@
    "ayahMany": "εδάφια",
    "pluralRule": "en",
    "contactDev": "Επικοινωνία με τον προγραμματιστή",
+   "contactMail": "Email",
+   "contactTelegram": "Telegram",
    "emailCopied": "Το email αντιγράφηκε",
    "downloadSize": "Μέγεθος λήψης",
    "unitMB": "MB",

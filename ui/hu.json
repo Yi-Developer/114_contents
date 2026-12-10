@@ -50,6 +50,8 @@
    "ayahMany": "vers",
    "pluralRule": "none",
    "contactDev": "Kapcsolat a fejlesztővel",
+   "contactMail": "E-mail",
+   "contactTelegram": "Telegram",
    "emailCopied": "Az e-mail-cím kimásolva",
    "downloadSize": "Letöltés mérete",
    "unitMB": "MB",

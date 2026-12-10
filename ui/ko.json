@@ -50,6 +50,8 @@
    "ayahMany": "절",
    "pluralRule": "none",
    "contactDev": "개발자에게 문의",
+   "contactMail": "이메일",
+   "contactTelegram": "텔레그램",
    "emailCopied": "이메일을 복사했습니다",
    "downloadSize": "다운로드 크기",
    "unitMB": "MB",

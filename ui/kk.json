@@ -50,6 +50,8 @@
    "ayahMany": "аят",
    "pluralRule": "none",
    "contactDev": "Әзірлеушімен байланысу",
+   "contactMail": "Пошта",
+   "contactTelegram": "Телеграм",
    "emailCopied": "Пошта көшірілді",
    "downloadSize": "Жүктеу көлемі",
    "unitMB": "МБ",

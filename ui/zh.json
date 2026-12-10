@@ -50,6 +50,8 @@
    "ayahMany": "节",
    "pluralRule": "none",
    "contactDev": "联系开发者",
+   "contactMail": "邮箱",
+   "contactTelegram": "Telegram",
    "emailCopied": "邮箱已复制",
    "downloadSize": "下载大小",
    "unitMB": "MB",
