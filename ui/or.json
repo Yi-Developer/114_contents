@@ -76,7 +76,12 @@
    "guestMp3": "ପ୍ରିୟ କାରୀ ଓ ସୂରା",
    "guestProgress": "ପଢ଼ିବା ଅଗ୍ରଗତି",
    "guestAi": "AI ସହାୟକର ସଦସ୍ୟତା ସୁବିଧା",
-   "jumuahPopTitle": "ଜୁମା!"
+   "jumuahPopTitle": "ଜୁମା!",
+   "favAdded": "ବୁକମାର୍କରେ ଯୋଡ଼ାଗଲା",
+   "favRemoved": "ବୁକମାର୍କରୁ ହଟାଗଲା",
+   "dlDone": "ଡାଉନଲୋଡ ହେଲା: {name}",
+   "dlStarted": "ଡାଉନଲୋଡ ଆରମ୍ଭ ହେଲା: {n}",
+   "deletedN": "ବିଲୋପ ହେଲା: {n}"
   },
   "place": {
    "Мекканская": "ମକ୍କା",

@@ -76,7 +76,12 @@
    "guestMp3": "Owerenga ndi ma surah omwe mumakonda",
    "guestProgress": "Kupita patsogolo kwa kuwerenga",
    "guestAi": "Mwayi wolembetsa wothandizira wa AI",
-   "jumuahPopTitle": "Juma!"
+   "jumuahPopTitle": "Juma!",
+   "favAdded": "Zawonjezedwa ku zizindikiro",
+   "favRemoved": "Zachotsedwa ku zizindikiro",
+   "dlDone": "Zatsitsidwa: {name}",
+   "dlStarted": "Kutsitsa kwayamba: {n}",
+   "deletedN": "Zachotsedwa: {n}"
   },
   "place": {
    "Мекканская": "Makka",

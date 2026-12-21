@@ -76,7 +76,12 @@
    "guestMp3": "ກໍຣີ ແລະ ຊູເຣາະຮ໌ທີ່ມັກ",
    "guestProgress": "ຄວາມຄືບໜ້າການອ່ານ",
    "guestAi": "ສິດສະໝັກຜູ້ຊ່ວຍ AI",
-   "jumuahPopTitle": "ຈຸມອະ!"
+   "jumuahPopTitle": "ຈຸມອະ!",
+   "favAdded": "ເພີ່ມໃສ່ບຸກມາກແລ້ວ",
+   "favRemoved": "ລຶບອອກຈາກບຸກມາກແລ້ວ",
+   "dlDone": "ດາວໂຫຼດແລ້ວ: {name}",
+   "dlStarted": "ເລີ່ມດາວໂຫຼດ: {n}",
+   "deletedN": "ລຶບແລ້ວ: {n}"
   },
   "place": {
    "Мекканская": "ມັກກະ",

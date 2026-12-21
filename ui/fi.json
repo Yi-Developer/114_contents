@@ -76,7 +76,12 @@
    "guestMp3": "Suosikkiresitoijat ja suurat",
    "guestProgress": "Lukemisen edistyminen",
    "guestAi": "Pääsy tekoälyavustajan tilaukseen",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Lisätty kirjanmerkkeihin",
+   "favRemoved": "Poistettu kirjanmerkeistä",
+   "dlDone": "Ladattu: {name}",
+   "dlStarted": "Lataus alkoi: {n}",
+   "deletedN": "Poistettu: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

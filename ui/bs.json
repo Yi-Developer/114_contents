@@ -76,7 +76,12 @@
    "guestMp3": "Omiljeni učači i sure",
    "guestProgress": "Napredak čitanja",
    "guestAi": "Pristup pretplati na AI asistenta",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Dodano u oznake",
+   "favRemoved": "Uklonjeno iz oznaka",
+   "dlDone": "Preuzeto: {name}",
+   "dlStarted": "Preuzimanje je počelo: {n}",
+   "deletedN": "Izbrisano: {n}"
   },
   "place": {
    "Мекканская": "Meka",

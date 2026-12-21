@@ -76,7 +76,12 @@
    "guestMp3": "Lemmikretsiteerijad ja suurad",
    "guestProgress": "Lugemise edenemine",
    "guestAi": "Juurdepääs tehisintellekti assistendi tellimusele",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Lisatud järjehoidjatesse",
+   "favRemoved": "Eemaldatud järjehoidjatest",
+   "dlDone": "Alla laaditud: {name}",
+   "dlStarted": "Allalaadimine algas: {n}",
+   "deletedN": "Kustutatud: {n}"
   },
   "place": {
    "Мекканская": "Meka",

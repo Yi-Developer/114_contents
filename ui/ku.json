@@ -76,7 +76,12 @@
    "guestMp3": "Qarî û sûreyên bijare",
    "guestProgress": "Pêşketina xwendinê",
    "guestAi": "Gihîştina abonetiya alîkarê AI",
-   "jumuahPopTitle": "Îne!"
+   "jumuahPopTitle": "Îne!",
+   "favAdded": "Li nîşanan hate zêdekirin",
+   "favRemoved": "Ji nîşanan hate rakirin",
+   "dlDone": "Hate daxistin: {name}",
+   "dlStarted": "Daxistin dest pê kir: {n}",
+   "deletedN": "Hate jêbirin: {n}"
   },
   "place": {
    "Мекканская": "Mekke",

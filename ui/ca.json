@@ -76,7 +76,12 @@
    "guestMp3": "Recitadors i sures preferits",
    "guestProgress": "Progrés de lectura",
    "guestAi": "Accés a la subscripció a l’assistent d’IA",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Afegit als marcadors",
+   "favRemoved": "Tret dels marcadors",
+   "dlDone": "Baixat: {name}",
+   "dlStarted": "Baixada iniciada: {n}",
+   "deletedN": "Suprimit: {n}"
   },
   "place": {
    "Мекканская": "La Meca",

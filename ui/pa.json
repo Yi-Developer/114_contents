@@ -76,7 +76,12 @@
    "guestMp3": "پسندیدہ قاری تے سورتاں",
    "guestProgress": "پڑھن دی ترقی",
    "guestAi": "اے آئی مددگار دی رکنیت تک رسائی",
-   "jumuahPopTitle": "جمعہ!"
+   "jumuahPopTitle": "جمعہ!",
+   "favAdded": "بک مارکس وچ شامل کیتا",
+   "favRemoved": "بک مارکس توں ہٹایا",
+   "dlDone": "ڈاؤن لوڈ ہو گیا: {name}",
+   "dlStarted": "ڈاؤن لوڈ شروع: {n}",
+   "deletedN": "مٹایا گیا: {n}"
   },
   "place": {
    "Мекканская": "مکہ",

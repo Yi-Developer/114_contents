@@ -76,7 +76,12 @@
    "guestMp3": "Recitadores e suratas favoritos",
    "guestProgress": "Progresso de leitura",
    "guestAi": "Acesso à subscrição do assistente de IA",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Adicionado aos marcadores",
+   "favRemoved": "Removido dos marcadores",
+   "dlDone": "Transferido: {name}",
+   "dlStarted": "Transferência iniciada: {n}",
+   "deletedN": "Eliminado: {n}"
   },
   "place": {
    "Мекканская": "Meca",

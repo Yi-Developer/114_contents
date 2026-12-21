@@ -76,7 +76,12 @@
    "guestMp3": "Gunsteling voordraers en surahs",
    "guestProgress": "Leesvordering",
    "guestAi": "Toegang tot intekening op die KI-assistent",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "By boekmerke gevoeg",
+   "favRemoved": "Uit boekmerke verwyder",
+   "dlDone": "Afgelaai: {name}",
+   "dlStarted": "Aflaai het begin: {n}",
+   "deletedN": "Geskrap: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

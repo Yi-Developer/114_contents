@@ -76,7 +76,12 @@
    "guestMp3": "Recitadores e suras favoritos",
    "guestProgress": "Progreso de lectura",
    "guestAi": "Acceso á subscrición do asistente de IA",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Engadido aos marcadores",
+   "favRemoved": "Quitado dos marcadores",
+   "dlDone": "Descargado: {name}",
+   "dlStarted": "Descarga iniciada: {n}",
+   "deletedN": "Eliminado: {n}"
   },
   "place": {
    "Мекканская": "A Meca",

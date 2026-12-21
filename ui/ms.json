@@ -76,7 +76,12 @@
    "guestMp3": "Qari dan surah kegemaran",
    "guestProgress": "Kemajuan bacaan",
    "guestAi": "Akses langganan pembantu AI",
-   "jumuahPopTitle": "Jumaat!"
+   "jumuahPopTitle": "Jumaat!",
+   "favAdded": "Ditambah ke penanda buku",
+   "favRemoved": "Dibuang daripada penanda buku",
+   "dlDone": "Dimuat turun: {name}",
+   "dlStarted": "Muat turun bermula: {n}",
+   "deletedN": "Dipadam: {n}"
   },
   "place": {
    "Мекканская": "Makkah",

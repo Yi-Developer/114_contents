@@ -76,7 +76,12 @@
    "guestMp3": "Favori kâriler ve sureler",
    "guestProgress": "Okuma ilerlemesi",
    "guestAi": "Yapay zekâ asistanına abone olma",
-   "jumuahPopTitle": "Cuma!"
+   "jumuahPopTitle": "Cuma!",
+   "favAdded": "Yer imlerine eklendi",
+   "favRemoved": "Yer imlerinden kaldırıldı",
+   "dlDone": "İndirildi: {name}",
+   "dlStarted": "İndirme başladı: {n}",
+   "deletedN": "Silindi: {n}"
   },
   "place": {
    "Мекканская": "Mekke",

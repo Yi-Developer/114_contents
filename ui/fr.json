@@ -76,7 +76,12 @@
    "guestMp3": "Récitateurs et sourates favoris",
    "guestProgress": "Progression de lecture",
    "guestAi": "Accès à l’abonnement à l’assistant IA",
-   "jumuahPopTitle": "Joumou'a!"
+   "jumuahPopTitle": "Joumou'a!",
+   "favAdded": "Ajouté aux signets",
+   "favRemoved": "Retiré des signets",
+   "dlDone": "Téléchargé : {name}",
+   "dlStarted": "Téléchargement lancé : {n}",
+   "deletedN": "Supprimé : {n}"
   },
   "place": {
    "Мекканская": "La Mecque",

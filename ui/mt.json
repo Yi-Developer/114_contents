@@ -76,7 +76,12 @@
    "guestMp3": "Reċitaturi u suri favoriti",
    "guestProgress": "Progress tal-qari",
    "guestAi": "Aċċess għall-abbonament tal-assistent tal-AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Miżjud mal-bookmarks",
+   "favRemoved": "Imneħħi mill-bookmarks",
+   "dlDone": "Imniżżel: {name}",
+   "dlStarted": "Bdiet it-tniżżila: {n}",
+   "deletedN": "Imħassar: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

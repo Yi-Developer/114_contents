@@ -76,7 +76,12 @@
    "guestMp3": "Pasand ke qari aur surah",
    "guestProgress": "Parhai ke progress",
    "guestAi": "AI sahayak ke subscription ke access",
-   "jumuahPopTitle": "Jumma!"
+   "jumuahPopTitle": "Jumma!",
+   "favAdded": "Bookmark me jorra gaya",
+   "favRemoved": "Bookmark se hatawa gaya",
+   "dlDone": "Download hoe gaya: {name}",
+   "dlStarted": "Download suru hoe gaya: {n}",
+   "deletedN": "Mitawa gaya: {n}"
   },
   "place": {
    "Мекканская": "Makka",

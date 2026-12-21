@@ -76,7 +76,12 @@
    "guestMp3": "Munasqayki qarikuna suraskuna",
    "guestProgress": "Ñawinchaypa ñawpaqman purinan",
    "guestAi": "AI yanapaqman suscribikuy atiy",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Señalkunaman yapasqa",
+   "favRemoved": "Señalkunamanta horqosqa",
+   "dlDone": "Uraykachisqa: {name}",
+   "dlStarted": "Uraykachiy qallarirqan: {n}",
+   "deletedN": "Pichasqa: {n}"
   },
   "place": {
    "Мекканская": "Meka",

@@ -76,7 +76,12 @@
    "guestMp3": "Halanýan kärilier we süreler",
    "guestProgress": "Okamagyň ösüşi",
    "guestAi": "EI kömekçisine ýazylmak mümkinçiligi",
-   "jumuahPopTitle": "Juma!"
+   "jumuahPopTitle": "Juma!",
+   "favAdded": "Belliklere goşuldy",
+   "favRemoved": "Belliklerden aýryldy",
+   "dlDone": "Göçürildi: {name}",
+   "dlStarted": "Göçürip almak başlandy: {n}",
+   "deletedN": "Pozuldy: {n}"
   },
   "place": {
    "Мекканская": "Mekge",

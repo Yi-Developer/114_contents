@@ -76,7 +76,12 @@
    "guestMp3": "Ngā kaipānui me ngā surah makau",
    "guestProgress": "Te ahu whakamua o te pānui",
    "guestAi": "Te āheinga ki te ohaurunga kaiāwhina AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Kua tāpirihia ki ngā tohuwāhi",
+   "favRemoved": "Kua tangohia i ngā tohuwāhi",
+   "dlDone": "Kua tikiake: {name}",
+   "dlStarted": "Kua tīmata te tikiake: {n}",
+   "deletedN": "Kua mukua: {n}"
   },
   "place": {
    "Мекканская": "Meka",

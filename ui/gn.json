@@ -76,7 +76,12 @@
    "guestMp3": "Qari ha sura ehayhuvéva",
    "guestProgress": "Moñe’ẽ jeku’e",
    "guestAi": "Jeike suscripción pytyvõhára AI-pe",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Oñembojoaju marcadores-pe",
+   "favRemoved": "Oñeipe’a marcadores-gui",
+   "dlDone": "Oñemboguejy: {name}",
+   "dlStarted": "Oñepyrũ ñemboguejy: {n}",
+   "deletedN": "Oñembogue: {n}"
   },
   "place": {
    "Мекканская": "Meka",

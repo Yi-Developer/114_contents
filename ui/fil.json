@@ -76,7 +76,12 @@
    "guestMp3": "Mga paboritong qari at surah",
    "guestProgress": "Progreso ng pagbasa",
    "guestAi": "Access sa subscription ng AI assistant",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Idinagdag sa mga bookmark",
+   "favRemoved": "Inalis sa mga bookmark",
+   "dlDone": "Na-download: {name}",
+   "dlStarted": "Nagsimula ang pag-download: {n}",
+   "deletedN": "Na-delete: {n}"
   },
   "place": {
    "Мекканская": "Makkah",

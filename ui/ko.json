@@ -76,7 +76,12 @@
    "guestMp3": "즐겨찾는 낭송자와 장",
    "guestProgress": "읽기 진행 상황",
    "guestAi": "AI 도우미 구독 이용",
-   "jumuahPopTitle": "주마!"
+   "jumuahPopTitle": "주마!",
+   "favAdded": "북마크에 추가됨",
+   "favRemoved": "북마크에서 삭제됨",
+   "dlDone": "다운로드 완료: {name}",
+   "dlStarted": "다운로드 시작: {n}",
+   "deletedN": "삭제됨: {n}"
   },
   "place": {
    "Мекканская": "메카",

@@ -76,7 +76,12 @@
    "guestMp3": "Ndị na-agụ na surah ị hụrụ n’anya",
    "guestProgress": "Ọganihu ọgụgụ",
    "guestAi": "Ohere ịdenye aha maka onye enyemaka AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Agbakwunyere na akara",
+   "favRemoved": "Ewepụrụ na akara",
+   "dlDone": "Ebudatara: {name}",
+   "dlStarted": "Mbudata amalitela: {n}",
+   "deletedN": "Ehichapụrụ: {n}"
   },
   "place": {
    "Мекканская": "Meka",

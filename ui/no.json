@@ -76,7 +76,12 @@
    "guestMp3": "Favorittresitatører og suraer",
    "guestProgress": "Leseframgang",
    "guestAi": "Tilgang til abonnement på KI-assistenten",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Lagt til i bokmerker",
+   "favRemoved": "Fjernet fra bokmerker",
+   "dlDone": "Lastet ned: {name}",
+   "dlStarted": "Nedlasting startet: {n}",
+   "deletedN": "Slettet: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

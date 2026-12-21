@@ -76,7 +76,12 @@
    "guestMp3": "Recitaturs e suras preferids",
    "guestProgress": "Progress da lectura",
    "guestAi": "Access a l’abunament da l’assistent IA",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Agiuntà als segnapaginas",
+   "favRemoved": "Allontanà dals segnapaginas",
+   "dlDone": "Telechargià: {name}",
+   "dlStarted": "Telechargiament cumenzà: {n}",
+   "deletedN": "Stizzà: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

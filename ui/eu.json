@@ -76,7 +76,12 @@
    "guestMp3": "Errezitatzaile eta sura gogokoenak",
    "guestProgress": "Irakurketaren aurrerapena",
    "guestAi": "AA laguntzailearen harpidetzarako sarbidea",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Laster-marketara gehitua",
+   "favRemoved": "Laster-marketatik kendua",
+   "dlDone": "Deskargatuta: {name}",
+   "dlStarted": "Deskarga hasi da: {n}",
+   "deletedN": "Ezabatuta: {n}"
   },
   "place": {
    "Мекканская": "Meka",

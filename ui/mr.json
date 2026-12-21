@@ -76,7 +76,12 @@
    "guestMp3": "आवडते कारी आणि सूरह",
    "guestProgress": "वाचनाची प्रगती",
    "guestAi": "AI सहाय्यकाच्या सदस्यत्वाचा प्रवेश",
-   "jumuahPopTitle": "जुमा!"
+   "jumuahPopTitle": "जुमा!",
+   "favAdded": "बुकमार्कमध्ये जोडले",
+   "favRemoved": "बुकमार्कमधून काढले",
+   "dlDone": "डाउनलोड झाले: {name}",
+   "dlStarted": "डाउनलोड सुरू झाले: {n}",
+   "deletedN": "हटवले: {n}"
   },
   "place": {
    "Мекканская": "मक्का",

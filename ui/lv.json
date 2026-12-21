@@ -76,7 +76,12 @@
    "guestMp3": "Iecienītākie lasītāji un sūras",
    "guestProgress": "Lasīšanas progress",
    "guestAi": "Piekļuve MI asistenta abonementam",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Pievienots grāmatzīmēm",
+   "favRemoved": "Noņemts no grāmatzīmēm",
+   "dlDone": "Lejupielādēts: {name}",
+   "dlStarted": "Lejupielāde sākta: {n}",
+   "deletedN": "Dzēsts: {n}"
   },
   "place": {
    "Мекканская": "Meka",

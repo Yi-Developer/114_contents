@@ -76,7 +76,12 @@
    "guestMp3": "ਮਨਪਸੰਦ ਕਾਰੀ ਅਤੇ ਸੂਰਤਾਂ",
    "guestProgress": "ਪੜ੍ਹਨ ਦੀ ਤਰੱਕੀ",
    "guestAi": "AI ਸਹਾਇਕ ਦੀ ਗਾਹਕੀ ਤੱਕ ਪਹੁੰਚ",
-   "jumuahPopTitle": "ਜੁੰਮਾ!"
+   "jumuahPopTitle": "ਜੁੰਮਾ!",
+   "favAdded": "ਬੁੱਕਮਾਰਕ ਵਿੱਚ ਜੋੜਿਆ",
+   "favRemoved": "ਬੁੱਕਮਾਰਕ ਤੋਂ ਹਟਾਇਆ",
+   "dlDone": "ਡਾਊਨਲੋਡ ਹੋਇਆ: {name}",
+   "dlStarted": "ਡਾਊਨਲੋਡ ਸ਼ੁਰੂ ਹੋਇਆ: {n}",
+   "deletedN": "ਮਿਟਾਇਆ ਗਿਆ: {n}"
   },
   "place": {
    "Мекканская": "ਮੱਕਾ",

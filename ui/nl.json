@@ -76,7 +76,12 @@
    "guestMp3": "Favoriete reciteurs en soera’s",
    "guestProgress": "Leesvoortgang",
    "guestAi": "Toegang tot abonnement op de AI-assistent",
-   "jumuahPopTitle": "Djoemoe'a!"
+   "jumuahPopTitle": "Djoemoe'a!",
+   "favAdded": "Toegevoegd aan bladwijzers",
+   "favRemoved": "Verwijderd uit bladwijzers",
+   "dlDone": "Gedownload: {name}",
+   "dlStarted": "Download gestart: {n}",
+   "deletedN": "Verwijderd: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

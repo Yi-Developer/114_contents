@@ -76,7 +76,12 @@
    "guestMp3": "Wasomaji na sura unazozipenda",
    "guestProgress": "Maendeleo ya kusoma",
    "guestAi": "Ufikiaji wa usajili wa msaidizi wa AI",
-   "jumuahPopTitle": "Ijumaa!"
+   "jumuahPopTitle": "Ijumaa!",
+   "favAdded": "Imeongezwa kwenye alamisho",
+   "favRemoved": "Imeondolewa kwenye alamisho",
+   "dlDone": "Imepakuliwa: {name}",
+   "dlStarted": "Upakuaji umeanza: {n}",
+   "deletedN": "Imefutwa: {n}"
   },
   "place": {
    "Мекканская": "Makka",

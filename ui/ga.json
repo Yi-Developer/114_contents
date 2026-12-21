@@ -76,7 +76,12 @@
    "guestMp3": "Aithriseoirí agus surahs is ansa leat",
    "guestProgress": "Dul chun cinn léitheoireachta",
    "guestAi": "Rochtain ar shíntiús don chúntóir AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Curtha le leabharmharcanna",
+   "favRemoved": "Bainte de leabharmharcanna",
+   "dlDone": "Íoslódáilte: {name}",
+   "dlStarted": "Íoslódáil tosaithe: {n}",
+   "deletedN": "Scriosta: {n}"
   },
   "place": {
    "Мекканская": "Meice",

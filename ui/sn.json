@@ -76,7 +76,12 @@
    "guestMp3": "Vaverengi nemasurah aunoda",
    "guestProgress": "Kufambira mberi kwekuverenga",
    "guestAi": "Mukana wekunyoresa mubatsiri weAI",
-   "jumuahPopTitle": "Juma!"
+   "jumuahPopTitle": "Juma!",
+   "favAdded": "Zvawedzerwa kumamaki",
+   "favRemoved": "Zvabviswa kumamaki",
+   "dlDone": "Zvadhawunilodwa: {name}",
+   "dlStarted": "Kudhawunilodha kwatanga: {n}",
+   "deletedN": "Zvadzimwa: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

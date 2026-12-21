@@ -76,7 +76,12 @@
    "guestMp3": "Lieblingsrezitatoren und Suren",
    "guestProgress": "Lesefortschritt",
    "guestAi": "Zugang zum Abo des KI-Assistenten",
-   "jumuahPopTitle": "Dschumu'a!"
+   "jumuahPopTitle": "Dschumu'a!",
+   "favAdded": "Zu Lesezeichen hinzugefügt",
+   "favRemoved": "Aus Lesezeichen entfernt",
+   "dlDone": "Heruntergeladen: {name}",
+   "dlStarted": "Download gestartet: {n}",
+   "deletedN": "Gelöscht: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

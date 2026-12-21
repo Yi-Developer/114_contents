@@ -76,7 +76,12 @@
    "guestMp3": "पसंदीदा क़ारी और सूरह",
    "guestProgress": "पढ़ने की प्रगति",
    "guestAi": "AI सहायक की सदस्यता तक पहुँच",
-   "jumuahPopTitle": "जुमा!"
+   "jumuahPopTitle": "जुमा!",
+   "favAdded": "बुकमार्क में जोड़ा गया",
+   "favRemoved": "बुकमार्क से हटाया गया",
+   "dlDone": "डाउनलोड हुआ: {name}",
+   "dlStarted": "डाउनलोड शुरू हुआ: {n}",
+   "deletedN": "हटाया गया: {n}"
   },
   "place": {
    "Мекканская": "मक्का",

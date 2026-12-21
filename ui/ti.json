@@ -76,7 +76,12 @@
    "guestMp3": "ዝፍተዉ ቃሪኣትን ሱራታትን",
    "guestProgress": "ምዕባለ ንባብ",
    "guestAi": "ናብ ምዝገባ ሓጋዚ AI ምብጻሕ",
-   "jumuahPopTitle": "ጁምዓ!"
+   "jumuahPopTitle": "ጁምዓ!",
+   "favAdded": "ናብ ምልክታት ተወሲኹ",
+   "favRemoved": "ካብ ምልክታት ተኣልዩ",
+   "dlDone": "ወሪዱ፦ {name}",
+   "dlStarted": "ምውራድ ጀሚሩ፦ {n}",
+   "deletedN": "ተሰሪዙ፦ {n}"
   },
   "place": {
    "Мекканская": "መካ",

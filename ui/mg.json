@@ -76,7 +76,12 @@
    "guestMp3": "Mpamaky sy sorata tianao",
    "guestProgress": "Fandrosoan’ny famakiana",
    "guestAi": "Fahafahana misoratra amin’ny mpanampy AI",
-   "jumuahPopTitle": "Jomà!"
+   "jumuahPopTitle": "Jomà!",
+   "favAdded": "Nampiana amin’ny tsoratadidy",
+   "favRemoved": "Nesorina tamin’ny tsoratadidy",
+   "dlDone": "Voasintona: {name}",
+   "dlStarted": "Nanomboka ny fisintomana: {n}",
+   "deletedN": "Voafafa: {n}"
   },
   "place": {
    "Мекканская": "Lameka",

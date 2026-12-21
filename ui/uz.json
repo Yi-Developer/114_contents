@@ -76,7 +76,12 @@
    "guestMp3": "Sevimli qorilar va suralar",
    "guestProgress": "Oʻqish jarayoni",
    "guestAi": "SI-yordamchiga obuna boʻlish imkoni",
-   "jumuahPopTitle": "Juma!"
+   "jumuahPopTitle": "Juma!",
+   "favAdded": "Xatchoʻplarga qoʻshildi",
+   "favRemoved": "Xatchoʻplardan olib tashlandi",
+   "dlDone": "Yuklab olindi: {name}",
+   "dlStarted": "Yuklab olish boshlandi: {n}",
+   "deletedN": "Oʻchirildi: {n}"
   },
   "place": {
    "Мекканская": "Makka",

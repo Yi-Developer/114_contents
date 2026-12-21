@@ -76,7 +76,12 @@
    "guestMp3": "القرّاء والسور المفضّلة",
    "guestProgress": "تقدّم القراءة",
    "guestAi": "إمكانية الاشتراك في المساعد الذكي",
-   "jumuahPopTitle": "الجمعة!"
+   "jumuahPopTitle": "الجمعة!",
+   "favAdded": "أُضيف إلى العلامات",
+   "favRemoved": "أُزيل من العلامات",
+   "dlDone": "تم التنزيل: {name}",
+   "dlStarted": "بدأ التنزيل: {n}",
+   "deletedN": "تم الحذف: {n}"
   },
   "place": {
    "Мекканская": "مكة",

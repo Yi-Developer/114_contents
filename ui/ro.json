@@ -76,7 +76,12 @@
    "guestMp3": "Recitatori și sure preferate",
    "guestProgress": "Progresul lecturii",
    "guestAi": "Acces la abonamentul asistentului AI",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Adăugat la marcaje",
+   "favRemoved": "Eliminat din marcaje",
+   "dlDone": "Descărcat: {name}",
+   "dlStarted": "Descărcarea a început: {n}",
+   "deletedN": "Șterse: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

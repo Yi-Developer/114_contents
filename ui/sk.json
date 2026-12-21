@@ -76,7 +76,12 @@
    "guestMp3": "Obľúbení recitátori a súry",
    "guestProgress": "Pokrok v čítaní",
    "guestAi": "Prístup k predplatnému AI asistenta",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Pridané do záložiek",
+   "favRemoved": "Odstránené zo záložiek",
+   "dlDone": "Stiahnuté: {name}",
+   "dlStarted": "Sťahovanie začalo: {n}",
+   "deletedN": "Odstránené: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

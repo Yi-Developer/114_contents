@@ -76,7 +76,12 @@
    "guestMp3": "پسنديده قاري ۽ سورتون",
    "guestProgress": "پڙهڻ جي ترقي",
    "guestAi": "اي آءِ مددگار جي رڪنيت تائين رسائي",
-   "jumuahPopTitle": "جمعو!"
+   "jumuahPopTitle": "جمعو!",
+   "favAdded": "بڪ مارڪن ۾ شامل ٿيو",
+   "favRemoved": "بڪ مارڪن مان هٽايو ويو",
+   "dlDone": "ڊائونلوڊ ٿيو: {name}",
+   "dlStarted": "ڊائونلوڊ شروع ٿيو: {n}",
+   "deletedN": "ڊاهيو ويو: {n}"
   },
   "place": {
    "Мекканская": "مڪو",

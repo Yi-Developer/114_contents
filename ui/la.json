@@ -76,7 +76,12 @@
    "guestMp3": "Recitatores et surae dilecti",
    "guestProgress": "Progressus lectionis",
    "guestAi": "Accessus ad subscriptionem adiutoris AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Signaculis additum",
+   "favRemoved": "Ex signaculis remotum",
+   "dlDone": "Demissum: {name}",
+   "dlStarted": "Demissio coepta: {n}",
+   "deletedN": "Deleta: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

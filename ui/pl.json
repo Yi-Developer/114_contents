@@ -76,7 +76,12 @@
    "guestMp3": "Ulubieni recytatorzy i sury",
    "guestProgress": "Postęp czytania",
    "guestAi": "Dostęp do subskrypcji asystenta AI",
-   "jumuahPopTitle": "Dżuma!"
+   "jumuahPopTitle": "Dżuma!",
+   "favAdded": "Dodano do zakładek",
+   "favRemoved": "Usunięto z zakładek",
+   "dlDone": "Pobrano: {name}",
+   "dlStarted": "Rozpoczęto pobieranie: {n}",
+   "deletedN": "Usunięto: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

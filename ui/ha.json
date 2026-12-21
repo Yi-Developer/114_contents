@@ -76,7 +76,12 @@
    "guestMp3": "Makarantan da suratun da kake so",
    "guestProgress": "Ci gaban karatu",
    "guestAi": "Damar biyan kuɗin mataimakin AI",
-   "jumuahPopTitle": "Juma'a!"
+   "jumuahPopTitle": "Juma'a!",
+   "favAdded": "An ƙara zuwa alamomi",
+   "favRemoved": "An cire daga alamomi",
+   "dlDone": "An sauke: {name}",
+   "dlStarted": "An fara saukewa: {n}",
+   "deletedN": "An goge: {n}"
   },
   "place": {
    "Мекканская": "Makka",

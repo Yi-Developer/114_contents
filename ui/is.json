@@ -76,7 +76,12 @@
    "guestMp3": "Uppáhalds upplesarar og súrur",
    "guestProgress": "Framvinda lestrar",
    "guestAi": "Aðgangur að áskrift að gervigreindaraðstoðarmanni",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Bætt við bókamerki",
+   "favRemoved": "Fjarlægt úr bókamerkjum",
+   "dlDone": "Sótt: {name}",
+   "dlStarted": "Niðurhal hafið: {n}",
+   "deletedN": "Eytt: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

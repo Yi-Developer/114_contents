@@ -76,7 +76,12 @@
    "guestMp3": "Favourite reciters and surahs",
    "guestProgress": "Reading progress",
    "guestAi": "Access to subscribe to the AI assistant",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Added to bookmarks",
+   "favRemoved": "Removed from bookmarks",
+   "dlDone": "Downloaded: {name}",
+   "dlStarted": "Download started: {n}",
+   "deletedN": "Deleted: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

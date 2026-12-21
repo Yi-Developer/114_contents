@@ -76,7 +76,12 @@
    "guestMp3": "मनपर्ने कारी र सूरहहरू",
    "guestProgress": "पढाइको प्रगति",
    "guestAi": "AI सहायकको सदस्यतामा पहुँच",
-   "jumuahPopTitle": "जुम्मा!"
+   "jumuahPopTitle": "जुम्मा!",
+   "favAdded": "बुकमार्कमा थपियो",
+   "favRemoved": "बुकमार्कबाट हटाइयो",
+   "dlDone": "डाउनलोड भयो: {name}",
+   "dlStarted": "डाउनलोड सुरु भयो: {n}",
+   "deletedN": "मेटाइयो: {n}"
   },
   "place": {
    "Мекканская": "मक्का",

@@ -76,7 +76,12 @@
    "guestMp3": "Tagata faitau ma surah e te fiafia i ai",
    "guestProgress": "Alualu i luma o le faitau",
    "guestAi": "Avanoa e lesitala ai i le fesoasoani AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Ua faaopoopo i faailoga",
+   "favRemoved": "Ua aveese mai faailoga",
+   "dlDone": "Ua uma ona la’u mai: {name}",
+   "dlStarted": "Ua amata le la’u mai: {n}",
+   "deletedN": "Ua tapeina: {n}"
   },
   "place": {
    "Мекканская": "Makka",

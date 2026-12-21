@@ -76,7 +76,12 @@
    "guestMp3": "Người đọc và chương yêu thích",
    "guestProgress": "Tiến độ đọc",
    "guestAi": "Quyền đăng ký trợ lý AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Đã thêm vào dấu trang",
+   "favRemoved": "Đã xóa khỏi dấu trang",
+   "dlDone": "Đã tải xuống: {name}",
+   "dlStarted": "Bắt đầu tải xuống: {n}",
+   "deletedN": "Đã xóa: {n}"
   },
   "place": {
    "Мекканская": "Mecca",

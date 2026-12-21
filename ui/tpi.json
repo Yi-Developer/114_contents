@@ -76,7 +76,12 @@
    "guestMp3": "Ol rida na surah yu laikim",
    "guestProgress": "Progres bilong ritim",
    "guestAi": "Rait long saibim AI helpim",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "I go insait long ol bukmak",
+   "favRemoved": "I rausim long ol bukmak",
+   "dlDone": "I daunlodim pinis: {name}",
+   "dlStarted": "Daunlod i stat: {n}",
+   "deletedN": "I rausim pinis: {n}"
   },
   "place": {
    "Мекканская": "Meka",

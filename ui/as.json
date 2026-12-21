@@ -76,7 +76,12 @@
    "guestMp3": "প্ৰিয় কাৰী আৰু ছুৰা",
    "guestProgress": "পঢ়াৰ অগ্ৰগতি",
    "guestAi": "AI সহায়কৰ গ্ৰাহকভুক্তিৰ সুবিধা",
-   "jumuahPopTitle": "জুমা!"
+   "jumuahPopTitle": "জুমা!",
+   "favAdded": "বুকমাৰ্কত যোগ কৰা হ’ল",
+   "favRemoved": "বুকমাৰ্কৰ পৰা আঁতৰোৱা হ’ল",
+   "dlDone": "ডাউনল’ড হ’ল: {name}",
+   "dlStarted": "ডাউনল’ড আৰম্ভ হ’ল: {n}",
+   "deletedN": "মচা হ’ল: {n}"
   },
   "place": {
    "Мекканская": "মক্কা",

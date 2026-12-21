@@ -76,7 +76,12 @@
    "guestMp3": "قاریان و سوره‌های محبوب",
    "guestProgress": "پیشرفت خواندن",
    "guestAi": "دسترسی به اشتراک دستیار هوش مصنوعی",
-   "jumuahPopTitle": "جمعه!"
+   "jumuahPopTitle": "جمعه!",
+   "favAdded": "به نشانک‌ها افزوده شد",
+   "favRemoved": "از نشانک‌ها حذف شد",
+   "dlDone": "بارگیری شد: {name}",
+   "dlStarted": "بارگیری آغاز شد: {n}",
+   "deletedN": "حذف شد: {n}"
   },
   "place": {
    "Мекканская": "مکه",

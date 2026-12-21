@@ -76,7 +76,12 @@
    "guestMp3": "Mėgstami skaitovai ir sūros",
    "guestProgress": "Skaitymo pažanga",
    "guestAi": "Prieiga prie DI asistento prenumeratos",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Pridėta prie žymių",
+   "favRemoved": "Pašalinta iš žymių",
+   "dlDone": "Atsisiųsta: {name}",
+   "dlStarted": "Atsisiuntimas pradėtas: {n}",
+   "deletedN": "Ištrinta: {n}"
   },
   "place": {
    "Мекканская": "Meka",

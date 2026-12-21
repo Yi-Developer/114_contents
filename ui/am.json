@@ -76,7 +76,12 @@
    "guestMp3": "ተወዳጅ ቃሪዎችና ሱራዎች",
    "guestProgress": "የንባብ ሂደት",
    "guestAi": "ለAI ረዳት የመመዝገብ መዳረሻ",
-   "jumuahPopTitle": "ጁምዓ!"
+   "jumuahPopTitle": "ጁምዓ!",
+   "favAdded": "ወደ ዕልባቶች ታክሏል",
+   "favRemoved": "ከዕልባቶች ተወግዷል",
+   "dlDone": "ወርዷል፦ {name}",
+   "dlStarted": "ማውረድ ተጀምሯል፦ {n}",
+   "deletedN": "ተሰርዟል፦ {n}"
   },
   "place": {
    "Мекканская": "መካ",

@@ -76,7 +76,12 @@
    "guestMp3": "پسندیدہ قراء اور سورتیں",
    "guestProgress": "پڑھنے کی پیش رفت",
    "guestAi": "اے آئی معاون کی رکنیت تک رسائی",
-   "jumuahPopTitle": "جمعہ!"
+   "jumuahPopTitle": "جمعہ!",
+   "favAdded": "بک مارکس میں شامل",
+   "favRemoved": "بک مارکس سے ہٹا دیا",
+   "dlDone": "ڈاؤن لوڈ ہو گیا: {name}",
+   "dlStarted": "ڈاؤن لوڈ شروع: {n}",
+   "deletedN": "حذف کر دیا: {n}"
   },
   "place": {
    "Мекканская": "مکہ",

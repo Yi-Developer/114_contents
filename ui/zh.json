@@ -76,7 +76,12 @@
    "guestMp3": "喜爱的诵读者与章节",
    "guestProgress": "阅读进度",
    "guestAi": "可订阅 AI 助手",
-   "jumuahPopTitle": "主麻！"
+   "jumuahPopTitle": "主麻！",
+   "favAdded": "已添加到书签",
+   "favRemoved": "已从书签移除",
+   "dlDone": "已下载：{name}",
+   "dlStarted": "开始下载：{n}",
+   "deletedN": "已删除：{n}"
   },
   "place": {
    "Мекканская": "麦加",

@@ -76,7 +76,12 @@
    "guestMp3": "Abafundi kunye nee-surah ozithandayo",
    "guestProgress": "Inkqubela yokufunda",
    "guestAi": "Ukufikelela kubhaliso lomncedisi we-AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Yongezwe kwiibhukhmakhi",
+   "favRemoved": "Isusiwe kwiibhukhmakhi",
+   "dlDone": "Ikhutshelwe: {name}",
+   "dlStarted": "Ukukhuphela kuqalile: {n}",
+   "deletedN": "Kucinyiwe: {n}"
   },
   "place": {
    "Мекканская": "EMakkah",

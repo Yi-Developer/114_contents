@@ -76,7 +76,12 @@
    "guestMp3": "Babadi le di-surah tseo o di ratang",
    "guestProgress": "Tswelopele ya ho bala",
    "guestAi": "Monyetla wa ho ngodisa mothusi wa AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "E kentswe matshwaong",
+   "favRemoved": "E tlositswe matshwaong",
+   "dlDone": "E jarollotswe: {name}",
+   "dlStarted": "Ho jarolla ho qadile: {n}",
+   "deletedN": "Di hlakotswe: {n}"
   },
   "place": {
    "Мекканская": "Makka",

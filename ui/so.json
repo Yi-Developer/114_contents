@@ -76,7 +76,12 @@
    "guestMp3": "Qaariyada iyo suuradaha aad jeceshahay",
    "guestProgress": "Horumarka akhriska",
    "guestAi": "Helitaanka rukunka kaaliyaha AI",
-   "jumuahPopTitle": "Jimce!"
+   "jumuahPopTitle": "Jimce!",
+   "favAdded": "Lagu daray calaamadaha",
+   "favRemoved": "Laga saaray calaamadaha",
+   "dlDone": "La soo dejiyay: {name}",
+   "dlStarted": "Soo dejintii waa bilaabatay: {n}",
+   "deletedN": "La tirtiray: {n}"
   },
   "place": {
    "Мекканская": "Maka",

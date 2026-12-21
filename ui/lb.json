@@ -76,7 +76,12 @@
    "guestMp3": "Léifste Rezitateuren a Suren",
    "guestProgress": "Liesfortschrëtt",
    "guestAi": "Zougang zum Abo vum KI-Assistent",
-   "jumuahPopTitle": "Jumu'a!"
+   "jumuahPopTitle": "Jumu'a!",
+   "favAdded": "Bei d’Lieszeechen derbäigesat",
+   "favRemoved": "Aus de Lieszeechen ewechgeholl",
+   "dlDone": "Erofgelueden: {name}",
+   "dlStarted": "Download ugefaang: {n}",
+   "deletedN": "Geläscht: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

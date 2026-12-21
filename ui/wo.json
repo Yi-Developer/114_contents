@@ -76,7 +76,12 @@
    "guestMp3": "Jàngkat ak suura yi nga bëgg",
    "guestProgress": "Yokkute jàng",
    "guestAi": "Mën a bind ci jàppalekat AI",
-   "jumuahPopTitle": "Àjjuma!"
+   "jumuahPopTitle": "Àjjuma!",
+   "favAdded": "Yokk nañu ko ci màndarga yi",
+   "favRemoved": "Dindi nañu ko ci màndarga yi",
+   "dlDone": "Yebbi nañu ko: {name}",
+   "dlStarted": "Yebbi gi tàmbali na: {n}",
+   "deletedN": "Far nañu: {n}"
   },
   "place": {
    "Мекканская": "Màkka",

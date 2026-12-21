@@ -76,7 +76,12 @@
    "guestMp3": "Resitatè ak sourat ou pi renmen",
    "guestProgress": "Pwogrè lekti",
    "guestAi": "Aksè pou abòne asistan AI a",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Ajoute nan makè yo",
+   "favRemoved": "Retire nan makè yo",
+   "dlDone": "Telechaje: {name}",
+   "dlStarted": "Telechajman kòmanse: {n}",
+   "deletedN": "Efase: {n}"
   },
   "place": {
    "Мекканская": "Lamèk",

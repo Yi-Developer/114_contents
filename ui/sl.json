@@ -76,7 +76,12 @@
    "guestMp3": "Priljubljeni recitatorji in sure",
    "guestProgress": "Napredek branja",
    "guestAi": "Dostop do naročnine na pomočnika UI",
-   "jumuahPopTitle": "Džuma!"
+   "jumuahPopTitle": "Džuma!",
+   "favAdded": "Dodano med zaznamke",
+   "favRemoved": "Odstranjeno iz zaznamkov",
+   "dlDone": "Preneseno: {name}",
+   "dlStarted": "Prenos se je začel: {n}",
+   "deletedN": "Izbrisano: {n}"
   },
   "place": {
    "Мекканская": "Meka",

@@ -76,7 +76,12 @@
    "guestMp3": "Lexues dhe sure të preferuara",
    "guestProgress": "Përparimi i leximit",
    "guestAi": "Qasje në abonimin e asistentit IA",
-   "jumuahPopTitle": "Xhuma!"
+   "jumuahPopTitle": "Xhuma!",
+   "favAdded": "U shtua te faqeshënuesit",
+   "favRemoved": "U hoq nga faqeshënuesit",
+   "dlDone": "U shkarkua: {name}",
+   "dlStarted": "Shkarkimi nisi: {n}",
+   "deletedN": "U fshinë: {n}"
   },
   "place": {
    "Мекканская": "Mekë",

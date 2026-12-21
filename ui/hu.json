@@ -76,7 +76,12 @@
    "guestMp3": "Kedvenc recitálók és szúrák",
    "guestProgress": "Olvasási előrehaladás",
    "guestAi": "Hozzáférés az MI-asszisztens előfizetéséhez",
-   "jumuahPopTitle": "Dzsumu'a!"
+   "jumuahPopTitle": "Dzsumu'a!",
+   "favAdded": "Hozzáadva a könyvjelzőkhöz",
+   "favRemoved": "Eltávolítva a könyvjelzők közül",
+   "dlDone": "Letöltve: {name}",
+   "dlStarted": "Letöltés elindult: {n}",
+   "deletedN": "Törölve: {n}"
   },
   "place": {
    "Мекканская": "Mekka",

@@ -76,7 +76,12 @@
    "guestMp3": "Sevimli qarilər və surələr",
    "guestProgress": "Oxuma irəliləyişi",
    "guestAi": "Sİ köməkçisinə abunə imkanı",
-   "jumuahPopTitle": "Cümə!"
+   "jumuahPopTitle": "Cümə!",
+   "favAdded": "Əlfəcinlərə əlavə edildi",
+   "favRemoved": "Əlfəcinlərdən silindi",
+   "dlDone": "Endirildi: {name}",
+   "dlStarted": "Endirmə başladı: {n}",
+   "deletedN": "Silindi: {n}"
   },
   "place": {
    "Мекканская": "Məkkə",

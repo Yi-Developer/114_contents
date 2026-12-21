@@ -76,7 +76,12 @@
    "guestMp3": "お気に入りの朗誦者と章",
    "guestProgress": "読書の進み具合",
    "guestAi": "AIアシスタントの登録が可能に",
-   "jumuahPopTitle": "ジュムア！"
+   "jumuahPopTitle": "ジュムア！",
+   "favAdded": "ブックマークに追加しました",
+   "favRemoved": "ブックマークから削除しました",
+   "dlDone": "ダウンロード完了：{name}",
+   "dlStarted": "ダウンロード開始：{n}",
+   "deletedN": "削除しました：{n}"
   },
   "place": {
    "Мекканская": "マッカ",

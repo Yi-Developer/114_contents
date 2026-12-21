@@ -76,7 +76,12 @@
    "guestMp3": "Abasomyi n’amasura ukunda",
    "guestProgress": "Aho ugeze usoma",
    "guestAi": "Uburenganzira bwo kwiyandikisha ku mufasha wa AI",
-   "jumuahPopTitle": "Ijuma!"
+   "jumuahPopTitle": "Ijuma!",
+   "favAdded": "Byongewe mu birango",
+   "favRemoved": "Byakuwe mu birango",
+   "dlDone": "Byamanuwe: {name}",
+   "dlStarted": "Kumanura byatangiye: {n}",
+   "deletedN": "Byasibwe: {n}"
   },
   "place": {
    "Мекканская": "Maka",

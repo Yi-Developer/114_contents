@@ -76,7 +76,12 @@
    "guestMp3": "غوره قاریان او سورتونه",
    "guestProgress": "د لوستلو پرمختګ",
    "guestAi": "د AI مرستیال ګډون ته لاسرسی",
-   "jumuahPopTitle": "جمعه!"
+   "jumuahPopTitle": "جمعه!",
+   "favAdded": "نښانو ته ورزیات شو",
+   "favRemoved": "له نښانو لرې شو",
+   "dlDone": "ښکته شو: {name}",
+   "dlStarted": "ښکته کول پیل شول: {n}",
+   "deletedN": "ړنګ شو: {n}"
   },
   "place": {
    "Мекканская": "مکه",

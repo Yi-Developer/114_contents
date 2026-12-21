@@ -76,7 +76,12 @@
    "guestMp3": "Babadi le di-surah tse o di ratang",
    "guestProgress": "Kgatelopele ya go bala",
    "guestAi": "Tetla ya go ikwadisetsa mothusi wa AI",
-   "jumuahPopTitle": "Jumu'ah!"
+   "jumuahPopTitle": "Jumu'ah!",
+   "favAdded": "Go okeleditswe mo matshwaong",
+   "favRemoved": "Go ntshitswe mo matshwaong",
+   "dlDone": "Go fologile: {name}",
+   "dlStarted": "Go folosa go simolotse: {n}",
+   "deletedN": "Go phimotswe: {n}"
   },
   "place": {
    "Мекканская": "Makka",

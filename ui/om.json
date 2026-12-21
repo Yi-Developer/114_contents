@@ -76,7 +76,12 @@
    "guestMp3": "Qaarii fi suuraawwan jaallattan",
    "guestProgress": "Adeemsa dubbisaa",
    "guestAi": "Carraa gargaaraa AI galmaa’uu",
-   "jumuahPopTitle": "Jum'aa!"
+   "jumuahPopTitle": "Jum'aa!",
+   "favAdded": "Mallattoolee keessatti dabalame",
+   "favRemoved": "Mallattoolee keessaa haqame",
+   "dlDone": "Buufame: {name}",
+   "dlStarted": "Buusuun jalqabe: {n}",
+   "deletedN": "Haqame: {n}"
   },
   "place": {
    "Мекканская": "Makkaa",

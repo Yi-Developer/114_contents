@@ -76,7 +76,12 @@
    "guestMp3": "Àwọn olùkàwé àti sūrah tí o fẹ́ràn",
    "guestProgress": "Ìtẹ̀síwájú kíkà",
    "guestAi": "Ànfààní láti forúkọsílẹ̀ fún olùrànlọ́wọ́ AI",
-   "jumuahPopTitle": "Jimọ'ah!"
+   "jumuahPopTitle": "Jimọ'ah!",
+   "favAdded": "A ti fi kún àmì ìwé",
+   "favRemoved": "A ti yọ kúrò nínú àmì ìwé",
+   "dlDone": "A ti gbà á sílẹ̀: {name}",
+   "dlStarted": "Ìgbàsílẹ̀ ti bẹ̀rẹ̀: {n}",
+   "deletedN": "A ti pa á rẹ́: {n}"
   },
   "place": {
    "Мекканская": "Mẹ́kà",
