@@ -177,7 +177,8 @@
    "noChats": "Aucune discussion enregistrée",
    "expand": "Plein écran",
    "collapse": "Réduire",
-   "ayahWord": "verset"
+   "ayahWord": "verset",
+   "aiNote": "L’IA peut se tromper. Vérifiez dans un tafsir et consultez un savant."
   },
   "ai_history": {
    "history": "Historique",

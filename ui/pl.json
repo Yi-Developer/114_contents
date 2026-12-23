@@ -177,7 +177,8 @@
    "noChats": "Nie ma jeszcze zapisanych czatów",
    "expand": "Pełny ekran",
    "collapse": "Zwiń",
-   "ayahWord": "ajat"
+   "ayahWord": "ajat",
+   "aiNote": "AI może się mylić. Sprawdzaj odpowiedzi w tafsirze i u uczonego."
   },
   "ai_history": {
    "history": "Historia",

@@ -177,7 +177,8 @@
    "noChats": "保存したチャットはまだありません",
    "expand": "全画面",
    "collapse": "折りたたむ",
-   "ayahWord": "節"
+   "ayahWord": "節",
+   "aiNote": "AIは誤ることがあります。タフスィールを確かめ、学者に相談してください。"
   },
   "ai_history": {
    "history": "履歴",

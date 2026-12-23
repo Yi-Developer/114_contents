@@ -177,7 +177,8 @@
    "noChats": "Aínda non hai conversas gardadas",
    "expand": "Pantalla completa",
    "collapse": "Contraer",
-   "ayahWord": "versículo"
+   "ayahWord": "versículo",
+   "aiNote": "A IA pode equivocarse. Consulta un tafsir e pregunta a un sabio."
   },
   "ai_history": {
    "history": "Historial",

@@ -177,7 +177,8 @@
    "noChats": "Još nema sačuvanih chatova",
    "expand": "Cijeli ekran",
    "collapse": "Sažmi",
-   "ayahWord": "ajet"
+   "ayahWord": "ajet",
+   "aiNote": "AI može pogriješiti. Provjerite u tefsiru i obratite se učenjaku."
   },
   "ai_history": {
    "history": "Istorija",

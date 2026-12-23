@@ -177,7 +177,8 @@
    "noChats": "No saved chats yet",
    "expand": "Full screen",
    "collapse": "Collapse",
-   "ayahWord": "ayah"
+   "ayahWord": "ayah",
+   "aiNote": "AI can make mistakes. Check answers with a tafsir and a scholar."
   },
   "ai_history": {
    "history": "History",

@@ -177,7 +177,8 @@
    "noChats": "Nulla adhuc colloquia servata",
    "expand": "Tota quadra",
    "collapse": "Contrahere",
-   "ayahWord": "versus"
+   "ayahWord": "versus",
+   "aiNote": "IA errare potest. Tafsir consule et doctum roga."
   },
   "ai_history": {
    "history": "Historia",

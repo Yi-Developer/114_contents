@@ -177,7 +177,8 @@
    "noChats": "Belum ada obrolan tersimpan",
    "expand": "Layar penuh",
    "collapse": "Ciutkan",
-   "ayahWord": "ayat"
+   "ayahWord": "ayat",
+   "aiNote": "AI dapat keliru. Periksalah tafsir dan bertanyalah kepada ulama."
   },
   "ai_history": {
    "history": "Riwayat",

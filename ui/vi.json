@@ -177,7 +177,8 @@
    "noChats": "Chưa có cuộc trò chuyện nào được lưu",
    "expand": "Toàn màn hình",
    "collapse": "Thu gọn",
-   "ayahWord": "câu"
+   "ayahWord": "câu",
+   "aiNote": "AI có thể mắc lỗi. Hãy đối chiếu với tafsir và hỏi học giả."
   },
   "ai_history": {
    "history": "Lịch sử",

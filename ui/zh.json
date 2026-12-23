@@ -177,7 +177,8 @@
    "noChats": "暂无已保存的对话",
    "expand": "全屏",
    "collapse": "收起",
-   "ayahWord": "节"
+   "ayahWord": "节",
+   "aiNote": "AI 可能出错。请查阅经注，并请教学者。"
   },
   "ai_history": {
    "history": "历史",

@@ -177,7 +177,8 @@
    "noChats": "Kāore anō he kōrerorero kua tiakina",
    "expand": "Mata katoa",
    "collapse": "Whakaiti",
-   "ayahWord": "irava"
+   "ayahWord": "irava",
+   "aiNote": "Ka hē pea te AI. Tirohia te tafsir, ka pātai ki tētahi mātanga."
   },
   "ai_history": {
    "history": "Hītori",

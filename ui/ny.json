@@ -177,7 +177,8 @@
    "noChats": "Palibe macheza osungidwa pakadali pano",
    "expand": "Sikirini yonse",
    "collapse": "Chepetsani",
-   "ayahWord": "ndime"
+   "ayahWord": "ndime",
+   "aiNote": "AI ikhoza kulakwitsa. Onani tafsir ndipo funsani katswiri wa chipembedzo."
   },
   "ai_history": {
    "history": "Mbiri",

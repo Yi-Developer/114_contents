@@ -177,7 +177,8 @@
    "noChats": "Henüz kayıtlı sohbet yok",
    "expand": "Tam ekran",
    "collapse": "Küçült",
-   "ayahWord": "ayet"
+   "ayahWord": "ayet",
+   "aiNote": "Yapay zekâ hata yapabilir. Yanıtları tefsirden kontrol edin ve bir âlime danışın."
   },
   "ai_history": {
    "history": "Geçmiş",

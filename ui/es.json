@@ -177,7 +177,8 @@
    "noChats": "Aún no hay chats guardados",
    "expand": "Pantalla completa",
    "collapse": "Contraer",
-   "ayahWord": "aleya"
+   "ayahWord": "aleya",
+   "aiNote": "La IA puede equivocarse. Consulte un tafsir y a un erudito."
   },
   "ai_history": {
    "history": "Historial",

@@ -177,7 +177,8 @@
    "noChats": "Inga sparade chattar ännu",
    "expand": "Helskärm",
    "collapse": "Minimera",
-   "ayahWord": "vers"
+   "ayahWord": "vers",
+   "aiNote": "AI kan göra fel. Kontrollera svaren i en tafsir och rådfråga en lärd."
   },
   "ai_history": {
    "history": "Historik",

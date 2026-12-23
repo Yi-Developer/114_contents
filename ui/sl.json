@@ -177,7 +177,8 @@
    "noChats": "Shranjenih klepetov še ni",
    "expand": "Celozaslonsko",
    "collapse": "Strni",
-   "ayahWord": "ajet"
+   "ayahWord": "ajet",
+   "aiNote": "UI se lahko zmoti. Preverite v tefsirju in se obrnite na učenjaka."
   },
   "ai_history": {
    "history": "Zgodovina",

@@ -177,7 +177,8 @@
    "noChats": "Ingen lagrede chatter ennå",
    "expand": "Fullskjerm",
    "collapse": "Skjul",
-   "ayahWord": "vers"
+   "ayahWord": "vers",
+   "aiNote": "AI kan ta feil. Sjekk svarene i en tafsir og rådfør deg med en lærd."
   },
   "ai_history": {
    "history": "Historikk",

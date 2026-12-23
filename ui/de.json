@@ -177,7 +177,8 @@
    "noChats": "Noch keine gespeicherten Chats",
    "expand": "Vollbild",
    "collapse": "Verkleinern",
-   "ayahWord": "Vers"
+   "ayahWord": "Vers",
+   "aiNote": "KI kann Fehler machen. Prüfen Sie die Antworten in einem Tafsir und fragen Sie einen Gelehrten."
   },
   "ai_history": {
    "history": "Verlauf",

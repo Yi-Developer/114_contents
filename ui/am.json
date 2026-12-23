@@ -177,7 +177,8 @@
    "noChats": "እስካሁን የተቀመጡ ውይይቶች የሉም",
    "expand": "ሙሉ ማያ ገጽ",
    "collapse": "አሳንስ",
-   "ayahWord": "አንቀጽ"
+   "ayahWord": "አንቀጽ",
+   "aiNote": "AI ሊሳሳት ይችላል። ተፍሲርን ይመልከቱ፣ ዓሊምንም ይጠይቁ።"
   },
   "ai_history": {
    "history": "ታሪክ",

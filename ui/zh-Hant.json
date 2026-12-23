@@ -177,7 +177,8 @@
    "noChats": "暫無已儲存的對話",
    "expand": "全屏",
    "collapse": "收起",
-   "ayahWord": "節"
+   "ayahWord": "節",
+   "aiNote": "AI 可能出錯。請查閱經注，並請教學者。"
   },
   "ai_history": {
    "history": "歷史",

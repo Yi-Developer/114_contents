@@ -177,7 +177,8 @@
    "noChats": "Engin vistuð spjöll enn",
    "expand": "Allur skjárinn",
    "collapse": "Fella saman",
-   "ayahWord": "vers"
+   "ayahWord": "vers",
+   "aiNote": "Gervigreind getur gert mistök. Kannaðu svörin í tafsír og leitaðu til fræðimanns."
   },
   "ai_history": {
    "history": "Ferill",

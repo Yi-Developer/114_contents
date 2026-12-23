@@ -177,7 +177,8 @@
    "noChats": "Ende nuk ka biseda të ruajtura",
    "expand": "Ekran i plotë",
    "collapse": "Palos",
-   "ayahWord": "ajet"
+   "ayahWord": "ajet",
+   "aiNote": "IA mund të gabojë. Kontrolloni në një tefsir dhe pyesni një dijetar."
   },
   "ai_history": {
    "history": "Historiku",

@@ -177,7 +177,8 @@
    "noChats": "Hozircha saqlangan chatlar yoʻq",
    "expand": "Toʻliq ekran",
    "collapse": "Yigʻish",
-   "ayahWord": "oyat"
+   "ayahWord": "oyat",
+   "aiNote": "Sunʼiy intellekt xato qilishi mumkin. Javobni tafsirdan tekshiring va olimdan soʻrang."
   },
   "ai_history": {
    "history": "Tarix",

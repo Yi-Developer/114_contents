@@ -177,7 +177,8 @@
    "noChats": "Még nincsenek mentett csevegések",
    "expand": "Teljes képernyő",
    "collapse": "Összecsukás",
-   "ayahWord": "vers"
+   "ayahWord": "vers",
+   "aiNote": "Az MI tévedhet. Nézzen utána tafszírban, és forduljon tudóshoz."
   },
   "ai_history": {
    "history": "Előzmények",

@@ -177,7 +177,8 @@
    "noChats": "Oraindik ez dago gordetako txatik",
    "expand": "Pantaila osoa",
    "collapse": "Txikitu",
-   "ayahWord": "bertset"
+   "ayahWord": "bertset",
+   "aiNote": "AAk akatsak egin ditzake. Kontsultatu tafsir bat eta galdetu jakintsu bati."
   },
   "ai_history": {
    "history": "Historia",

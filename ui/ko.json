@@ -177,7 +177,8 @@
    "noChats": "아직 저장된 채팅이 없습니다",
    "expand": "전체 화면",
    "collapse": "접기",
-   "ayahWord": "절"
+   "ayahWord": "절",
+   "aiNote": "AI는 틀릴 수 있습니다. 타프시르를 확인하고 학자에게 문의하세요."
   },
   "ai_history": {
    "history": "기록",

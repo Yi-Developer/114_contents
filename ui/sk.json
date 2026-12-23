@@ -177,7 +177,8 @@
    "noChats": "Zatiaľ žiadne uložené chaty",
    "expand": "Celá obrazovka",
    "collapse": "Zbaliť",
-   "ayahWord": "verš"
+   "ayahWord": "verš",
+   "aiNote": "AI sa môže mýliť. Overujte si odpovede v tafsíre a u učenca."
   },
   "ai_history": {
    "history": "História",

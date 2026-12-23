@@ -177,7 +177,8 @@
    "noChats": "Salvestatud vestlusi veel pole",
    "expand": "Täisekraan",
    "collapse": "Ahenda",
-   "ayahWord": "salm"
+   "ayahWord": "salm",
+   "aiNote": "Tehisaru võib eksida. Kontrolli vastuseid tafsiirist ja pöördu õpetlase poole."
   },
   "ai_history": {
    "history": "Ajalugu",

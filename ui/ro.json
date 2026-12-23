@@ -177,7 +177,8 @@
    "noChats": "Încă nu există chaturi salvate",
    "expand": "Ecran complet",
    "collapse": "Restrânge",
-   "ayahWord": "verset"
+   "ayahWord": "verset",
+   "aiNote": "IA poate greși. Verificați într-un tafsir și consultați un învățat."
   },
   "ai_history": {
    "history": "Istoric",

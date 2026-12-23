@@ -177,7 +177,8 @@
    "noChats": "Encara no hi ha xats desats",
    "expand": "Pantalla completa",
    "collapse": "Redueix",
-   "ayahWord": "aleia"
+   "ayahWord": "aleia",
+   "aiNote": "La IA es pot equivocar. Consulteu un tafsir i un erudit."
   },
   "ai_history": {
    "history": "Historial",
